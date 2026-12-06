@@ -1,0 +1,456 @@
+{
+  "release_metadata": {
+    "release_stage": "ALPHA",
+    "usage_permission": "PUBLIC_VIEWING_ONLY",
+    "rights_holder": "Michael Stuart (m.A.R.S.)",
+    "rights_status": "ALL_OTHER_RIGHTS_RESERVED",
+    "redistribution_permission": "NOT_GRANTED",
+    "publication_permission": "NOT_GRANTED",
+    "production_qualification": "NOT_ESTABLISHED",
+    "rights_notice": "LICENSE.md (package root)"
+  },
+  "source_document": "Scales_Complex_v1_3.docx",
+  "source_sha256": "d2e6ce485f706dc01babd1b3e5b15cd70593806fcb27dcada5c0676063e7036d",
+  "document_version": "1.3.0",
+  "authority": "USER_INSTRUCTED_RESTRUCTURE",
+  "source_blocks": [
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": "Complex Scale"
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": "Full lexical and modifier granularity from the user's source work"
+    },
+    {
+      "block_type": "table",
+      "rows": [
+        [
+          "Version",
+          "1.3.0"
+        ],
+        [
+          "Date",
+          "2026-09-21"
+        ],
+        [
+          "Status",
+          "USER-INSTRUCTED RESTRUCTURE"
+        ],
+        [
+          "Provenance",
+          "USER_INSTRUCTED_SEPARATION_OVER_USERS_OWN_WORK__SIMPLE_COMPLEX_ABSOLUTE"
+        ],
+        [
+          "Source basis",
+          "Scales.docx + Scales Redux v1.2"
+        ]
+      ]
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": ""
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Heading 1",
+      "content": "Definition"
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": "Complex preserves the user's lexical ladders, modifiers, intermediate states, and stage constructions. It is the primary human-readable detailed scale."
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Heading 1",
+      "content": "Complex Ability Scale"
+    },
+    {
+      "block_type": "table",
+      "rows": [
+        [
+          "Rank",
+          "Description"
+        ],
+        [
+          "0",
+          "No Function / None"
+        ],
+        [
+          "1",
+          "Minimal"
+        ],
+        [
+          "2",
+          "Very Poor"
+        ],
+        [
+          "3",
+          "Poor"
+        ],
+        [
+          "4",
+          "Below Average"
+        ],
+        [
+          "5",
+          "Average"
+        ],
+        [
+          "6",
+          "Above Average"
+        ],
+        [
+          "7",
+          "Great"
+        ],
+        [
+          "8",
+          "Exceptional"
+        ],
+        [
+          "9",
+          "Unbelievable"
+        ],
+        [
+          "10",
+          "Unique"
+        ],
+        [
+          "11",
+          "Minor Heroic"
+        ],
+        [
+          "12",
+          "Lesser Heroic"
+        ],
+        [
+          "13",
+          "Heroic"
+        ],
+        [
+          "14",
+          "Greater Heroic"
+        ],
+        [
+          "15",
+          "Major Heroic"
+        ],
+        [
+          "Shift",
+          "Super Heroic"
+        ],
+        [
+          "Shift",
+          "Mega"
+        ]
+      ]
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": ""
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": "Source discrepancy retained: another current summary table reverses the final two heroic labels at ranks 14 and 15. This Complex view follows the main Mortal/Hero ability table and does not silently erase the conflicting source form."
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Heading 1",
+      "content": "Complex Skill Scale"
+    },
+    {
+      "block_type": "table",
+      "rows": [
+        [
+          "Rank",
+          "Description"
+        ],
+        [
+          "0",
+          "Knowledge of Skill"
+        ],
+        [
+          "1",
+          "Exposure to Skill"
+        ],
+        [
+          "2",
+          "Appreciation of Skill"
+        ],
+        [
+          "3",
+          "Comprehension of Skill"
+        ],
+        [
+          "4",
+          "Junior Trainee"
+        ],
+        [
+          "5",
+          "Trainee"
+        ],
+        [
+          "6",
+          "Advanced Trainee"
+        ],
+        [
+          "7",
+          "Senior Trainee"
+        ],
+        [
+          "8",
+          "Junior Proficient"
+        ],
+        [
+          "9",
+          "Proficient"
+        ],
+        [
+          "10",
+          "Advanced Proficient"
+        ],
+        [
+          "11",
+          "Senior Proficient"
+        ],
+        [
+          "12",
+          "Junior Expert"
+        ],
+        [
+          "13",
+          "Expert"
+        ],
+        [
+          "14",
+          "Advanced Expert"
+        ],
+        [
+          "15",
+          "Senior Expert"
+        ],
+        [
+          "16",
+          "Junior Master"
+        ],
+        [
+          "17",
+          "Master"
+        ],
+        [
+          "18",
+          "Advanced Master"
+        ],
+        [
+          "19",
+          "Senior Master"
+        ],
+        [
+          "20",
+          "Grandmaster"
+        ],
+        [
+          "21–22",
+          "Minor Heroic"
+        ],
+        [
+          "23–24",
+          "Lesser Heroic"
+        ],
+        [
+          "25–26",
+          "Heroic"
+        ],
+        [
+          "27–28",
+          "Greater Heroic"
+        ],
+        [
+          "29–30",
+          "Major Heroic"
+        ],
+        [
+          "31–60",
+          "Super Heroic"
+        ],
+        [
+          "61+",
+          "Mega"
+        ]
+      ]
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": ""
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Heading 1",
+      "content": "Complex Difficulty Scale"
+    },
+    {
+      "block_type": "table",
+      "rows": [
+        [
+          "Order",
+          "Primary Source Form",
+          "Source Variant"
+        ],
+        [
+          "1",
+          "Trivial",
+          "Trivial"
+        ],
+        [
+          "2",
+          "Extremely Easy",
+          "Extremely Easy"
+        ],
+        [
+          "3",
+          "Very Easy",
+          "Very Easy"
+        ],
+        [
+          "4",
+          "Easy",
+          "Easy"
+        ],
+        [
+          "5",
+          "Easy Average",
+          "Easier Average"
+        ],
+        [
+          "6",
+          "Average",
+          "Average"
+        ],
+        [
+          "7",
+          "Hard Average",
+          "Harder Average"
+        ],
+        [
+          "8",
+          "Hard",
+          "Hard"
+        ],
+        [
+          "9",
+          "Very Hard",
+          "Very Hard"
+        ],
+        [
+          "10",
+          "Extremely Hard",
+          "Extremely Hard"
+        ],
+        [
+          "11",
+          "Nearly Impossible",
+          "Nearly Impossible"
+        ],
+        [
+          "12",
+          "Impossible",
+          "Impossible"
+        ],
+        [
+          "13",
+          "Heroic",
+          "Heroic"
+        ],
+        [
+          "14",
+          "Super Heroic",
+          "Super Heroic"
+        ],
+        [
+          "15",
+          "Miraculous",
+          "Miraculous"
+        ]
+      ]
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": ""
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": "Both Easy Average / Hard Average and Easier Average / Harder Average are source-attested. Complex preserves the variance rather than normalizing it."
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Heading 1",
+      "content": "Modifier Families Preserved"
+    },
+    {
+      "block_type": "table",
+      "rows": [
+        [
+          "Modifier family",
+          "Source-attested examples"
+        ],
+        [
+          "Degree",
+          "Very, Extremely"
+        ],
+        [
+          "Center-relative",
+          "Below Average, Above Average"
+        ],
+        [
+          "Comparative center",
+          "Easier Average, Harder Average"
+        ],
+        [
+          "Compound center",
+          "Easy Average, Hard Average"
+        ],
+        [
+          "Boundary approximation",
+          "Nearly Impossible"
+        ],
+        [
+          "Stage",
+          "Junior, Advanced, Senior"
+        ],
+        [
+          "Heroic magnitude",
+          "Minor, Lesser, Greater, Major"
+        ],
+        [
+          "Tier / shift",
+          "Super, Mega, Divine, Celestial"
+        ]
+      ]
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": ""
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Heading 1",
+      "content": "Complex Scale Rule"
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": "Use Complex when wording itself carries game meaning. Preserve source wording and source discrepancies. Do not replace lexical milestones with mechanically regular synonyms merely to make the ladder look uniform."
+    }
+  ]
+}

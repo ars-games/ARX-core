@@ -1,0 +1,84 @@
+{
+  "release_metadata": {
+    "release_stage": "ALPHA",
+    "usage_permission": "PUBLIC_VIEWING_ONLY",
+    "rights_holder": "Michael Stuart (m.A.R.S.)",
+    "rights_status": "ALL_OTHER_RIGHTS_RESERVED",
+    "redistribution_permission": "NOT_GRANTED",
+    "publication_permission": "NOT_GRANTED",
+    "production_qualification": "NOT_ESTABLISHED",
+    "rights_notice": "LICENSE.md (package root)"
+  },
+  "source_archive_member": "Cannon/Mecha-A Game/mecha_a_game_canon.json",
+  "authority": "AUTHORITATIVE_ACTIVE",
+  "simple": {
+    "name": "Mecha-A Simple",
+    "status": "USER_DECLARED_ACTIVE",
+    "abilities": {
+      "declared_scale": 5,
+      "members": [
+        "Negligible",
+        "Terrible",
+        "Average",
+        "Great",
+        "Amazing"
+      ],
+      "superseded_members": [
+        {
+          "value": "Awful",
+          "replaced_by": "Negligible",
+          "status": "SUPERSEDED_USER_CORRECTION"
+        }
+      ]
+    },
+    "skills": {
+      "declared_scale": 7,
+      "unskilled_state": {
+        "name": "Unskilled",
+        "value": -5,
+        "candidate_index": 0,
+        "index_status": "TENTATIVE_USER_INTERPRETATION",
+        "modifier_status": "NOT_A_MODIFIER"
+      },
+      "members": [
+        {
+          "index": 1,
+          "name": "Apprentice"
+        },
+        {
+          "index": 2,
+          "name": "Trained"
+        },
+        {
+          "index": 3,
+          "name": "Junior"
+        },
+        {
+          "index": 4,
+          "name": "Veteran"
+        },
+        {
+          "index": 5,
+          "name": "Senior"
+        },
+        {
+          "index": 6,
+          "name": "Master"
+        },
+        {
+          "index": 7,
+          "name": "Grand-Master"
+        }
+      ],
+      "listed_member_count": 7,
+      "declared_scale_count_relationship": "MATCHES",
+      "indexing": "CANDIDATE_ONE_INDEXED_SCALE_WITH_UNSKILLED_AT_ZERO"
+    },
+    "formula": {
+      "sentinel_type": "SOURCE_NULL_UNINTERPRETED"
+    },
+    "crosswalk_to_other_ability_or_skill_scales": {
+      "sentinel_type": "SOURCE_NULL_UNINTERPRETED"
+    }
+  }
+}

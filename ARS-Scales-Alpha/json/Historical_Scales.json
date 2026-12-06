@@ -1,0 +1,4273 @@
+{
+  "release_metadata": {
+    "release_stage": "ALPHA",
+    "usage_permission": "PUBLIC_VIEWING_ONLY",
+    "rights_holder": "Michael Stuart (m.A.R.S.)",
+    "rights_status": "ALL_OTHER_RIGHTS_RESERVED",
+    "redistribution_permission": "NOT_GRANTED",
+    "publication_permission": "NOT_GRANTED",
+    "production_qualification": "NOT_ESTABLISHED",
+    "rights_notice": "LICENSE.md (package root)"
+  },
+  "workbook_archive_member": "Cannon/Player Character/derived/scale_registry.json",
+  "workbook_source": {
+    "source_path": "ARS 2/Ranks New.xlsx",
+    "source_sha256": "bccaf931340c45f7890bcd89ea30530fb1cbf050427e8105c7b459d8610b7289",
+    "status": "historical_scale_source_requires_ruleset_selection",
+    "sheets": [
+      {
+        "sheet": "Transformed by Data.Page",
+        "headers": [
+          "Item_Type",
+          "Item_Rarity",
+          "Damage",
+          "Weight",
+          "Size",
+          "Material_Condition",
+          "Ability_Human_Scale__Rank",
+          "Ability_Human_Scale__Description",
+          "Ability_Human_Scale__Potential",
+          "Ability_Human_Scale__Capacity",
+          "Skill_Human_Scale__Rank",
+          "Skill_Human_Scale__Description",
+          "Skill_Human_Scale__Difficulty__AlwaysPasses",
+          "Skill_Human_Scale__Difficulty__OperatesAt",
+          "Skill_Human_Scale__Difficulty__BestPossible",
+          "Difficulty_Scale__Skill Difficulty",
+          "Difficulty_Scale__Description__Shorthand",
+          "Difficulty_Scale__Description__Definition",
+          "RuleSets__Ruleset",
+          "RuleSets__Required__Life__-",
+          "RuleSets__Required__Body__-",
+          "RuleSets__Required__Mind__-",
+          "RuleSets__Required__Heart__-",
+          "RuleSets__Required__Soul__-",
+          "Derived_Abilities__Body",
+          "Derived_Abilities__Mind",
+          "Derived_Abilities__Heart",
+          "Derived_Abilities__Soul"
+        ],
+        "records": [
+          {
+            "row": 2,
+            "values": {
+              "Item_Type": "Nominal",
+              "Item_Rarity": "Junk",
+              "Damage": "Ultra Light",
+              "Weight": "Ultra Light",
+              "Size": "Tiny",
+              "Material_Condition": "Destroyed",
+              "Ability_Human_Scale__Rank": "0",
+              "Ability_Human_Scale__Description": "No Function",
+              "Ability_Human_Scale__Potential": "-",
+              "Ability_Human_Scale__Capacity": "Infants",
+              "Skill_Human_Scale__Rank": "0",
+              "Skill_Human_Scale__Description": "No Knowledge",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Nothing",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Trivial",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Extremely Easy",
+              "Difficulty_Scale__Skill Difficulty": "Trivial",
+              "Difficulty_Scale__Description__Shorthand": "Mundane",
+              "Difficulty_Scale__Description__Definition": "It is always possible for almost any person to do under normal circumstances",
+              "RuleSets__Ruleset": "Required",
+              "RuleSets__Required__Life__-": "Life",
+              "Derived_Abilities__Body": "Stature",
+              "Derived_Abilities__Mind": "Intellect",
+              "Derived_Abilities__Heart": "Will",
+              "Derived_Abilities__Soul": "Focus"
+            }
+          },
+          {
+            "row": 3,
+            "values": {
+              "Item_Type": "Illusion",
+              "Item_Rarity": "Ubiquitous",
+              "Damage": "Light",
+              "Weight": "Light",
+              "Size": "Small",
+              "Material_Condition": "Corroded",
+              "Ability_Human_Scale__Rank": "1",
+              "Ability_Human_Scale__Description": "Minimal",
+              "Ability_Human_Scale__Potential": "Fundamental",
+              "Ability_Human_Scale__Capacity": "Toddlers",
+              "Skill_Human_Scale__Rank": "1",
+              "Skill_Human_Scale__Description": "Knowledge of",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Trivial",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Extremely Easy",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Extremely Easy",
+              "Difficulty_Scale__Skill Difficulty": "Easy",
+              "Difficulty_Scale__Description__Shorthand": "Not Difficult at All",
+              "Difficulty_Scale__Description__Definition": "It is almost always possible for an average person with average ability and skill to do",
+              "RuleSets__Ruleset": "Basic Complete",
+              "RuleSets__Required__Life__-": "Life",
+              "RuleSets__Required__Body__-": "Body",
+              "RuleSets__Required__Mind__-": "Mind",
+              "RuleSets__Required__Heart__-": "Heart",
+              "RuleSets__Required__Soul__-": "Soul",
+              "Derived_Abilities__Body": "Size",
+              "Derived_Abilities__Mind": "Wisdom",
+              "Derived_Abilities__Heart": "Resolve",
+              "Derived_Abilities__Soul": "Psyche"
+            }
+          },
+          {
+            "row": 4,
+            "values": {
+              "Item_Type": "Magical",
+              "Item_Rarity": "Common",
+              "Damage": "Mild",
+              "Weight": "Medium",
+              "Size": "Medium",
+              "Material_Condition": "Degraded",
+              "Ability_Human_Scale__Rank": "2",
+              "Ability_Human_Scale__Description": "Very Poor",
+              "Ability_Human_Scale__Potential": "Minor",
+              "Ability_Human_Scale__Capacity": "Young Children/Venerable",
+              "Skill_Human_Scale__Rank": "2",
+              "Skill_Human_Scale__Description": "Exposure to",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Extremely Easy",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Extremely Easy",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Very Easy",
+              "Difficulty_Scale__Skill Difficulty": "Very Easy",
+              "Difficulty_Scale__Description__Shorthand": "Not Difficult",
+              "Difficulty_Scale__Description__Definition": "It is extremely easy for an average person with average skill to do. ",
+              "RuleSets__Ruleset": "Basic CRPG",
+              "RuleSets__Required__Life__-": "Life",
+              "RuleSets__Required__Body__-": "Strength Fitness Perception",
+              "Derived_Abilities__Body": "Might",
+              "Derived_Abilities__Mind": "Eloquence",
+              "Derived_Abilities__Heart": "Insight",
+              "Derived_Abilities__Soul": "Six Sense"
+            }
+          },
+          {
+            "row": 5,
+            "values": {
+              "Item_Type": "Mutant",
+              "Item_Rarity": "Uncommon",
+              "Damage": "Heavy",
+              "Weight": "Heavy",
+              "Size": "Large",
+              "Material_Condition": "Worn",
+              "Ability_Human_Scale__Rank": "3",
+              "Ability_Human_Scale__Description": "Poor",
+              "Ability_Human_Scale__Potential": "Minor",
+              "Ability_Human_Scale__Capacity": "Children/Disabled",
+              "Skill_Human_Scale__Rank": "3",
+              "Skill_Human_Scale__Description": "Comprehension of",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Extremely Easy",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Very Easy",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Easy",
+              "Difficulty_Scale__Skill Difficulty": "Easy Average",
+              "Difficulty_Scale__Description__Shorthand": "Not Very Difficult",
+              "Difficulty_Scale__Description__Definition": "It is easy for an average person with average skill to do. ",
+              "RuleSets__Ruleset": "Elementary",
+              "RuleSets__Required__Life__-": "Life",
+              "RuleSets__Required__Body__-": "Strength Fitness Perception Coordination",
+              "RuleSets__Required__Mind__-": "Reason",
+              "RuleSets__Required__Heart__-": "Personality",
+              "Derived_Abilities__Body": "Fortitude",
+              "Derived_Abilities__Mind": "Attention",
+              "Derived_Abilities__Soul": "Faith"
+            }
+          },
+          {
+            "row": 6,
+            "values": {
+              "Item_Type": "Faery",
+              "Item_Rarity": "Remarkable",
+              "Damage": "Critical",
+              "Weight": "Huge",
+              "Size": "Huge",
+              "Material_Condition": "Poor",
+              "Ability_Human_Scale__Rank": "4",
+              "Ability_Human_Scale__Description": "Below Average",
+              "Ability_Human_Scale__Potential": "Atypical",
+              "Ability_Human_Scale__Capacity": "Young Teen/Elderly",
+              "Skill_Human_Scale__Rank": "4",
+              "Skill_Human_Scale__Description": "Junior Trainee",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Extremely Easy",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Very Easy",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Easier Average",
+              "Difficulty_Scale__Skill Difficulty": "Average",
+              "Difficulty_Scale__Description__Shorthand": "Kind of Difficult ",
+              "Difficulty_Scale__Description__Definition": "It is possible for an average person with average skill to do on average. ",
+              "RuleSets__Ruleset": "Advanced",
+              "RuleSets__Required__Life__-": "Life",
+              "RuleSets__Required__Body__-": "Strength, Fitness, Perception, Coordination",
+              "RuleSets__Required__Mind__-": "Reason",
+              "RuleSets__Required__Heart__-": "Personality, Drive",
+              "RuleSets__Required__Soul__-": "Presence, Essence",
+              "Derived_Abilities__Body": "Agility"
+            }
+          },
+          {
+            "row": 7,
+            "values": {
+              "Item_Type": "Psionic",
+              "Item_Rarity": "Epic",
+              "Damage": "Mortal",
+              "Weight": "Immense",
+              "Size": "Immense",
+              "Material_Condition": "Nominal",
+              "Ability_Human_Scale__Rank": "5",
+              "Ability_Human_Scale__Description": "Average",
+              "Ability_Human_Scale__Potential": "Typical",
+              "Ability_Human_Scale__Capacity": "Teen",
+              "Skill_Human_Scale__Rank": "5",
+              "Skill_Human_Scale__Description": "Trainee",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Very Easy",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Easy",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Average",
+              "Difficulty_Scale__Skill Difficulty": "Hard Average",
+              "Difficulty_Scale__Description__Shorthand": "Difficult ",
+              "Difficulty_Scale__Description__Definition": "It is hard for an average person with average skill to do. ",
+              "RuleSets__Ruleset": "Expert",
+              "RuleSets__Required__Life__-": "Life",
+              "RuleSets__Required__Body__-": "Strength, Fitness, Perception, Coordination",
+              "RuleSets__Required__Mind__-": "Reason, Concentration, Ingenuity",
+              "RuleSets__Required__Heart__-": "Personality, Drive, Empathy",
+              "RuleSets__Required__Soul__-": "Presence, Essence, luck, Intuition",
+              "Derived_Abilities__Body": "Prowess"
+            }
+          },
+          {
+            "row": 8,
+            "values": {
+              "Item_Type": "Living",
+              "Item_Rarity": "Rare",
+              "Damage": "Decimating",
+              "Weight": "Hulking",
+              "Size": "Hulking",
+              "Material_Condition": "Good",
+              "Ability_Human_Scale__Rank": "6",
+              "Ability_Human_Scale__Description": "Above Average",
+              "Ability_Human_Scale__Potential": "Atypical",
+              "Ability_Human_Scale__Capacity": "Young Adult/Senior",
+              "Skill_Human_Scale__Rank": "6",
+              "Skill_Human_Scale__Description": "Advanced Trainee",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Very Easy",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Easier Average",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Average",
+              "Difficulty_Scale__Skill Difficulty": "Hard",
+              "Difficulty_Scale__Description__Shorthand": "Kind of Very Difficult",
+              "Difficulty_Scale__Description__Definition": "It is nearly impossible for an average person with average skill to do. ",
+              "RuleSets__Ruleset": "Specialized",
+              "RuleSets__Required__Life__-": "Life",
+              "RuleSets__Required__Body__-": "Strength, Fitness, Perception, Coordination, Reflexes, Speed",
+              "RuleSets__Required__Mind__-": "Reason, Concentration, Ingenuity, Learning, Memory, Awareness",
+              "RuleSets__Required__Heart__-": "Personality, Drive, Empathy",
+              "RuleSets__Required__Soul__-": "Presence, Essence, luck, Intuition",
+              "Derived_Abilities__Body": "Mobility"
+            }
+          },
+          {
+            "row": 9,
+            "values": {
+              "Item_Type": "Organic",
+              "Item_Rarity": "Legendary",
+              "Damage": "Devastating",
+              "Weight": "Massive",
+              "Size": "Massive",
+              "Material_Condition": "High Quality",
+              "Ability_Human_Scale__Rank": "7",
+              "Ability_Human_Scale__Description": "Great",
+              "Ability_Human_Scale__Potential": "Elite",
+              "Ability_Human_Scale__Capacity": "Adult",
+              "Skill_Human_Scale__Rank": "7",
+              "Skill_Human_Scale__Description": "Senior Trainee",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Very Easy",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Average",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Hard",
+              "Difficulty_Scale__Skill Difficulty": "Very Hard",
+              "Difficulty_Scale__Description__Shorthand": "Very Difficult",
+              "Difficulty_Scale__Description__Definition": "It is impossible for an average person with average skill to do.",
+              "Derived_Abilities__Body": "Movement Speed"
+            }
+          },
+          {
+            "row": 10,
+            "values": {
+              "Item_Type": "Alien",
+              "Item_Rarity": "Mythic",
+              "Damage": "Annihilation",
+              "Weight": "Monstrous",
+              "Size": "Monstrous",
+              "Material_Condition": "Exceptional",
+              "Ability_Human_Scale__Rank": "8",
+              "Ability_Human_Scale__Description": "Exceptional",
+              "Ability_Human_Scale__Potential": "Elite",
+              "Ability_Human_Scale__Capacity": "Adult-Prime",
+              "Skill_Human_Scale__Rank": "8",
+              "Skill_Human_Scale__Description": "Junior Proficient",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Easy",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Average",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Hard",
+              "Difficulty_Scale__Skill Difficulty": "Extremely Hard",
+              "Difficulty_Scale__Description__Shorthand": "Incredibly Difficult",
+              "Difficulty_Scale__Description__Definition": "It takes an unusually gifted and skilled individual to do."
+            }
+          },
+          {
+            "row": 11,
+            "values": {
+              "Item_Type": "Mechanical",
+              "Item_Rarity": "Artifact",
+              "Damage": "Obliterating",
+              "Weight": "Gigantic",
+              "Size": "Gigantic",
+              "Material_Condition": "Exquisite",
+              "Ability_Human_Scale__Rank": "9",
+              "Ability_Human_Scale__Description": "Elite",
+              "Ability_Human_Scale__Potential": "Champion",
+              "Ability_Human_Scale__Capacity": "Adult-Prime",
+              "Skill_Human_Scale__Rank": "9",
+              "Skill_Human_Scale__Description": "Proficient",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Easy",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Average",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Hard",
+              "Difficulty_Scale__Skill Difficulty": "Nearly Impossible",
+              "Difficulty_Scale__Description__Shorthand": "Unbelievably Difficult ",
+              "Difficulty_Scale__Description__Definition": "It is nearly impossible for any human to do.  Requires a lot of luck for the best human with the highest skill do. "
+            }
+          },
+          {
+            "row": 12,
+            "values": {
+              "Item_Type": "Holy",
+              "Item_Rarity": "Unique",
+              "Damage": "Beyond Imagining",
+              "Weight": "Colossal",
+              "Size": "Colossal",
+              "Material_Condition": "Perfect",
+              "Ability_Human_Scale__Rank": "10",
+              "Ability_Human_Scale__Description": "Unique Prodigy",
+              "Ability_Human_Scale__Potential": "Champion",
+              "Ability_Human_Scale__Capacity": "Adult-Prime",
+              "Skill_Human_Scale__Rank": "10",
+              "Skill_Human_Scale__Description": "Advanced Proficient",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Easy",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Average",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Hard",
+              "Difficulty_Scale__Skill Difficulty": "Impossible",
+              "Difficulty_Scale__Description__Shorthand": "Impossibly Difficult",
+              "Difficulty_Scale__Description__Definition": "It is impossible for a normal human of any ability or skill to do.  Requires the best of the best doing a perfect job. "
+            }
+          },
+          {
+            "row": 13,
+            "values": {
+              "Item_Type": "Celestial",
+              "Ability_Human_Scale__Rank": "11",
+              "Ability_Human_Scale__Description": "Minor Heroic",
+              "Ability_Human_Scale__Potential": "Demi-Hero",
+              "Ability_Human_Scale__Capacity": "Adult-Prime",
+              "Skill_Human_Scale__Rank": "11",
+              "Skill_Human_Scale__Description": "Senior Proficient",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Easy",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Harder Average",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Very Hard",
+              "Difficulty_Scale__Skill Difficulty": "Heroic",
+              "Difficulty_Scale__Description__Shorthand": "Hero Difficult ",
+              "Difficulty_Scale__Description__Definition": "It takes a hero to do.  Only human heroes of legend could do this."
+            }
+          },
+          {
+            "row": 14,
+            "values": {
+              "Item_Type": "Lunar",
+              "Ability_Human_Scale__Rank": "12",
+              "Ability_Human_Scale__Description": "Lesser Heroic",
+              "Ability_Human_Scale__Potential": "Demi-Hero",
+              "Ability_Human_Scale__Capacity": "Adult-Prime",
+              "Skill_Human_Scale__Rank": "12",
+              "Skill_Human_Scale__Description": "Junior Expert",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Easier Average",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Harder Average",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Very Hard",
+              "Difficulty_Scale__Skill Difficulty": "Miraculous",
+              "Difficulty_Scale__Description__Shorthand": "Miracle Difficult",
+              "Difficulty_Scale__Description__Definition": "It takes a mega-being to perform miracles."
+            }
+          },
+          {
+            "row": 15,
+            "values": {
+              "Item_Type": "Divine",
+              "Ability_Human_Scale__Rank": "13",
+              "Ability_Human_Scale__Description": "Heroic",
+              "Ability_Human_Scale__Potential": "Hero",
+              "Ability_Human_Scale__Capacity": "Adult-Prime",
+              "Skill_Human_Scale__Rank": "13",
+              "Skill_Human_Scale__Description": "Expert",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Easier Average",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Harder Average",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Very Hard"
+            }
+          },
+          {
+            "row": 16,
+            "values": {
+              "Item_Type": "Relic",
+              "Ability_Human_Scale__Rank": "14",
+              "Ability_Human_Scale__Description": "Major Heroic",
+              "Ability_Human_Scale__Potential": "Hero",
+              "Ability_Human_Scale__Capacity": "Adult-Prime",
+              "Skill_Human_Scale__Rank": "14",
+              "Skill_Human_Scale__Description": "Advanced Expert",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Easier Average",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Harder Average",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Extremely Hard"
+            }
+          },
+          {
+            "row": 17,
+            "values": {
+              "Ability_Human_Scale__Rank": "15",
+              "Ability_Human_Scale__Description": "Greater Heroic",
+              "Ability_Human_Scale__Potential": "Idol",
+              "Ability_Human_Scale__Capacity": "Adult-Prime",
+              "Skill_Human_Scale__Rank": "15",
+              "Skill_Human_Scale__Description": "Senior Expert",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Easier Average",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Hard",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Extremely Hard"
+            }
+          },
+          {
+            "row": 18,
+            "values": {
+              "Ability_Human_Scale__Rank": "16-30",
+              "Ability_Human_Scale__Description": "Super Heroic",
+              "Ability_Human_Scale__Potential": "Super Heroic",
+              "Ability_Human_Scale__Capacity": "Adult-Prime",
+              "Skill_Human_Scale__Rank": "16",
+              "Skill_Human_Scale__Description": "Junior Master",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Average",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Hard",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Extremely Hard"
+            }
+          },
+          {
+            "row": 19,
+            "values": {
+              "Ability_Human_Scale__Rank": "31+",
+              "Ability_Human_Scale__Description": "Omega",
+              "Ability_Human_Scale__Potential": "Mega-Being",
+              "Ability_Human_Scale__Capacity": "Adult-Prime",
+              "Skill_Human_Scale__Rank": "17",
+              "Skill_Human_Scale__Description": "Master",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Average",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Hard",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Extremely Hard"
+            }
+          },
+          {
+            "row": 20,
+            "values": {
+              "Skill_Human_Scale__Rank": "18",
+              "Skill_Human_Scale__Description": "Advanced Master",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Average",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Hard",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Nearly Impossible"
+            }
+          },
+          {
+            "row": 21,
+            "values": {
+              "Skill_Human_Scale__Rank": "19",
+              "Skill_Human_Scale__Description": "Senior Master",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Average",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Very Hard",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Nearly Impossible"
+            }
+          },
+          {
+            "row": 22,
+            "values": {
+              "Skill_Human_Scale__Rank": "20",
+              "Skill_Human_Scale__Description": "Grand Master",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Average",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Very Hard",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Impossible"
+            }
+          },
+          {
+            "row": 23,
+            "values": {
+              "Skill_Human_Scale__Rank": "21-22",
+              "Skill_Human_Scale__Description": "Minor Heroic Master",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Hard",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Extremely Hard",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Heroic"
+            }
+          },
+          {
+            "row": 24,
+            "values": {
+              "Skill_Human_Scale__Rank": "23-24",
+              "Skill_Human_Scale__Description": "Lesser Heroic Master",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Hard",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Extremely Hard",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Heroic"
+            }
+          },
+          {
+            "row": 25,
+            "values": {
+              "Skill_Human_Scale__Rank": "25-26",
+              "Skill_Human_Scale__Description": "Heroic Master",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Hard",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Impossible",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Heroic"
+            }
+          },
+          {
+            "row": 26,
+            "values": {
+              "Skill_Human_Scale__Rank": "27-28",
+              "Skill_Human_Scale__Description": "Greater Heroic Master",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Very Hard",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Impossible",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Heroic"
+            }
+          },
+          {
+            "row": 27,
+            "values": {
+              "Skill_Human_Scale__Rank": "29-30",
+              "Skill_Human_Scale__Description": "Major Heroic Master",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Very Hard",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Heroic",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Heroic"
+            }
+          },
+          {
+            "row": 28,
+            "values": {
+              "Skill_Human_Scale__Rank": "31-60",
+              "Skill_Human_Scale__Description": "Class Super Heroic",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Heroic",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Super Heroic",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Super Heroic"
+            }
+          },
+          {
+            "row": 29,
+            "values": {
+              "Skill_Human_Scale__Rank": "61+",
+              "Skill_Human_Scale__Description": "Class Mega-Being",
+              "Skill_Human_Scale__Difficulty__AlwaysPasses": "Super Heroic",
+              "Skill_Human_Scale__Difficulty__OperatesAt": "Miraculous",
+              "Skill_Human_Scale__Difficulty__BestPossible": "Miraculous"
+            }
+          }
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "headers": [
+          "RuleSets\\Ruleset",
+          "RuleSets\\Required\\Life",
+          "RuleSets\\Required\\Body",
+          "RuleSets\\Required\\Mind",
+          "RuleSets\\Required\\Heart",
+          "RuleSets\\Required\\Soul"
+        ],
+        "records": [
+          {
+            "row": 2,
+            "values": {
+              "RuleSets\\Ruleset": "Required",
+              "RuleSets\\Required\\Life": "Life"
+            }
+          },
+          {
+            "row": 3,
+            "values": {
+              "RuleSets\\Ruleset": "Basic Complete",
+              "RuleSets\\Required\\Life": "Life",
+              "RuleSets\\Required\\Body": "Body",
+              "RuleSets\\Required\\Mind": "Mind",
+              "RuleSets\\Required\\Heart": "Heart",
+              "RuleSets\\Required\\Soul": "Soul"
+            }
+          },
+          {
+            "row": 4,
+            "values": {
+              "RuleSets\\Ruleset": "Basic CRPG",
+              "RuleSets\\Required\\Life": "Life",
+              "RuleSets\\Required\\Body": "Strength Fitness Perception"
+            }
+          },
+          {
+            "row": 5,
+            "values": {
+              "RuleSets\\Ruleset": "Elementary",
+              "RuleSets\\Required\\Life": "Life",
+              "RuleSets\\Required\\Body": "Strength Fitness Perception Coordination",
+              "RuleSets\\Required\\Mind": "Reason",
+              "RuleSets\\Required\\Heart": "Personality"
+            }
+          },
+          {
+            "row": 6,
+            "values": {
+              "RuleSets\\Ruleset": "Advanced",
+              "RuleSets\\Required\\Life": "Life",
+              "RuleSets\\Required\\Body": "Strength, Fitness, Perception, Coordination",
+              "RuleSets\\Required\\Mind": "Reason",
+              "RuleSets\\Required\\Heart": "Personality, Drive",
+              "RuleSets\\Required\\Soul": "Presence, Essence"
+            }
+          },
+          {
+            "row": 7,
+            "values": {
+              "RuleSets\\Ruleset": "Expert",
+              "RuleSets\\Required\\Life": "Life",
+              "RuleSets\\Required\\Body": "Strength, Fitness, Perception, Coordination",
+              "RuleSets\\Required\\Mind": "Reason, Concentration, Ingenuity",
+              "RuleSets\\Required\\Heart": "Personality, Drive, Empathy",
+              "RuleSets\\Required\\Soul": "Presence, Essence, luck, Intuition"
+            }
+          },
+          {
+            "row": 8,
+            "values": {
+              "RuleSets\\Ruleset": "Specialized",
+              "RuleSets\\Required\\Life": "Life",
+              "RuleSets\\Required\\Body": "Strength, Fitness, Perception, Coordination, Reflexes, Speed",
+              "RuleSets\\Required\\Mind": "Reason, Concentration, Ingenuity, Learning, Memory, Awareness",
+              "RuleSets\\Required\\Heart": "Personality, Drive, Empathy",
+              "RuleSets\\Required\\Soul": "Presence, Essence, luck, Intuition"
+            }
+          }
+        ]
+      },
+      {
+        "sheet": "Sheet7",
+        "headers": [
+          "Derived\\Abilities\\Body",
+          "Derived\\Abilities\\Mind",
+          "Derived\\Abilities\\Heart",
+          "Derived\\Abilities\\Soul"
+        ],
+        "records": [
+          {
+            "row": 2,
+            "values": {
+              "Derived\\Abilities\\Body": "Stature",
+              "Derived\\Abilities\\Mind": "Intellect",
+              "Derived\\Abilities\\Heart": "Will",
+              "Derived\\Abilities\\Soul": "Focus"
+            }
+          },
+          {
+            "row": 3,
+            "values": {
+              "Derived\\Abilities\\Body": "Size",
+              "Derived\\Abilities\\Mind": "Wisdom",
+              "Derived\\Abilities\\Heart": "Resolve",
+              "Derived\\Abilities\\Soul": "Psyche"
+            }
+          },
+          {
+            "row": 4,
+            "values": {
+              "Derived\\Abilities\\Body": "Might",
+              "Derived\\Abilities\\Mind": "Eloquence",
+              "Derived\\Abilities\\Heart": "Insight",
+              "Derived\\Abilities\\Soul": "Six Sense"
+            }
+          },
+          {
+            "row": 5,
+            "values": {
+              "Derived\\Abilities\\Body": "Fortitude",
+              "Derived\\Abilities\\Mind": "Attention",
+              "Derived\\Abilities\\Soul": "Faith"
+            }
+          },
+          {
+            "row": 6,
+            "values": {
+              "Derived\\Abilities\\Body": "Agility"
+            }
+          },
+          {
+            "row": 7,
+            "values": {
+              "Derived\\Abilities\\Body": "Prowess"
+            }
+          },
+          {
+            "row": 8,
+            "values": {
+              "Derived\\Abilities\\Body": "Mobility"
+            }
+          },
+          {
+            "row": 9,
+            "values": {
+              "Derived\\Abilities\\Body": "Movement Speed"
+            }
+          }
+        ]
+      },
+      {
+        "sheet": "Sheet4",
+        "headers": [
+          "Ability\\Human\\Scale\\Rank",
+          "Ability\\Human\\Scale\\Description",
+          "Ability\\Human\\Scale\\Potential",
+          "Ability\\Human\\Scale\\Capacity"
+        ],
+        "records": [
+          {
+            "row": 2,
+            "values": {
+              "Ability\\Human\\Scale\\Rank": "0",
+              "Ability\\Human\\Scale\\Description": "No Function",
+              "Ability\\Human\\Scale\\Potential": "-",
+              "Ability\\Human\\Scale\\Capacity": "Infants"
+            }
+          },
+          {
+            "row": 3,
+            "values": {
+              "Ability\\Human\\Scale\\Rank": "1",
+              "Ability\\Human\\Scale\\Description": "Minimal",
+              "Ability\\Human\\Scale\\Potential": "Fundamental",
+              "Ability\\Human\\Scale\\Capacity": "Toddlers"
+            }
+          },
+          {
+            "row": 4,
+            "values": {
+              "Ability\\Human\\Scale\\Rank": "2",
+              "Ability\\Human\\Scale\\Description": "Very Poor",
+              "Ability\\Human\\Scale\\Potential": "Minor",
+              "Ability\\Human\\Scale\\Capacity": "Young Children/Venerable"
+            }
+          },
+          {
+            "row": 5,
+            "values": {
+              "Ability\\Human\\Scale\\Rank": "3",
+              "Ability\\Human\\Scale\\Description": "Poor",
+              "Ability\\Human\\Scale\\Potential": "Minor",
+              "Ability\\Human\\Scale\\Capacity": "Children/Disabled"
+            }
+          },
+          {
+            "row": 6,
+            "values": {
+              "Ability\\Human\\Scale\\Rank": "4",
+              "Ability\\Human\\Scale\\Description": "Below Average",
+              "Ability\\Human\\Scale\\Potential": "Atypical",
+              "Ability\\Human\\Scale\\Capacity": "Young Teen/Elderly"
+            }
+          },
+          {
+            "row": 7,
+            "values": {
+              "Ability\\Human\\Scale\\Rank": "5",
+              "Ability\\Human\\Scale\\Description": "Average",
+              "Ability\\Human\\Scale\\Potential": "Typical",
+              "Ability\\Human\\Scale\\Capacity": "Teen"
+            }
+          },
+          {
+            "row": 8,
+            "values": {
+              "Ability\\Human\\Scale\\Rank": "6",
+              "Ability\\Human\\Scale\\Description": "Above Average",
+              "Ability\\Human\\Scale\\Potential": "Atypical",
+              "Ability\\Human\\Scale\\Capacity": "Young Adult/Senior"
+            }
+          },
+          {
+            "row": 9,
+            "values": {
+              "Ability\\Human\\Scale\\Rank": "7",
+              "Ability\\Human\\Scale\\Description": "Great",
+              "Ability\\Human\\Scale\\Potential": "Elite",
+              "Ability\\Human\\Scale\\Capacity": "Adult"
+            }
+          },
+          {
+            "row": 10,
+            "values": {
+              "Ability\\Human\\Scale\\Rank": "8",
+              "Ability\\Human\\Scale\\Description": "Exceptional",
+              "Ability\\Human\\Scale\\Potential": "Elite",
+              "Ability\\Human\\Scale\\Capacity": "Adult-Prime"
+            }
+          },
+          {
+            "row": 11,
+            "values": {
+              "Ability\\Human\\Scale\\Rank": "9",
+              "Ability\\Human\\Scale\\Description": "Elite",
+              "Ability\\Human\\Scale\\Potential": "Champion",
+              "Ability\\Human\\Scale\\Capacity": "Adult-Prime"
+            }
+          },
+          {
+            "row": 12,
+            "values": {
+              "Ability\\Human\\Scale\\Rank": "10",
+              "Ability\\Human\\Scale\\Description": "Unique Prodigy",
+              "Ability\\Human\\Scale\\Potential": "Champion",
+              "Ability\\Human\\Scale\\Capacity": "Adult-Prime"
+            }
+          },
+          {
+            "row": 13,
+            "values": {
+              "Ability\\Human\\Scale\\Rank": "11",
+              "Ability\\Human\\Scale\\Description": "Minor Heroic",
+              "Ability\\Human\\Scale\\Potential": "Demi-Hero",
+              "Ability\\Human\\Scale\\Capacity": "Adult-Prime"
+            }
+          },
+          {
+            "row": 14,
+            "values": {
+              "Ability\\Human\\Scale\\Rank": "12",
+              "Ability\\Human\\Scale\\Description": "Lesser Heroic",
+              "Ability\\Human\\Scale\\Potential": "Demi-Hero",
+              "Ability\\Human\\Scale\\Capacity": "Adult-Prime"
+            }
+          },
+          {
+            "row": 15,
+            "values": {
+              "Ability\\Human\\Scale\\Rank": "13",
+              "Ability\\Human\\Scale\\Description": "Heroic",
+              "Ability\\Human\\Scale\\Potential": "Hero",
+              "Ability\\Human\\Scale\\Capacity": "Adult-Prime"
+            }
+          },
+          {
+            "row": 16,
+            "values": {
+              "Ability\\Human\\Scale\\Rank": "14",
+              "Ability\\Human\\Scale\\Description": "Major Heroic",
+              "Ability\\Human\\Scale\\Potential": "Hero",
+              "Ability\\Human\\Scale\\Capacity": "Adult-Prime"
+            }
+          },
+          {
+            "row": 17,
+            "values": {
+              "Ability\\Human\\Scale\\Rank": "15",
+              "Ability\\Human\\Scale\\Description": "Greater Heroic",
+              "Ability\\Human\\Scale\\Potential": "Idol",
+              "Ability\\Human\\Scale\\Capacity": "Adult-Prime"
+            }
+          },
+          {
+            "row": 18,
+            "values": {
+              "Ability\\Human\\Scale\\Rank": "16-30",
+              "Ability\\Human\\Scale\\Description": "Super Heroic",
+              "Ability\\Human\\Scale\\Potential": "Super Heroic",
+              "Ability\\Human\\Scale\\Capacity": "Adult-Prime"
+            }
+          },
+          {
+            "row": 19,
+            "values": {
+              "Ability\\Human\\Scale\\Rank": "31+",
+              "Ability\\Human\\Scale\\Description": "Omega",
+              "Ability\\Human\\Scale\\Potential": "Mega-Being",
+              "Ability\\Human\\Scale\\Capacity": "Adult-Prime"
+            }
+          }
+        ]
+      },
+      {
+        "sheet": "Sheet5",
+        "headers": [
+          "Skill\\Human\\Scale\\Rank",
+          "Skill\\Human\\Scale\\Description",
+          "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses",
+          "Skill\\Human\\Scale\\Difficulty\\OperatesAt",
+          "Skill\\Human\\Scale\\Difficulty\\BestPossible"
+        ],
+        "records": [
+          {
+            "row": 2,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "0",
+              "Skill\\Human\\Scale\\Description": "No Knowledge",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Nothing",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Trivial",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Extremely Easy"
+            }
+          },
+          {
+            "row": 3,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "1",
+              "Skill\\Human\\Scale\\Description": "Knowledge of",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Trivial",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Extremely Easy",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Extremely Easy"
+            }
+          },
+          {
+            "row": 4,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "2",
+              "Skill\\Human\\Scale\\Description": "Exposure to",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Extremely Easy",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Extremely Easy",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Very Easy"
+            }
+          },
+          {
+            "row": 5,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "3",
+              "Skill\\Human\\Scale\\Description": "Comprehension of",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Extremely Easy",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Very Easy",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Easy"
+            }
+          },
+          {
+            "row": 6,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "4",
+              "Skill\\Human\\Scale\\Description": "Junior Trainee",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Extremely Easy",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Very Easy",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Easier Average"
+            }
+          },
+          {
+            "row": 7,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "5",
+              "Skill\\Human\\Scale\\Description": "Trainee",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Very Easy",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Easy",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Average"
+            }
+          },
+          {
+            "row": 8,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "6",
+              "Skill\\Human\\Scale\\Description": "Advanced Trainee",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Very Easy",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Easier Average",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Average"
+            }
+          },
+          {
+            "row": 9,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "7",
+              "Skill\\Human\\Scale\\Description": "Senior Trainee",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Very Easy",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Average",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Hard"
+            }
+          },
+          {
+            "row": 10,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "8",
+              "Skill\\Human\\Scale\\Description": "Junior Proficient",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Easy",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Average",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Hard"
+            }
+          },
+          {
+            "row": 11,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "9",
+              "Skill\\Human\\Scale\\Description": "Proficient",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Easy",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Average",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Hard"
+            }
+          },
+          {
+            "row": 12,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "10",
+              "Skill\\Human\\Scale\\Description": "Advanced Proficient",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Easy",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Average",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Hard"
+            }
+          },
+          {
+            "row": 13,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "11",
+              "Skill\\Human\\Scale\\Description": "Senior Proficient",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Easy",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Harder Average",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Very Hard"
+            }
+          },
+          {
+            "row": 14,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "12",
+              "Skill\\Human\\Scale\\Description": "Junior Expert",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Easier Average",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Harder Average",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Very Hard"
+            }
+          },
+          {
+            "row": 15,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "13",
+              "Skill\\Human\\Scale\\Description": "Expert",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Easier Average",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Harder Average",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Very Hard"
+            }
+          },
+          {
+            "row": 16,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "14",
+              "Skill\\Human\\Scale\\Description": "Advanced Expert",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Easier Average",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Harder Average",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Extremely Hard"
+            }
+          },
+          {
+            "row": 17,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "15",
+              "Skill\\Human\\Scale\\Description": "Senior Expert",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Easier Average",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Hard",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Extremely Hard"
+            }
+          },
+          {
+            "row": 18,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "16",
+              "Skill\\Human\\Scale\\Description": "Junior Master",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Average",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Hard",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Extremely Hard"
+            }
+          },
+          {
+            "row": 19,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "17",
+              "Skill\\Human\\Scale\\Description": "Master",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Average",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Hard",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Extremely Hard"
+            }
+          },
+          {
+            "row": 20,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "18",
+              "Skill\\Human\\Scale\\Description": "Advanced Master",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Average",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Hard",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Nearly Impossible"
+            }
+          },
+          {
+            "row": 21,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "19",
+              "Skill\\Human\\Scale\\Description": "Senior Master",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Average",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Very Hard",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Nearly Impossible"
+            }
+          },
+          {
+            "row": 22,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "20",
+              "Skill\\Human\\Scale\\Description": "Grand Master",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Average",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Very Hard",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Impossible"
+            }
+          },
+          {
+            "row": 23,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "21-22",
+              "Skill\\Human\\Scale\\Description": "Minor Heroic Master",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Hard",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Extremely Hard",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Heroic"
+            }
+          },
+          {
+            "row": 24,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "23-24",
+              "Skill\\Human\\Scale\\Description": "Lesser Heroic Master",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Hard",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Extremely Hard",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Heroic"
+            }
+          },
+          {
+            "row": 25,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "25-26",
+              "Skill\\Human\\Scale\\Description": "Heroic Master",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Hard",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Impossible",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Heroic"
+            }
+          },
+          {
+            "row": 26,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "27-28",
+              "Skill\\Human\\Scale\\Description": "Greater Heroic Master",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Very Hard",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Impossible",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Heroic"
+            }
+          },
+          {
+            "row": 27,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "29-30",
+              "Skill\\Human\\Scale\\Description": "Major Heroic Master",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Very Hard",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Heroic",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Heroic"
+            }
+          },
+          {
+            "row": 28,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "31-60",
+              "Skill\\Human\\Scale\\Description": "Class Super Heroic",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Heroic",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Super Heroic",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Super Heroic"
+            }
+          },
+          {
+            "row": 29,
+            "values": {
+              "Skill\\Human\\Scale\\Rank": "61+",
+              "Skill\\Human\\Scale\\Description": "Class Mega-Being",
+              "Skill\\Human\\Scale\\Difficulty\\AlwaysPasses": "Super Heroic",
+              "Skill\\Human\\Scale\\Difficulty\\OperatesAt": "Miraculous",
+              "Skill\\Human\\Scale\\Difficulty\\BestPossible": "Miraculous"
+            }
+          }
+        ]
+      },
+      {
+        "sheet": "Sheet6",
+        "headers": [
+          "Difficulty\\Scale\\Skill Difficulty",
+          "Difficulty\\Scale\\Description\\Shorthand",
+          "Difficulty\\Scale\\Description\\Definition"
+        ],
+        "records": [
+          {
+            "row": 2,
+            "values": {
+              "Difficulty\\Scale\\Skill Difficulty": "Trivial",
+              "Difficulty\\Scale\\Description\\Shorthand": "Mundane",
+              "Difficulty\\Scale\\Description\\Definition": "It is always possible for almost any person to do under normal circumstances"
+            }
+          },
+          {
+            "row": 3,
+            "values": {
+              "Difficulty\\Scale\\Skill Difficulty": "Easy",
+              "Difficulty\\Scale\\Description\\Shorthand": "Not Difficult at All",
+              "Difficulty\\Scale\\Description\\Definition": "It is almost always possible for an average person with average ability and skill to do"
+            }
+          },
+          {
+            "row": 4,
+            "values": {
+              "Difficulty\\Scale\\Skill Difficulty": "Very Easy",
+              "Difficulty\\Scale\\Description\\Shorthand": "Not Difficult",
+              "Difficulty\\Scale\\Description\\Definition": "It is extremely easy for an average person with average skill to do. "
+            }
+          },
+          {
+            "row": 5,
+            "values": {
+              "Difficulty\\Scale\\Skill Difficulty": "Easy Average",
+              "Difficulty\\Scale\\Description\\Shorthand": "Not Very Difficult",
+              "Difficulty\\Scale\\Description\\Definition": "It is easy for an average person with average skill to do. "
+            }
+          },
+          {
+            "row": 6,
+            "values": {
+              "Difficulty\\Scale\\Skill Difficulty": "Average",
+              "Difficulty\\Scale\\Description\\Shorthand": "Kind of Difficult ",
+              "Difficulty\\Scale\\Description\\Definition": "It is possible for an average person with average skill to do on average. "
+            }
+          },
+          {
+            "row": 7,
+            "values": {
+              "Difficulty\\Scale\\Skill Difficulty": "Hard Average",
+              "Difficulty\\Scale\\Description\\Shorthand": "Difficult ",
+              "Difficulty\\Scale\\Description\\Definition": "It is hard for an average person with average skill to do. "
+            }
+          },
+          {
+            "row": 8,
+            "values": {
+              "Difficulty\\Scale\\Skill Difficulty": "Hard",
+              "Difficulty\\Scale\\Description\\Shorthand": "Kind of Very Difficult",
+              "Difficulty\\Scale\\Description\\Definition": "It is nearly impossible for an average person with average skill to do. "
+            }
+          },
+          {
+            "row": 9,
+            "values": {
+              "Difficulty\\Scale\\Skill Difficulty": "Very Hard",
+              "Difficulty\\Scale\\Description\\Shorthand": "Very Difficult",
+              "Difficulty\\Scale\\Description\\Definition": "It is impossible for an average person with average skill to do."
+            }
+          },
+          {
+            "row": 10,
+            "values": {
+              "Difficulty\\Scale\\Skill Difficulty": "Extremely Hard",
+              "Difficulty\\Scale\\Description\\Shorthand": "Incredibly Difficult",
+              "Difficulty\\Scale\\Description\\Definition": "It takes an unusually gifted and skilled individual to do."
+            }
+          },
+          {
+            "row": 11,
+            "values": {
+              "Difficulty\\Scale\\Skill Difficulty": "Nearly Impossible",
+              "Difficulty\\Scale\\Description\\Shorthand": "Unbelievably Difficult ",
+              "Difficulty\\Scale\\Description\\Definition": "It is nearly impossible for any human to do.  Requires a lot of luck for the best human with the highest skill do. "
+            }
+          },
+          {
+            "row": 12,
+            "values": {
+              "Difficulty\\Scale\\Skill Difficulty": "Impossible",
+              "Difficulty\\Scale\\Description\\Shorthand": "Impossibly Difficult",
+              "Difficulty\\Scale\\Description\\Definition": "It is impossible for a normal human of any ability or skill to do.  Requires the best of the best doing a perfect job. "
+            }
+          },
+          {
+            "row": 13,
+            "values": {
+              "Difficulty\\Scale\\Skill Difficulty": "Heroic",
+              "Difficulty\\Scale\\Description\\Shorthand": "Hero Difficult ",
+              "Difficulty\\Scale\\Description\\Definition": "It takes a hero to do.  Only human heroes of legend could do this."
+            }
+          },
+          {
+            "row": 14,
+            "values": {
+              "Difficulty\\Scale\\Skill Difficulty": "Miraculous",
+              "Difficulty\\Scale\\Description\\Shorthand": "Miracle Difficult",
+              "Difficulty\\Scale\\Description\\Definition": "It takes a mega-being to perform miracles."
+            }
+          }
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "headers": [
+          "Item\\Type"
+        ],
+        "records": [
+          {
+            "row": 2,
+            "values": {
+              "Item\\Type": "Nominal"
+            }
+          },
+          {
+            "row": 3,
+            "values": {
+              "Item\\Type": "Illusion"
+            }
+          },
+          {
+            "row": 4,
+            "values": {
+              "Item\\Type": "Magical"
+            }
+          },
+          {
+            "row": 5,
+            "values": {
+              "Item\\Type": "Mutant"
+            }
+          },
+          {
+            "row": 6,
+            "values": {
+              "Item\\Type": "Faery"
+            }
+          },
+          {
+            "row": 7,
+            "values": {
+              "Item\\Type": "Psionic"
+            }
+          },
+          {
+            "row": 8,
+            "values": {
+              "Item\\Type": "Living"
+            }
+          },
+          {
+            "row": 9,
+            "values": {
+              "Item\\Type": "Organic"
+            }
+          },
+          {
+            "row": 10,
+            "values": {
+              "Item\\Type": "Alien"
+            }
+          },
+          {
+            "row": 11,
+            "values": {
+              "Item\\Type": "Mechanical"
+            }
+          },
+          {
+            "row": 12,
+            "values": {
+              "Item\\Type": "Holy"
+            }
+          },
+          {
+            "row": 13,
+            "values": {
+              "Item\\Type": "Celestial"
+            }
+          },
+          {
+            "row": 14,
+            "values": {
+              "Item\\Type": "Lunar"
+            }
+          },
+          {
+            "row": 15,
+            "values": {
+              "Item\\Type": "Divine"
+            }
+          },
+          {
+            "row": 16,
+            "values": {
+              "Item\\Type": "Relic"
+            }
+          }
+        ]
+      },
+      {
+        "sheet": "Sheet3",
+        "headers": [
+          "Item\\Rarity",
+          "Material\\Condition",
+          "Damage",
+          "Weight",
+          "Size"
+        ],
+        "records": [
+          {
+            "row": 2,
+            "values": {
+              "Item\\Rarity": "Junk",
+              "Material\\Condition": "Destroyed",
+              "Damage": "Ultra Light",
+              "Weight": "Ultra Light",
+              "Size": "Tiny"
+            }
+          },
+          {
+            "row": 3,
+            "values": {
+              "Item\\Rarity": "Ubiquitous",
+              "Material\\Condition": "Corroded",
+              "Damage": "Light",
+              "Weight": "Light",
+              "Size": "Small"
+            }
+          },
+          {
+            "row": 4,
+            "values": {
+              "Item\\Rarity": "Common",
+              "Material\\Condition": "Degraded",
+              "Damage": "Mild",
+              "Weight": "Medium",
+              "Size": "Medium"
+            }
+          },
+          {
+            "row": 5,
+            "values": {
+              "Item\\Rarity": "Uncommon",
+              "Material\\Condition": "Worn",
+              "Damage": "Heavy",
+              "Weight": "Heavy",
+              "Size": "Large"
+            }
+          },
+          {
+            "row": 6,
+            "values": {
+              "Item\\Rarity": "Remarkable",
+              "Material\\Condition": "Poor",
+              "Damage": "Critical",
+              "Weight": "Huge",
+              "Size": "Huge"
+            }
+          },
+          {
+            "row": 7,
+            "values": {
+              "Item\\Rarity": "Epic",
+              "Material\\Condition": "Nominal",
+              "Damage": "Mortal",
+              "Weight": "Immense",
+              "Size": "Immense"
+            }
+          },
+          {
+            "row": 8,
+            "values": {
+              "Item\\Rarity": "Rare",
+              "Material\\Condition": "Good",
+              "Damage": "Decimating",
+              "Weight": "Hulking",
+              "Size": "Hulking"
+            }
+          },
+          {
+            "row": 9,
+            "values": {
+              "Item\\Rarity": "Legendary",
+              "Material\\Condition": "High Quality",
+              "Damage": "Devastating",
+              "Weight": "Massive",
+              "Size": "Massive"
+            }
+          },
+          {
+            "row": 10,
+            "values": {
+              "Item\\Rarity": "Mythic",
+              "Material\\Condition": "Exceptional",
+              "Damage": "Annihilation",
+              "Weight": "Monstrous",
+              "Size": "Monstrous"
+            }
+          },
+          {
+            "row": 11,
+            "values": {
+              "Item\\Rarity": "Artifact",
+              "Material\\Condition": "Exquisite",
+              "Damage": "Obliterating",
+              "Weight": "Gigantic",
+              "Size": "Gigantic"
+            }
+          },
+          {
+            "row": 12,
+            "values": {
+              "Item\\Rarity": "Unique",
+              "Material\\Condition": "Perfect",
+              "Damage": "Beyond Imagining",
+              "Weight": "Colossal",
+              "Size": "Colossal"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "technical_archive_member": "Cannon/derived/technical_character_frameworks.json",
+  "technical_sources": [
+    {
+      "source_path": "ARS 2/Mega Being.docx",
+      "source_sha256": "f8b4da78f36fdc5e4fdc81ec5725a50994e1ba14bb4a4544a234d0a7fdf295bc",
+      "records": [
+        {
+          "locator": "paragraph:0",
+          "text": "Human Scale"
+        },
+        {
+          "locator": "paragraph:1",
+          "text": "Humans are used as a standard for scaling in Abilities. Humans can be separated into normal, or what is truly possible by humans, what heroes in movies and books can do. The normal scale of abilities for an unaltered human has a hard limit of Rank 20, with 99.9% of the population falling between Rank 1 and Rank 15. Those with Rank 15 abilities and above are the best in their field. Those of Rank 20 are the record holders. Ranks 21-25 are held for heroic humans. These are humans that exhibit abilities that are believable but, unattainable in reality by humans."
+        },
+        {
+          "locator": "paragraph:2",
+          "text": "Normal Beings"
+        },
+        {
+          "locator": "paragraph:3",
+          "text": "A normal being is any being with Abilities with Ranks 1 to 39. This will account for nearly all known human relative sized beings."
+        },
+        {
+          "locator": "paragraph:4",
+          "text": "Mega-Beings"
+        },
+        {
+          "locator": "paragraph:5",
+          "text": "A being with any Ability above 40 is considered a Mega-Being. They will exhibit traits that place them far beyond what is ‘humanly’ possible. What can a Mega-Being do? A Mega-Being with 100 Intellect can build a machine that creates beings with all Abilities at Rank 50, in essence a Mega-Being factory. At Rank 50 Might a Mega-Being can lift 20 tons and wield a 1-ton object at Rank 100 they can lift a 20,000-ton object and wield a 1,000-ton object. Mega-Beings will most likely be regarded as gods by lesser beings."
+        }
+      ],
+      "status": "historical_technical_source_not_admitted"
+    },
+    {
+      "source_path": "ARS/Being Ranks.docx",
+      "source_sha256": "9f8ca3a32e34cc839df7704ca073a3e3cfb2c6a0a328f74c3d6f3a166c0e6a9c",
+      "records": [
+        {
+          "locator": "paragraph:0",
+          "text": "The following is a list of superiority, the one above can defeat all the ones bellow in combat without combat needing to be tested, unless otherwise stated. It takes about 12 of a previous level to defeat one above then multiplied by level until desired level."
+        },
+        {
+          "locator": "paragraph:4",
+          "text": "Minimum of how many it takes to kill a god."
+        },
+        {
+          "locator": "paragraph:5",
+          "text": "🌣 God’s Gift Will Not Fight"
+        },
+        {
+          "locator": "paragraph:6",
+          "text": "1 ⚛ Mega-Being to Defeat 1 ⚛ Mega-Being"
+        },
+        {
+          "locator": "paragraph:7",
+          "text": "12 ❂ Super-Hero to Defeat 1 ⚛ Mega-Being"
+        },
+        {
+          "locator": "paragraph:8",
+          "text": "144 ✵ Hero to Defeat 1 ⚛ Mega-Being"
+        },
+        {
+          "locator": "paragraph:9",
+          "text": "1,728 🟍 Demi-Hero to Defeat 1 ⚛ Mega-Being"
+        },
+        {
+          "locator": "paragraph:10",
+          "text": "20,736 ✯ Champion to Defeat 1 ⚛ Mega-Being"
+        },
+        {
+          "locator": "paragraph:11",
+          "text": "248,832 🟈 Elite to Defeat 1 ⚛ Mega-Being"
+        },
+        {
+          "locator": "paragraph:12",
+          "text": "2,985,984 ❁ Mortal to Defeat 1 ⚛ Mega-Being"
+        },
+        {
+          "locator": "paragraph:13",
+          "text": "35,831,808 🌸 Minor to Defeat 1 ⚛ Mega-Being"
+        },
+        {
+          "locator": "paragraph:14",
+          "text": "429,981,696 🔘 Fundamental to Defeat 1 ⚛ Mega-Being"
+        }
+      ],
+      "status": "historical_technical_source_not_admitted"
+    },
+    {
+      "source_path": "ARS 2/Being Ranks.docx",
+      "source_sha256": "9c8624fc0a4a755d61bc37f00afe5935e3539d5cc0e18e7ea910e97e2a044221",
+      "records": [
+        {
+          "locator": "paragraph:0",
+          "text": "The following is a list of superiority, the one above can defeat all the ones bellow in combat without combat needing to be tested, unless otherwise stated. It takes about 12 of a previous level to defeat one above then multiplied by level until desired level."
+        },
+        {
+          "locator": "paragraph:4",
+          "text": "Minimum of how many it takes to kill a god."
+        },
+        {
+          "locator": "paragraph:5",
+          "text": "🌣 God’s Gift Will Not Fight"
+        },
+        {
+          "locator": "paragraph:6",
+          "text": "1 ⚛ Mega-Being to Defeat 1 ⚛ Mega-Being"
+        },
+        {
+          "locator": "paragraph:7",
+          "text": "12 ❂ Super-Hero to Defeat 1 ⚛ Mega-Being"
+        },
+        {
+          "locator": "paragraph:8",
+          "text": "144 ✵ Hero to Defeat 1 ⚛ Mega-Being"
+        },
+        {
+          "locator": "paragraph:9",
+          "text": "1,728 🟍 Demi-Hero to Defeat 1 ⚛ Mega-Being"
+        },
+        {
+          "locator": "paragraph:10",
+          "text": "20,736 ✯ Champion to Defeat 1 ⚛ Mega-Being"
+        },
+        {
+          "locator": "paragraph:11",
+          "text": "248,832 🟈 Elite to Defeat 1 ⚛ Mega-Being"
+        },
+        {
+          "locator": "paragraph:12",
+          "text": "2,985,984 ❁ Mortal to Defeat 1 ⚛ Mega-Being"
+        },
+        {
+          "locator": "paragraph:13",
+          "text": "35,831,808 🌸 Minor to Defea t 1 ⚛ Mega-Being"
+        },
+        {
+          "locator": "paragraph:14",
+          "text": "429,981,696 🔘 Fundamental to Defeat 1 ⚛ Mega-Being"
+        }
+      ],
+      "status": "historical_technical_source_not_admitted"
+    },
+    {
+      "source_path": "ARS 2/Scales.docx",
+      "source_sha256": "46d5c2b0c3192bd0d6b8719db03dab08399ca115e59a80b681a35c4dae6f80bd",
+      "records": [
+        {
+          "locator": "table:0/row:0",
+          "text": "Mortal and Hero Ability Scale | Mortal and Hero Ability Scale | Mortal and Hero Ability Scale | Mortal and Hero Ability Scale | Mortal and Hero Ability Scale"
+        },
+        {
+          "locator": "table:0/row:1",
+          "text": "Rank | Description | Skill Bonus | Scale | Possible Being Type"
+        },
+        {
+          "locator": "table:0/row:2",
+          "text": "0 | No Function | -30 | Mortal | Constituent ◎"
+        },
+        {
+          "locator": "table:0/row:3",
+          "text": "1 | Minimal | -15 | Mortal | Essential 🔘"
+        },
+        {
+          "locator": "table:0/row:4",
+          "text": "2 | Very Poor | -10 | Mortal | Fundamental ✾"
+        },
+        {
+          "locator": "table:0/row:5",
+          "text": "3 | Poor | -5 | Mortal | Lesser 🏶"
+        },
+        {
+          "locator": "table:0/row:6",
+          "text": "4 | Below Average | -2 | Mortal | Minor 🌼"
+        },
+        {
+          "locator": "table:0/row:7",
+          "text": "5 | Average | +0 | Mortal | Mortal ❁"
+        },
+        {
+          "locator": "table:0/row:8",
+          "text": "6 | Above Average | +1 | Mortal | Greater ❀"
+        },
+        {
+          "locator": "table:0/row:9",
+          "text": "7 | Great | +2 | Mortal | Major 🏵"
+        },
+        {
+          "locator": "table:0/row:10",
+          "text": "8 | Exceptional | +3 | Mortal | Elite 🌸"
+        },
+        {
+          "locator": "table:0/row:11",
+          "text": "9 | Unbelievable | +4 | Mortal | Alpha ⚝"
+        },
+        {
+          "locator": "table:0/row:12",
+          "text": "10 | Unique | +5 | Mortal | Unique ✮"
+        },
+        {
+          "locator": "table:0/row:13",
+          "text": "11 | Minor Heroic | +6 | Mortal Hero | Guardian ✪"
+        },
+        {
+          "locator": "table:0/row:14",
+          "text": "12 | Lesser Heroic | +8 | Mortal Hero | Valiant ✯"
+        },
+        {
+          "locator": "table:0/row:15",
+          "text": "13 | Heroic | +10 | Mortal Hero | Champion 🟍"
+        },
+        {
+          "locator": "table:0/row:16",
+          "text": "14 | Greater Heroic | +12 | Mortal Hero | Paragon ✵"
+        },
+        {
+          "locator": "table:0/row:17",
+          "text": "15 | Major Heroic | +15 | Mortal Hero | Idol ❂"
+        },
+        {
+          "locator": "table:0/row:18",
+          "text": "Shift | Super Heroic | Shift | Superhero | Beyond ۞"
+        },
+        {
+          "locator": "table:0/row:19",
+          "text": "Shift | Mega | Shift | Mega | Divine ⚛"
+        },
+        {
+          "locator": "table:1/row:0",
+          "text": "Ability Scale | Ability Scale | Ability Scale | Ability Scale | Ability Scale"
+        },
+        {
+          "locator": "table:1/row:1",
+          "text": "Rank | Description | Skill Bonus | Possible Being Type"
+        },
+        {
+          "locator": "table:1/row:2",
+          "text": "0 | No Function | -30 | Constituent ◎"
+        },
+        {
+          "locator": "table:1/row:3",
+          "text": "1 | Minimal | -15 | Essential 🔘"
+        },
+        {
+          "locator": "table:1/row:4",
+          "text": "2 | Very Poor | -10 | Fundamental ✾"
+        },
+        {
+          "locator": "table:1/row:5",
+          "text": "3 | Poor | -5 | Lesser 🏶"
+        },
+        {
+          "locator": "table:1/row:6",
+          "text": "4 | Below Average | -2 | Minor 🌼"
+        },
+        {
+          "locator": "table:1/row:7",
+          "text": "5 | Average | +0 | Mortal ❁"
+        },
+        {
+          "locator": "table:1/row:8",
+          "text": "6 | Above Average | +1 | Greater ❀"
+        },
+        {
+          "locator": "table:1/row:9",
+          "text": "7 | Great | +2 | Major 🏵"
+        },
+        {
+          "locator": "table:1/row:10",
+          "text": "8 | Exceptional | +3 | Elite 🌸"
+        },
+        {
+          "locator": "table:1/row:11",
+          "text": "9 | Unbelievable | +4 | Lead ⚝"
+        },
+        {
+          "locator": "table:1/row:12",
+          "text": "10 | Unique | +5 | Alpha ✮"
+        },
+        {
+          "locator": "table:1/row:13",
+          "text": "11 | Minor Hero | +6 | Protector ✪"
+        },
+        {
+          "locator": "table:1/row:14",
+          "text": "12 | Lesser Heroic | +8 | Guardian ✯"
+        },
+        {
+          "locator": "table:1/row:15",
+          "text": "13 | Heroic | +10 | Champion 🟍"
+        },
+        {
+          "locator": "table:1/row:16",
+          "text": "14 | Greater Heroic | +12 | Paragon ✵"
+        },
+        {
+          "locator": "table:1/row:17",
+          "text": "15 | Major Heroic | +15 | Idol ❂"
+        },
+        {
+          "locator": "table:1/row:18",
+          "text": "1-S | Minimal Superhero | -8 | Beyond Class 10 ۞"
+        },
+        {
+          "locator": "table:1/row:19",
+          "text": "2-S | Very Poor Superhero | -4 | Beyond Class 20 ۞"
+        },
+        {
+          "locator": "table:1/row:20",
+          "text": "3-S | Poor Superhero | -2 | Beyond Class 30 ۞"
+        },
+        {
+          "locator": "table:1/row:21",
+          "text": "4-S | Below Average Superhero | -1 | Beyond Class 40 ۞"
+        },
+        {
+          "locator": "table:1/row:22",
+          "text": "5-S | Average Superhero | +0 | Beyond Class 50 ۞"
+        },
+        {
+          "locator": "table:1/row:23",
+          "text": "6-S | Above Average Superhero | +1 | Beyond Class 60 ۞"
+        },
+        {
+          "locator": "table:1/row:24",
+          "text": "7-S | Great Superhero | +2 | Beyond Class 70 ۞"
+        },
+        {
+          "locator": "table:1/row:25",
+          "text": "8-S | Exceptional Superhero | +3 | Beyond Class 80 ۞"
+        },
+        {
+          "locator": "table:1/row:26",
+          "text": "9-S | Impressive Superhero | +4 | Beyond Class 90 ۞"
+        },
+        {
+          "locator": "table:1/row:27",
+          "text": "10-S | Unbelievable Superhero | +5 | Beyond Class 100 ۞"
+        },
+        {
+          "locator": "table:1/row:28",
+          "text": "11-S | Type Alpha | +6 | Type Alpha-One ֍"
+        },
+        {
+          "locator": "table:1/row:29",
+          "text": "12-S | Type Gamma | +8 | Type Gamma-Two ֍"
+        },
+        {
+          "locator": "table:1/row:30",
+          "text": "13-S | Type Zeta | +10 | Type Zeta-Three ֍"
+        },
+        {
+          "locator": "table:1/row:31",
+          "text": "14-S | Type Tau | +12 | Type Tau-Four ֍"
+        },
+        {
+          "locator": "table:1/row:32",
+          "text": "15-S | Type Omega | +15 | Type Omega-Five ֍"
+        },
+        {
+          "locator": "table:1/row:33",
+          "text": "1-D | Minimal Divine | -8 | Divine Chimera ✲"
+        },
+        {
+          "locator": "table:1/row:34",
+          "text": "2-D | Very Poor | -4 | Divine Pegasus ✶"
+        },
+        {
+          "locator": "table:1/row:35",
+          "text": "3-D | Poor | -2 | Divine Griffin ✴"
+        },
+        {
+          "locator": "table:1/row:36",
+          "text": "4-D | Below Average | -1 | Divine Dragon ⚛"
+        },
+        {
+          "locator": "table:1/row:37",
+          "text": "5-D | Average | +0 | Divine Saint 🌏"
+        },
+        {
+          "locator": "table:1/row:38",
+          "text": "6-D | Above Average | +1 | Divine Prophet 🌠"
+        },
+        {
+          "locator": "table:1/row:39",
+          "text": "7-D | Great | +2 | Divine Messenger 🌣"
+        },
+        {
+          "locator": "table:1/row:40",
+          "text": "8-D | Exceptional | +3 | Divine Angel 🌟"
+        },
+        {
+          "locator": "table:1/row:41",
+          "text": "9-D | Impressive | +4 | Divine Archon 🌞"
+        },
+        {
+          "locator": "table:1/row:42",
+          "text": "10-D | Unbelievable | +5 | Divine God 🌝"
+        },
+        {
+          "locator": "table:1/row:43",
+          "text": "11-D | Lesser Celestial | +6 | Celestial Flora 🜊"
+        },
+        {
+          "locator": "table:1/row:44",
+          "text": "12-D | Minor Celestial | +8 | Celestial Fauna 🜌"
+        },
+        {
+          "locator": "table:1/row:45",
+          "text": "13-D | Celestial | +10 | Celestial Being 🜋"
+        },
+        {
+          "locator": "table:1/row:46",
+          "text": "14-D | Major Celestial | +12 | Celestial Sun 🜥"
+        },
+        {
+          "locator": "table:1/row:47",
+          "text": "15-D | Greater Celestial | +15 | Celestial Moon 🜧"
+        },
+        {
+          "locator": "table:2/row:0",
+          "text": "Superhero Ability Scale | Superhero Ability Scale | Superhero Ability Scale | Superhero Ability Scale"
+        },
+        {
+          "locator": "table:2/row:1",
+          "text": "Superhero Rank | Superhero Function | Superhero Skill Bonus | Possible Being Type"
+        },
+        {
+          "locator": "table:2/row:2",
+          "text": "0 | No Function | -30 | Idol ❂"
+        },
+        {
+          "locator": "table:2/row:3",
+          "text": "1-S | Minimal Superhero | -8 | Beyond Class 10 ۞"
+        },
+        {
+          "locator": "table:2/row:4",
+          "text": "2-S | Very Poor Superhero | -4 | Beyond Class 20 ۞"
+        },
+        {
+          "locator": "table:2/row:5",
+          "text": "3-S | Poor Superhero | -2 | Beyond Class 30 ۞"
+        },
+        {
+          "locator": "table:2/row:6",
+          "text": "4-S | Below Average Superhero | -1 | Beyond Class 40 ۞"
+        },
+        {
+          "locator": "table:2/row:7",
+          "text": "5-S | Average Superhero | +0 | Beyond Class 50 ۞"
+        },
+        {
+          "locator": "table:2/row:8",
+          "text": "6-S | Above Average Superhero | +1 | Beyond Class 60 ۞"
+        },
+        {
+          "locator": "table:2/row:9",
+          "text": "7-S | Great Superhero | +2 | Beyond Class 70 ۞"
+        },
+        {
+          "locator": "table:2/row:10",
+          "text": "8-S | Exceptional Superhero | +3 | Beyond Class 80 ۞"
+        },
+        {
+          "locator": "table:2/row:11",
+          "text": "9-S | Impressive Superhero | +4 | Beyond Class 90 ۞"
+        },
+        {
+          "locator": "table:2/row:12",
+          "text": "10-S | Unbelievable Superhero | +5 | Beyond Class 100 ۞"
+        },
+        {
+          "locator": "table:2/row:13",
+          "text": "11-S | Type Alpha Superhero | +6 | Type Alpha-One ֍"
+        },
+        {
+          "locator": "table:2/row:14",
+          "text": "12-S | Type Gamma Superhero | +8 | Type Gamma-Two ֍"
+        },
+        {
+          "locator": "table:2/row:15",
+          "text": "13-S | Type Zeta Superhero | +10 | Type Zeta-Three ֍"
+        },
+        {
+          "locator": "table:2/row:16",
+          "text": "14-S | Type Tau Superhero | +12 | Type Tau-Four ֍"
+        },
+        {
+          "locator": "table:2/row:17",
+          "text": "15-S | Type Omega Superhero | +15 | Type Omega-Five ֍"
+        },
+        {
+          "locator": "table:2/row:18",
+          "text": "Shift | Mega | Shift | Divine ⚛"
+        },
+        {
+          "locator": "table:3/row:0",
+          "text": "Mega Ability Scale | Mega Ability Scale | Mega Ability Scale | Mega Ability Scale"
+        },
+        {
+          "locator": "table:3/row:1",
+          "text": "Mega Rank | Mega Function | Mega Skill Bonus | Possible Being Type"
+        },
+        {
+          "locator": "table:3/row:2",
+          "text": "0 | No Function | -30 | Beyond Class Omega ֍"
+        },
+        {
+          "locator": "table:3/row:3",
+          "text": "1-D | Minimal | -8 | Basilisk Divine ✲"
+        },
+        {
+          "locator": "table:3/row:4",
+          "text": "2-D | Very Poor | -4 | Hydra Divine ✶"
+        },
+        {
+          "locator": "table:3/row:5",
+          "text": "3-D | Poor | -2 | Dragon Divine ✴"
+        },
+        {
+          "locator": "table:3/row:6",
+          "text": "4-D | Below Average | -1 | Griffin Divine ⚛"
+        },
+        {
+          "locator": "table:3/row:7",
+          "text": "5-D | Average | +0 | Saint Divine 🌏"
+        },
+        {
+          "locator": "table:3/row:8",
+          "text": "6-D | Above Average | +1 | Prophet Divine 🌠"
+        },
+        {
+          "locator": "table:3/row:9",
+          "text": "7-D | Great | +2 | Messenger Divine 🌣"
+        },
+        {
+          "locator": "table:3/row:10",
+          "text": "8-D | Exceptional | +3 | Angel Divine 🌟"
+        },
+        {
+          "locator": "table:3/row:11",
+          "text": "9-D | Impressive | +4 | Archon Divine 🌞"
+        },
+        {
+          "locator": "table:3/row:12",
+          "text": "10-D | Unbelievable | +5 | God Divine 🌝"
+        },
+        {
+          "locator": "table:3/row:13",
+          "text": "11-D | Lesser Celestial | +6 | Celestial Flora 🜊"
+        },
+        {
+          "locator": "table:3/row:14",
+          "text": "12-D | Minor Celestial | +8 | Celestial Fauna 🜌"
+        },
+        {
+          "locator": "table:3/row:15",
+          "text": "13-D | Celestial | +10 | Celestial Being 🜋"
+        },
+        {
+          "locator": "table:3/row:16",
+          "text": "14-D | Major Celestial | +12 | Celestial Sun 🜥"
+        },
+        {
+          "locator": "table:3/row:17",
+          "text": "15-D | Greater Celestial | +15 | Celestial Moon 🜧"
+        },
+        {
+          "locator": "table:4/row:0",
+          "text": "Human Skill Rank Always Passes, Operates at, Best, Stress Fail | Human Skill Rank Always Passes, Operates at, Best, Stress Fail | Human Skill Rank Always Passes, Operates at, Best, Stress Fail | Human Skill Rank Always Passes, Operates at, Best, Stress Fail | Human Skill Rank Always Passes, Operates at, Best, Stress Fail | Human Skill Rank Always Passes, Operates at, Best, Stress Fail"
+        },
+        {
+          "locator": "table:4/row:1",
+          "text": "Rank | Description | Pass | Operates | Best | Fail"
+        },
+        {
+          "locator": "table:4/row:2",
+          "text": "0 | Knowledge of | Trivial | Extremely Easy | Extremely Easy | 10%"
+        },
+        {
+          "locator": "table:4/row:3",
+          "text": "1 | Exposure to | Extremely Easy | Extremely Easy | Very Easy | 10%"
+        },
+        {
+          "locator": "table:4/row:4",
+          "text": "2 | Appreciation of | Extremely Easy | Extremely Easy | Very Easy | 10%"
+        },
+        {
+          "locator": "table:4/row:5",
+          "text": "3 | Comprehension of | Extremely Easy | Very Easy | Easy | 10%"
+        },
+        {
+          "locator": "table:4/row:6",
+          "text": "4 | Junior Trainee | Extremely Easy | Very Easy | Easier Average | 8%"
+        },
+        {
+          "locator": "table:4/row:7",
+          "text": "5 | Trainee | Very Easy | Easy | Average | 8%"
+        },
+        {
+          "locator": "table:4/row:8",
+          "text": "6 | Advanced Trainee | Very Easy | Easier Average | Average | 8%"
+        },
+        {
+          "locator": "table:4/row:9",
+          "text": "7 | Senior Trainee | Very Easy | Average | Hard | 8%"
+        },
+        {
+          "locator": "table:4/row:10",
+          "text": "8 | Junior Proficient | Easy | Average | Hard | 8%"
+        },
+        {
+          "locator": "table:4/row:11",
+          "text": "9 | Proficient | Easy | Average | Hard | 6%"
+        },
+        {
+          "locator": "table:4/row:12",
+          "text": "10 | Advanced Proficient | Easy | Average | Very Hard | 6%"
+        },
+        {
+          "locator": "table:4/row:13",
+          "text": "11 | Senior Proficient | Easy | Harder Average | Very Hard | 6%"
+        },
+        {
+          "locator": "table:4/row:14",
+          "text": "12 | Junior Expert | Easier Average | Harder Average | Very Hard | 6%"
+        },
+        {
+          "locator": "table:4/row:15",
+          "text": "13 | Expert | Easier Average | Harder Average | Very Hard | 5%"
+        },
+        {
+          "locator": "table:4/row:16",
+          "text": "14 | Advanced Expert | Easier Average | Harder Average | Extremely Hard | 5%"
+        },
+        {
+          "locator": "table:4/row:17",
+          "text": "15 | Senior Expert | Easier Average | Hard | Extremely Hard | 5%"
+        },
+        {
+          "locator": "table:4/row:18",
+          "text": "16 | Junior Master | Average | Hard | Extremely Hard | 5%"
+        },
+        {
+          "locator": "table:4/row:19",
+          "text": "17 | Master | Average | Hard | Extremely Hard | 4%"
+        },
+        {
+          "locator": "table:4/row:20",
+          "text": "18 | Advanced Master | Average | Hard | Nearly Impossible | 4%"
+        },
+        {
+          "locator": "table:4/row:21",
+          "text": "19 | Senior Master | Average | Very Hard | Nearly Impossible | 4%"
+        },
+        {
+          "locator": "table:4/row:22",
+          "text": "20 | Grandmaster | Harder Average | Very Hard | Impossible | 3%"
+        },
+        {
+          "locator": "table:4/row:23",
+          "text": "21-22 | Minor Heroic | Hard | Extremely Hard | Heroic | 3%"
+        },
+        {
+          "locator": "table:4/row:24",
+          "text": "23-24 | Lesser Heroic | Hard | Extremely Hard | Heroic | 3%"
+        },
+        {
+          "locator": "table:4/row:25",
+          "text": "25-26 | Heroic | Hard | Impossible | Heroic | 3%"
+        },
+        {
+          "locator": "table:4/row:26",
+          "text": "27-28 | Greater Heroic | Very Hard | Impossible | Heroic | 2%"
+        },
+        {
+          "locator": "table:4/row:27",
+          "text": "29-30 | Major Heroic | Very Hard | Heroic | Heroic | 2%"
+        },
+        {
+          "locator": "table:4/row:28",
+          "text": "31-60 | Super Heroic | Heroic | Super Heroic | Super Heroic | 1%"
+        },
+        {
+          "locator": "table:4/row:29",
+          "text": "61+ | Mega | Super Heroic | Miraculous | Miraculous | -"
+        },
+        {
+          "locator": "table:5/row:0",
+          "text": "Skill Difficulty Scale | Skill Difficulty Scale | Skill Difficulty Scale"
+        },
+        {
+          "locator": "table:5/row:1",
+          "text": "To Succeed | Rank | Description"
+        },
+        {
+          "locator": "table:5/row:2",
+          "text": "0+ | Trivial | Mundane"
+        },
+        {
+          "locator": "table:5/row:3",
+          "text": "2+ | Extremely Easy | Not Very Difficult at All"
+        },
+        {
+          "locator": "table:5/row:4",
+          "text": "6+ | Very Easy | Not Difficult at All"
+        },
+        {
+          "locator": "table:5/row:5",
+          "text": "10+ | Easy | Not Difficult"
+        },
+        {
+          "locator": "table:5/row:6",
+          "text": "14+ | Easier Average | Not Very Difficult"
+        },
+        {
+          "locator": "table:5/row:7",
+          "text": "18+ | Average | Kind of Difficult"
+        },
+        {
+          "locator": "table:5/row:8",
+          "text": "22+ | Harder Average | Difficult"
+        },
+        {
+          "locator": "table:5/row:9",
+          "text": "26+ | Hard | Kind of Very Difficult"
+        },
+        {
+          "locator": "table:5/row:10",
+          "text": "30+ | Very Hard | Very Difficult"
+        },
+        {
+          "locator": "table:5/row:11",
+          "text": "34+ | Extremely Hard | Incredibly Difficult"
+        },
+        {
+          "locator": "table:5/row:12",
+          "text": "38+ | Nearly Impossible | Unbelievably Difficult"
+        },
+        {
+          "locator": "table:5/row:13",
+          "text": "42+ | Impossible | Impossibly Difficult"
+        },
+        {
+          "locator": "table:5/row:14",
+          "text": "43-60+ | Heroic | Hero Difficult"
+        },
+        {
+          "locator": "table:5/row:15",
+          "text": "61-120+ | Super Heroic | Superhero Difficult"
+        },
+        {
+          "locator": "table:5/row:16",
+          "text": "121+ | Miraculous | Miraculous Difficult"
+        },
+        {
+          "locator": "table:6/row:0",
+          "text": "Cheat Skill Difficulty Scale | Cheat Skill Difficulty Scale | Cheat Skill Difficulty Scale"
+        },
+        {
+          "locator": "table:6/row:1",
+          "text": "To Succeed | Rank | Description"
+        },
+        {
+          "locator": "table:6/row:2",
+          "text": "0+ | Trivial | Mundane"
+        },
+        {
+          "locator": "table:6/row:3",
+          "text": "2+ | Extremely Easy | Not Very Difficult at All"
+        },
+        {
+          "locator": "table:6/row:4",
+          "text": "4+ | Very Easy | Not Difficult at All"
+        },
+        {
+          "locator": "table:6/row:5",
+          "text": "6+ | Easy | Not Difficult"
+        },
+        {
+          "locator": "table:6/row:6",
+          "text": "9+ | Easier Average | Not Very Difficult"
+        },
+        {
+          "locator": "table:6/row:7",
+          "text": "13+ | Average | Kind of Difficult"
+        },
+        {
+          "locator": "table:6/row:8",
+          "text": "17+ | Harder Average | Difficult"
+        },
+        {
+          "locator": "table:6/row:9",
+          "text": "22+ | Hard | Kind of Very Difficult"
+        },
+        {
+          "locator": "table:6/row:10",
+          "text": "25+ | Very Hard | Very Difficult"
+        },
+        {
+          "locator": "table:6/row:11",
+          "text": "29+ | Extremely Hard | Incredibly Difficult"
+        },
+        {
+          "locator": "table:6/row:12",
+          "text": "33+ | Nearly Impossible | Unbelievably Difficult"
+        },
+        {
+          "locator": "table:6/row:13",
+          "text": "37+ | Impossible | Impossibly Difficult"
+        },
+        {
+          "locator": "table:6/row:14",
+          "text": "45-60+ | Heroic | Hero Difficult"
+        },
+        {
+          "locator": "table:6/row:15",
+          "text": "61-120+ | Super Heroic | Superhero Difficult"
+        },
+        {
+          "locator": "table:6/row:16",
+          "text": "121+ | Miraculous | Miraculous Difficult"
+        },
+        {
+          "locator": "table:7/row:0",
+          "text": "Human Skill Rank Always Passes, Operates at, Best, Stress Fail | Human Skill Rank Always Passes, Operates at, Best, Stress Fail | Human Skill Rank Always Passes, Operates at, Best, Stress Fail | Human Skill Rank Always Passes, Operates at, Best, Stress Fail | Human Skill Rank Always Passes, Operates at, Best, Stress Fail | Human Skill Rank Always Passes, Operates at, Best, Stress Fail"
+        },
+        {
+          "locator": "table:7/row:1",
+          "text": "Rank | Description | Pass | Operates | Absolute Best | Fail"
+        },
+        {
+          "locator": "table:7/row:2",
+          "text": "0 | Knowledge of | 1 | 2 | 3 | 10%"
+        },
+        {
+          "locator": "table:7/row:3",
+          "text": "1 | Exposure to | 2 | 4 | 6 | 10%"
+        },
+        {
+          "locator": "table:7/row:4",
+          "text": "2 | Appreciation of | 3 | 5 | 7 | 10%"
+        },
+        {
+          "locator": "table:7/row:5",
+          "text": "3 | Comprehension of | 4 | 9 | 13 | 10%"
+        },
+        {
+          "locator": "table:7/row:6",
+          "text": "4 | Junior Trainee | 5 | 9 | 14 | 8%"
+        },
+        {
+          "locator": "table:7/row:7",
+          "text": "5 | Trainee | 7 | 13 | 20 | 8%"
+        },
+        {
+          "locator": "table:7/row:8",
+          "text": "6 | Advanced Trainee | 8 | 14 | 21 | 8%"
+        },
+        {
+          "locator": "table:7/row:9",
+          "text": "7 | Senior Trainee | 9 | 18 | Very Hard | 8%"
+        },
+        {
+          "locator": "table:7/row:10",
+          "text": "8 | Junior Proficient | 10 | 19 | Very Hard | 8%"
+        },
+        {
+          "locator": "table:7/row:11",
+          "text": "9 | Proficient | 11 | 20 | Extremely Hard | 6%"
+        },
+        {
+          "locator": "table:7/row:12",
+          "text": "10 | Advanced Proficient | 12 | 21 | 30 | 6%"
+        },
+        {
+          "locator": "table:7/row:13",
+          "text": "11 | Senior Proficient | 13 | 22 | 31 | 6%"
+        },
+        {
+          "locator": "table:7/row:14",
+          "text": "12 | Junior Expert | 14 | 23 | 32 | 6%"
+        },
+        {
+          "locator": "table:7/row:15",
+          "text": "13 | Expert | 15 | 24 | Nearly Impossible | 5%"
+        },
+        {
+          "locator": "table:7/row:16",
+          "text": "14 | Advanced Expert | 16 | 25 | 34 | 5%"
+        },
+        {
+          "locator": "table:7/row:17",
+          "text": "15 | Senior Expert | 17 | 26 | 35 | 5%"
+        },
+        {
+          "locator": "table:7/row:18",
+          "text": "16 | Junior Master | 18 | 27 | 36 | 5%"
+        },
+        {
+          "locator": "table:7/row:19",
+          "text": "17 | Master | 19 | 28 | Impossible | 4%"
+        },
+        {
+          "locator": "table:7/row:20",
+          "text": "18 | Advanced Master | 20 | 29 | 38 | 4%"
+        },
+        {
+          "locator": "table:7/row:21",
+          "text": "19 | Senior Master | 21 | 30 | 39 | 4%"
+        },
+        {
+          "locator": "table:7/row:22",
+          "text": "20 | Grandmaster | 24 | 33 | 43 | 3%"
+        },
+        {
+          "locator": "table:7/row:23",
+          "text": "21-22 | Minor Heroic | 26 | 38 | Heroic | 3%"
+        },
+        {
+          "locator": "table:7/row:24",
+          "text": "23-24 | Lesser Heroic | 26 | 37 | 49 | 3%"
+        },
+        {
+          "locator": "table:7/row:25",
+          "text": "25-26 | Heroic | 28 | 42 | 56 | 3%"
+        },
+        {
+          "locator": "table:7/row:26",
+          "text": "27-28 | Greater Heroic | 30 | 44 | 58 | 2%"
+        },
+        {
+          "locator": "table:7/row:27",
+          "text": "29-30 | Major Heroic | 32 | 46 | 60 | 2%"
+        },
+        {
+          "locator": "table:7/row:28",
+          "text": "31-60 | Super Heroic | Heroic | Super Heroic | Super Heroic | 1%"
+        },
+        {
+          "locator": "table:7/row:29",
+          "text": "61+ | Mega | Super Heroic | Miraculous | Miraculous | -"
+        },
+        {
+          "locator": "table:8/row:0",
+          "text": "Cheat Skill Difficulty Scale | Cheat Skill Difficulty Scale | Cheat Skill Difficulty Scale"
+        },
+        {
+          "locator": "table:8/row:1",
+          "text": "To Succeed | Rank | Description"
+        },
+        {
+          "locator": "table:8/row:2",
+          "text": "0+ | Trivial | Mundane"
+        },
+        {
+          "locator": "table:8/row:3",
+          "text": "5+ | Extremely Easy | Not Very Difficult at All"
+        },
+        {
+          "locator": "table:8/row:4",
+          "text": "10+ | Easy | Not Difficult"
+        },
+        {
+          "locator": "table:8/row:5",
+          "text": "15+ | Average | Kind of Difficult"
+        },
+        {
+          "locator": "table:8/row:6",
+          "text": "20+ | Hard | Kind of Very Difficult"
+        },
+        {
+          "locator": "table:8/row:7",
+          "text": "25+ | Extremely Hard | Incredibly Difficult"
+        },
+        {
+          "locator": "table:8/row:8",
+          "text": "30+ | Nearly Impossible | Unbelievably Difficult"
+        },
+        {
+          "locator": "table:8/row:9",
+          "text": "35+ | Impossible | Impossibly Difficult"
+        },
+        {
+          "locator": "table:8/row:10",
+          "text": "36-60+ | Heroic | Hero Difficult"
+        },
+        {
+          "locator": "table:8/row:11",
+          "text": "61-120+ | Super Heroic | Superhero Difficult"
+        },
+        {
+          "locator": "table:8/row:12",
+          "text": "121+ | Miraculous | Miraculous Difficult"
+        },
+        {
+          "locator": "table:9/row:0",
+          "text": "Human Skill Rank Always Passes, Best, Stress Fail | Human Skill Rank Always Passes, Best, Stress Fail | Human Skill Rank Always Passes, Best, Stress Fail | Human Skill Rank Always Passes, Best, Stress Fail | Human Skill Rank Always Passes, Best, Stress Fail | Human Skill Rank Always Passes, Best, Stress Fail | Human Skill Rank Always Passes, Best, Stress Fail"
+        },
+        {
+          "locator": "table:9/row:1",
+          "text": "Rank | Description | Die | Range | Min | Mid | Max"
+        },
+        {
+          "locator": "table:9/row:2",
+          "text": "0 | Knowledge of | d10/3 | 1-3 | 1 | 2 | 3"
+        },
+        {
+          "locator": "table:9/row:3",
+          "text": "1 | Exposure to | d10/2 | 1-5 | 2 | 4 | 6"
+        },
+        {
+          "locator": "table:9/row:4",
+          "text": "2 | Appreciation of | d10/2 | 1-5 | 3 | 5 | 7"
+        },
+        {
+          "locator": "table:9/row:5",
+          "text": "3 | Comprehension of | 1d10 | 1-10 | 4 | 9 | 13"
+        },
+        {
+          "locator": "table:9/row:6",
+          "text": "4 | Junior Trainee | 1d10 | 1-10 | 5 | 9 | 14"
+        },
+        {
+          "locator": "table:9/row:7",
+          "text": "5 | Trainee | d10 + d10/2 | 2-15 | 7 | 13 | 20"
+        },
+        {
+          "locator": "table:9/row:8",
+          "text": "6 | Advanced Trainee | d10 + d10/2 | 2-15 | 8 | 14 | 21"
+        },
+        {
+          "locator": "table:9/row:9",
+          "text": "7 | Senior Trainee | 2d10 | 2-20 | 9 | 18 | 27"
+        },
+        {
+          "locator": "table:9/row:10",
+          "text": "8 | Junior Proficient | 2d10 | 2-20 | 10 | 19 | 28"
+        },
+        {
+          "locator": "table:9/row:11",
+          "text": "9 | Proficient | 2d10 | 2-20 | 11 | 20 | 29"
+        },
+        {
+          "locator": "table:9/row:12",
+          "text": "10 | Advanced Proficient | 2d10 | 2-20 | 12 | 21 | 30"
+        },
+        {
+          "locator": "table:9/row:13",
+          "text": "11 | Senior Proficient | 2d10 | 2-20 | 13 | 22 | 31"
+        },
+        {
+          "locator": "table:9/row:14",
+          "text": "12 | Junior Expert | 2d10 | 2-20 | 14 | 23 | 32"
+        },
+        {
+          "locator": "table:9/row:15",
+          "text": "13 | Expert | 2d10 | 2-20 | 15 | 24 | 33"
+        },
+        {
+          "locator": "table:9/row:16",
+          "text": "14 | Advanced Expert | 2d10 | 2-20 | 16 | 25 | 34"
+        },
+        {
+          "locator": "table:9/row:17",
+          "text": "15 | Senior Expert | 2d10 | 2-20 | 17 | 26 | 35"
+        },
+        {
+          "locator": "table:9/row:18",
+          "text": "16 | Junior Master | 2d10 | 2-20 | 18 | 27 | 36"
+        },
+        {
+          "locator": "table:9/row:19",
+          "text": "17 | Master | 2d10 | 2-20 | 19 | 28 | 37"
+        },
+        {
+          "locator": "table:9/row:20",
+          "text": "18 | Advanced Master | 2d10 | 2-20 | 20 | 29 | 38"
+        },
+        {
+          "locator": "table:9/row:21",
+          "text": "19 | Senior Master | 2d10 | 2-20 | 21 | 30 | 39"
+        },
+        {
+          "locator": "table:9/row:22",
+          "text": "20 | Grandmaster | 2d10 + d10/3 | 3-23 | 24 | 33 | 43"
+        },
+        {
+          "locator": "table:9/row:23",
+          "text": "21-22 | Minor Heroic | 2d10 + d10/2 | 3-25 | 26 | 38 | 47"
+        },
+        {
+          "locator": "table:9/row:24",
+          "text": "23-24 | Lesser Heroic | 2d10 + d10/2 | 3-25 | 26 | 37 | 49"
+        },
+        {
+          "locator": "table:9/row:25",
+          "text": "25-26 | Heroic | 3d10 | 3-30 | 28 | 42 | 56"
+        },
+        {
+          "locator": "table:9/row:26",
+          "text": "27-28 | Greater Heroic | 3d10 | 3-30 | 30 | 44 | 58"
+        },
+        {
+          "locator": "table:9/row:27",
+          "text": "29-30 | Major Heroic | 3d10 | 3-30 | 32 | 46 | 60"
+        },
+        {
+          "locator": "table:9/row:28",
+          "text": "31-60 | Super Heroic | Shift | Shift | Shift | Shift | Shift"
+        },
+        {
+          "locator": "table:9/row:29",
+          "text": "61+ | Mega | Shift | Shift | Shift | Shift | Shift"
+        },
+        {
+          "locator": "table:10/row:0",
+          "text": "Human Scales | Human Scales | Human Scales | Human Scales"
+        },
+        {
+          "locator": "table:10/row:1",
+          "text": "Rank | Description | Maximum Potential For | Possible Type"
+        },
+        {
+          "locator": "table:10/row:2",
+          "text": "0 | None | No Faculty | Constituent ◎"
+        },
+        {
+          "locator": "table:10/row:3",
+          "text": "1 | Minimal | Infants | Essential 🔘"
+        },
+        {
+          "locator": "table:10/row:4",
+          "text": "2 | Very Poor | Toddlers | Fundamental ✾"
+        },
+        {
+          "locator": "table:10/row:5",
+          "text": "3 | Poor | Young Children | Lesser 🏶"
+        },
+        {
+          "locator": "table:10/row:6",
+          "text": "4 | Below Average | Children | Minor 🌼"
+        },
+        {
+          "locator": "table:10/row:7",
+          "text": "5 | Average | Young Teen / Elderly | Mortal ❁"
+        },
+        {
+          "locator": "table:10/row:8",
+          "text": "6 | Above Average | Teen / Senior | Greater ❀"
+        },
+        {
+          "locator": "table:10/row:9",
+          "text": "7 | Great | Young Adult / Adult | Major 🏵"
+        },
+        {
+          "locator": "table:10/row:10",
+          "text": "8 | Exceptional | Prime | Elite 🌸"
+        },
+        {
+          "locator": "table:10/row:11",
+          "text": "9 | Unbelievable | Unusual | Lead ⚝"
+        },
+        {
+          "locator": "table:10/row:12",
+          "text": "10 | Unique | Unique | Alpha ✮"
+        },
+        {
+          "locator": "table:10/row:13",
+          "text": "11 | Minor Heroic | Heroic | Protector ✪"
+        },
+        {
+          "locator": "table:10/row:14",
+          "text": "12 | Lesser Heroic | Heroic | Guardian ✯"
+        },
+        {
+          "locator": "table:10/row:15",
+          "text": "13 | Heroic | Heroic | Champion 🟍"
+        },
+        {
+          "locator": "table:10/row:16",
+          "text": "14 | Major Heroic | Heroic | Paragon ✵"
+        },
+        {
+          "locator": "table:10/row:17",
+          "text": "15 | Greater Heroic | Heroic | Idol ❂"
+        },
+        {
+          "locator": "table:10/row:18",
+          "text": "16-30 | Super Heroic | Super Heroic Human | Beyond ۞"
+        },
+        {
+          "locator": "table:10/row:19",
+          "text": "31+ | Mega-Being | Being Beyond Belief | Divine ⚛"
+        },
+        {
+          "locator": "table:11/row:0",
+          "text": "Human Skill Scale | Human Skill Scale | Human Skill Scale"
+        },
+        {
+          "locator": "table:11/row:1",
+          "text": "Rank | Description | Possible Max Being Type"
+        },
+        {
+          "locator": "table:11/row:2",
+          "text": "0 | Knowledge of Skill | Fundamental ✾"
+        },
+        {
+          "locator": "table:11/row:3",
+          "text": "1 | Exposure to Skill | Fundamental ✾"
+        },
+        {
+          "locator": "table:11/row:4",
+          "text": "2 | Appreciation of Skill | Fundamental ✾"
+        },
+        {
+          "locator": "table:11/row:5",
+          "text": "3 | Comprehension of Skill | Fundamental ✾"
+        },
+        {
+          "locator": "table:11/row:6",
+          "text": "4 | Junior Trainee | Lesser 🏶"
+        },
+        {
+          "locator": "table:11/row:7",
+          "text": "5 | Trainee | Lesser 🏶"
+        },
+        {
+          "locator": "table:11/row:8",
+          "text": "6 | Advanced Trainee | Minor 🌼"
+        },
+        {
+          "locator": "table:11/row:9",
+          "text": "7 | Senior Trainee | Minor 🌼"
+        },
+        {
+          "locator": "table:11/row:10",
+          "text": "8 | Junior Proficient | Mortal ❁"
+        },
+        {
+          "locator": "table:11/row:11",
+          "text": "9 | Proficient | Mortal ❁"
+        },
+        {
+          "locator": "table:11/row:12",
+          "text": "10 | Advanced Proficient | Mortal ❁"
+        },
+        {
+          "locator": "table:11/row:13",
+          "text": "11 | Senior Proficient | Greater ❀"
+        },
+        {
+          "locator": "table:11/row:14",
+          "text": "12 | Junior Expert | Greater ❀"
+        },
+        {
+          "locator": "table:11/row:15",
+          "text": "13 | Expert | Major 🏵"
+        },
+        {
+          "locator": "table:11/row:16",
+          "text": "14 | Advanced Expert | Major 🏵"
+        },
+        {
+          "locator": "table:11/row:17",
+          "text": "15 | Senior Expert | Elite 🌸"
+        },
+        {
+          "locator": "table:11/row:18",
+          "text": "16 | Junior Master | Elite 🌸"
+        },
+        {
+          "locator": "table:11/row:19",
+          "text": "17 | Master | Lead ⚝"
+        },
+        {
+          "locator": "table:11/row:20",
+          "text": "18 | Advanced Master | Lead ⚝"
+        },
+        {
+          "locator": "table:11/row:21",
+          "text": "19 | Senior Master | Alpha ✮"
+        },
+        {
+          "locator": "table:11/row:22",
+          "text": "20 | Grandmaster | Alpha ✮"
+        },
+        {
+          "locator": "table:11/row:23",
+          "text": "21-22 | Minor Heroic | Protector ✪"
+        },
+        {
+          "locator": "table:11/row:24",
+          "text": "23-24 | Lesser Heroic | Guardian ✯"
+        },
+        {
+          "locator": "table:11/row:25",
+          "text": "25-26 | Heroic | Champion 🟍"
+        },
+        {
+          "locator": "table:11/row:26",
+          "text": "27-28 | Greater Heroic | Paragon ✵"
+        },
+        {
+          "locator": "table:11/row:27",
+          "text": "29-30 | Major Heroic | Idol ❂"
+        },
+        {
+          "locator": "table:11/row:28",
+          "text": "31-60 | Super Heroic | Beyond ۞"
+        },
+        {
+          "locator": "table:11/row:29",
+          "text": "61+ | Mega | Divine ⚛"
+        },
+        {
+          "locator": "table:12/row:0",
+          "text": "Skill Difficulty Scale | Skill Difficulty Scale"
+        },
+        {
+          "locator": "table:12/row:1",
+          "text": "Rank | Who Can Do It"
+        },
+        {
+          "locator": "table:12/row:2",
+          "text": "Trivial | It is always possible for almost any adult person to do under normal circumstances."
+        },
+        {
+          "locator": "table:12/row:3",
+          "text": "Extremely Easy | It is almost always possible for an average adult person with average ability and skill to do."
+        },
+        {
+          "locator": "table:12/row:4",
+          "text": "Very Easy | It is extremely easy for an average adult person with average skill to do."
+        },
+        {
+          "locator": "table:12/row:5",
+          "text": "Easy | It is easy for any adult person with average skill to do."
+        },
+        {
+          "locator": "table:12/row:6",
+          "text": "Easy Average | It is easy for an average adult person with average skill to do on average."
+        },
+        {
+          "locator": "table:12/row:7",
+          "text": "Average | It is average difficult for an average adult person with average skill to do."
+        },
+        {
+          "locator": "table:12/row:8",
+          "text": "Hard Average | It is hard for an average adult person with average skill to do."
+        },
+        {
+          "locator": "table:12/row:9",
+          "text": "Hard | It is nearly impossible for an average adult person with average skill to do."
+        },
+        {
+          "locator": "table:12/row:10",
+          "text": "Very Hard | It is impossible for an average adult person with average skill to do."
+        },
+        {
+          "locator": "table:12/row:11",
+          "text": "Extremely Hard | It is somewhat impossible for any adult human to do. It takes an unusually gifted and skilled individual to do."
+        },
+        {
+          "locator": "table:12/row:12",
+          "text": "Nearly Impossible | It is nearly impossible for any adult human to do. Requires a lot of luck for the best human with the highest skill do."
+        },
+        {
+          "locator": "table:12/row:13",
+          "text": "Impossible | It is impossible for all adult human of any ability or skill to do. Requires the best of the best doing a perfect job."
+        },
+        {
+          "locator": "table:12/row:14",
+          "text": "Heroic | It is always impossible to do for someone less than Heroic."
+        },
+        {
+          "locator": "table:12/row:15",
+          "text": "Super Heroic | It is always impossible to do for someone less than Super Heroic."
+        },
+        {
+          "locator": "table:12/row:16",
+          "text": "Miraculous | It is always impossible to do for someone less than a Mega-Being."
+        }
+      ],
+      "status": "historical_technical_source_not_admitted"
+    },
+    {
+      "source_path": "ARS 2/Skill Scale.docx",
+      "source_sha256": "d5190d7f8750093916a90309bf484e37ba7e7ce8d02f43cd2efa5df8cc7bb1ab",
+      "records": [
+        {
+          "locator": "table:0/row:0",
+          "text": "Ability/Aspect Scale | Ability/Aspect Scale | Ability/Aspect Scale | Ability/Aspect Scale"
+        },
+        {
+          "locator": "table:0/row:1",
+          "text": "Rank | Description | Skill Bonus | Possible Being Type"
+        },
+        {
+          "locator": "table:0/row:2",
+          "text": "0 | No Function | - | -"
+        },
+        {
+          "locator": "table:0/row:3",
+          "text": "1 | Minimal | -4 | 🔘 Fundamental"
+        },
+        {
+          "locator": "table:0/row:4",
+          "text": "2 | Very Poor | -3 | 🌸 Minor"
+        },
+        {
+          "locator": "table:0/row:5",
+          "text": "3 | Poor | -2 | 🌸 Minor"
+        },
+        {
+          "locator": "table:0/row:6",
+          "text": "4 | Below Average | -1 | ❁ Mortal"
+        },
+        {
+          "locator": "table:0/row:7",
+          "text": "5 | Average | +0 | ❁ Mortal"
+        },
+        {
+          "locator": "table:0/row:8",
+          "text": "6 | Above Average | +1 | ❁ Mortal"
+        },
+        {
+          "locator": "table:0/row:9",
+          "text": "7 | Great | +2 | 🟈 Elite"
+        },
+        {
+          "locator": "table:0/row:10",
+          "text": "8 | Exceptional | +3 | 🟈 Elite"
+        },
+        {
+          "locator": "table:0/row:11",
+          "text": "9 | Unique | +4 | ✯ Champion"
+        },
+        {
+          "locator": "table:0/row:12",
+          "text": "10 | Unbelievable | +5 | ✯ Champion"
+        },
+        {
+          "locator": "table:0/row:13",
+          "text": "11 | Minor Heroic | +6 | 🟍 Demi-Hero"
+        },
+        {
+          "locator": "table:0/row:14",
+          "text": "12 | Lesser Heroic | +7 | 🟍 Demi-Hero"
+        },
+        {
+          "locator": "table:0/row:15",
+          "text": "13 | Heroic | +8 | 🟍 Hero"
+        },
+        {
+          "locator": "table:0/row:16",
+          "text": "14 | Greater Heroic | +9 | 🟍 Hero"
+        },
+        {
+          "locator": "table:0/row:17",
+          "text": "15 | Major Heroic | +10 | 🟍 Hero"
+        },
+        {
+          "locator": "table:0/row:18",
+          "text": "16-30 | Super Heroic | 11-20+ | ❂ Super Heroic"
+        },
+        {
+          "locator": "table:0/row:19",
+          "text": "31+ | Mega | 21+ | ⚛ Mega Being"
+        },
+        {
+          "locator": "table:1/row:0",
+          "text": "Human Age Scales | Human Age Scales | Human Age Scales"
+        },
+        {
+          "locator": "table:1/row:1",
+          "text": "Rank | Description | Max Potential of Average By Age Group"
+        },
+        {
+          "locator": "table:1/row:2",
+          "text": "0 | None | No Faculty / Infants"
+        },
+        {
+          "locator": "table:1/row:3",
+          "text": "1 | Minimal | Toddlers"
+        },
+        {
+          "locator": "table:1/row:4",
+          "text": "2 | Very Poor | Young Children"
+        },
+        {
+          "locator": "table:1/row:5",
+          "text": "3 | Poor | Children"
+        },
+        {
+          "locator": "table:1/row:6",
+          "text": "4 | Below Average | Young Teen / Elderly"
+        },
+        {
+          "locator": "table:1/row:7",
+          "text": "5 | Average | Teen"
+        },
+        {
+          "locator": "table:1/row:8",
+          "text": "6 | Above Average | Young Adult / Senior"
+        },
+        {
+          "locator": "table:1/row:9",
+          "text": "7 | Great | Adult"
+        },
+        {
+          "locator": "table:1/row:10",
+          "text": "8 | Exceptional | Adult-Prime"
+        },
+        {
+          "locator": "table:1/row:11",
+          "text": "9 | Unique | Unique Adult"
+        },
+        {
+          "locator": "table:1/row:12",
+          "text": "10 | Unbelievable | Height of Potential"
+        },
+        {
+          "locator": "table:1/row:13",
+          "text": "11 | Minor Heroic | Any Heroic"
+        },
+        {
+          "locator": "table:1/row:14",
+          "text": "12 | Lesser Heroic | Any Heroic"
+        },
+        {
+          "locator": "table:1/row:15",
+          "text": "13 | Heroic | Any Heroic"
+        },
+        {
+          "locator": "table:1/row:16",
+          "text": "14 | Major Heroic | Any Heroic"
+        },
+        {
+          "locator": "table:1/row:17",
+          "text": "15 | Greater Heroic | Any Heroic"
+        },
+        {
+          "locator": "table:1/row:18",
+          "text": "16-30 | Super Heroic | Super Heroic Human"
+        },
+        {
+          "locator": "table:1/row:19",
+          "text": "31+ | Mega-Being | Any Being Beyond All Belief"
+        },
+        {
+          "locator": "table:2/row:0",
+          "text": "Human Skill Scale | Human Skill Scale | Human Skill Scale"
+        },
+        {
+          "locator": "table:2/row:1",
+          "text": "Rank | Description | Possible Being Type"
+        },
+        {
+          "locator": "table:2/row:2",
+          "text": "0 | Knowledge of Skill | 🔘 Fundamental"
+        },
+        {
+          "locator": "table:2/row:3",
+          "text": "1 | Exposure to Skill | 🔘 Fundamental"
+        },
+        {
+          "locator": "table:2/row:4",
+          "text": "2 | Appreciation of Skill | 🔘 Fundamental"
+        },
+        {
+          "locator": "table:2/row:5",
+          "text": "3 | Comprehension of Skill | 🔘 Fundamental"
+        },
+        {
+          "locator": "table:2/row:6",
+          "text": "4 | Junior Trainee | 🌸 Minor"
+        },
+        {
+          "locator": "table:2/row:7",
+          "text": "5 | Trainee | 🌸 Minor"
+        },
+        {
+          "locator": "table:2/row:8",
+          "text": "6 | Advanced Trainee | 🌸 Minor"
+        },
+        {
+          "locator": "table:2/row:9",
+          "text": "7 | Senior Trainee | 🌸 Minor"
+        },
+        {
+          "locator": "table:2/row:10",
+          "text": "8 | Junior Proficient | ❁ Mortal"
+        },
+        {
+          "locator": "table:2/row:11",
+          "text": "9 | Proficient | ❁ Mortal"
+        },
+        {
+          "locator": "table:2/row:12",
+          "text": "10 | Advanced Proficient | ❁ Mortal"
+        },
+        {
+          "locator": "table:2/row:13",
+          "text": "11 | Senior Proficient | ❁ Mortal"
+        },
+        {
+          "locator": "table:2/row:14",
+          "text": "12 | Junior Expert | 🟈 Elite"
+        },
+        {
+          "locator": "table:2/row:15",
+          "text": "13 | Expert | 🟈 Elite"
+        },
+        {
+          "locator": "table:2/row:16",
+          "text": "14 | Advanced Expert | 🟈 Elite"
+        },
+        {
+          "locator": "table:2/row:17",
+          "text": "15 | Senior Expert | 🟈 Elite"
+        },
+        {
+          "locator": "table:2/row:18",
+          "text": "16 | Junior Master | ✯ Champion"
+        },
+        {
+          "locator": "table:2/row:19",
+          "text": "17 | Master | ✯ Champion"
+        },
+        {
+          "locator": "table:2/row:20",
+          "text": "18 | Advanced Master | ✯ Champion"
+        },
+        {
+          "locator": "table:2/row:21",
+          "text": "19 | Senior Master | ✯ Champion"
+        },
+        {
+          "locator": "table:2/row:22",
+          "text": "20 | Grandmaster | 🟍 Demi-Hero"
+        },
+        {
+          "locator": "table:2/row:23",
+          "text": "21-22 | Minor Heroic | 🟍 Demi-Hero"
+        },
+        {
+          "locator": "table:2/row:24",
+          "text": "23-24 | Lesser Heroic | 🟍 Demi-Hero"
+        },
+        {
+          "locator": "table:2/row:25",
+          "text": "25-26 | Heroic | ✵ Hero"
+        },
+        {
+          "locator": "table:2/row:26",
+          "text": "27-28 | Greater Heroic | ✵ Hero"
+        },
+        {
+          "locator": "table:2/row:27",
+          "text": "29-30 | Major Heroic | ✵ Hero"
+        },
+        {
+          "locator": "table:2/row:28",
+          "text": "31-60 | Super Heroic | ❂ Super Heroic"
+        },
+        {
+          "locator": "table:2/row:29",
+          "text": "61+ | Mega | ⚛ Mega Being"
+        },
+        {
+          "locator": "table:3/row:0",
+          "text": "Human Skill Rank Scales | Human Skill Rank Scales"
+        },
+        {
+          "locator": "table:3/row:1",
+          "text": "Skill Total | Added Variable"
+        },
+        {
+          "locator": "table:3/row:2",
+          "text": "0 | d10/3"
+        },
+        {
+          "locator": "table:3/row:3",
+          "text": "1-2 | d10/2"
+        },
+        {
+          "locator": "table:3/row:4",
+          "text": "3-4 | 2d10/3"
+        },
+        {
+          "locator": "table:3/row:5",
+          "text": "5-6 | d10"
+        },
+        {
+          "locator": "table:3/row:6",
+          "text": "7-8 | 2d10"
+        },
+        {
+          "locator": "table:3/row:7",
+          "text": "9-10 | 2d10"
+        },
+        {
+          "locator": "table:3/row:8",
+          "text": "11-12 | 2d10"
+        },
+        {
+          "locator": "table:3/row:9",
+          "text": "13-14 | 2d10"
+        },
+        {
+          "locator": "table:3/row:10",
+          "text": "15-16 | 2d10"
+        },
+        {
+          "locator": "table:3/row:11",
+          "text": "17-18 | 2d10"
+        },
+        {
+          "locator": "table:3/row:12",
+          "text": "19-20 | 2d10 + d10/5"
+        },
+        {
+          "locator": "table:3/row:13",
+          "text": "21-22 | 2d10 + d10/3"
+        },
+        {
+          "locator": "table:3/row:14",
+          "text": "23-24 | 2d10 + d10/2"
+        },
+        {
+          "locator": "table:3/row:15",
+          "text": "25-26 | 3d10"
+        },
+        {
+          "locator": "table:3/row:16",
+          "text": "27-28 | 3d10"
+        },
+        {
+          "locator": "table:3/row:17",
+          "text": "29-30 | 3d10"
+        },
+        {
+          "locator": "table:3/row:18",
+          "text": "31-60 | Scale Shift"
+        },
+        {
+          "locator": "table:3/row:19",
+          "text": "61+ | Scale Shift"
+        },
+        {
+          "locator": "table:4/row:0",
+          "text": "Skill Difficulty Scale | Skill Difficulty Scale | Skill Difficulty Scale"
+        },
+        {
+          "locator": "table:4/row:1",
+          "text": "To Succeed | Rank | Description"
+        },
+        {
+          "locator": "table:4/row:2",
+          "text": "0+ | Trivial | Mundane"
+        },
+        {
+          "locator": "table:4/row:3",
+          "text": "2+ | Extremely Easy | Not Very Difficult at All"
+        },
+        {
+          "locator": "table:4/row:4",
+          "text": "6+ | Very Easy | Not Difficult at All"
+        },
+        {
+          "locator": "table:4/row:5",
+          "text": "10+ | Easy | Not Difficult"
+        },
+        {
+          "locator": "table:4/row:6",
+          "text": "14+ | Easy Average | Not Very Difficult"
+        },
+        {
+          "locator": "table:4/row:7",
+          "text": "18+ | Average | Kind of Difficult"
+        },
+        {
+          "locator": "table:4/row:8",
+          "text": "22+ | Hard Average | Difficult"
+        },
+        {
+          "locator": "table:4/row:9",
+          "text": "26+ | Hard | Kind of Very Difficult"
+        },
+        {
+          "locator": "table:4/row:10",
+          "text": "30+ | Very Hard | Very Difficult"
+        },
+        {
+          "locator": "table:4/row:11",
+          "text": "34+ | Extremely Hard | Incredibly Difficult"
+        },
+        {
+          "locator": "table:4/row:12",
+          "text": "38+ | Nearly Impossible | Unbelievably Difficult"
+        },
+        {
+          "locator": "table:4/row:13",
+          "text": "42+ | Impossible | Impossibly Difficult"
+        },
+        {
+          "locator": "table:4/row:14",
+          "text": "43-60+ | Heroic | Hero Difficult"
+        },
+        {
+          "locator": "table:4/row:15",
+          "text": "61-120+ | Super Heroic | Superhero Difficult"
+        },
+        {
+          "locator": "table:4/row:16",
+          "text": "121+ | Miraculous | Miraculous Difficult"
+        },
+        {
+          "locator": "table:5/row:0",
+          "text": "Skill Difficulty Scale | Skill Difficulty Scale"
+        },
+        {
+          "locator": "table:5/row:1",
+          "text": "Rank | Who Can Do It"
+        },
+        {
+          "locator": "table:5/row:2",
+          "text": "Trivial | It is always possible for almost any person to do under normal circumstances."
+        },
+        {
+          "locator": "table:5/row:3",
+          "text": "Extremely Easy | It is almost always possible for an average person with average ability and skill to do."
+        },
+        {
+          "locator": "table:5/row:4",
+          "text": "Very Easy | It is extremely easy for an average person with average skill to do."
+        },
+        {
+          "locator": "table:5/row:5",
+          "text": "Easy | It is easy for an average person with average skill to do."
+        },
+        {
+          "locator": "table:5/row:6",
+          "text": "Easy Average | It is possible for an average person with average skill to do on average."
+        },
+        {
+          "locator": "table:5/row:7",
+          "text": "Average | It is hard for an average person with average skill to do."
+        },
+        {
+          "locator": "table:5/row:8",
+          "text": "Hard Average | It is nearly impossible for an average person with average skill to do."
+        },
+        {
+          "locator": "table:5/row:9",
+          "text": "Hard | It is impossible for an average person with average skill to do."
+        },
+        {
+          "locator": "table:5/row:10",
+          "text": "Very Hard | It takes an unusually gifted and skilled individual to do."
+        },
+        {
+          "locator": "table:5/row:11",
+          "text": "Extremely Hard | Only the best of the best can do this.."
+        },
+        {
+          "locator": "table:5/row:12",
+          "text": "Nearly Impossible | It is nearly impossible for any human to do. Requires a lot of luck for the best human with the highest skill do."
+        },
+        {
+          "locator": "table:5/row:13",
+          "text": "Impossible | It is impossible for a normal human of any ability or skill to do. Requires the best of the best doing a perfect job."
+        },
+        {
+          "locator": "table:5/row:14",
+          "text": "Heroic | It is always impossible to do for someone less than Heroic."
+        },
+        {
+          "locator": "table:5/row:15",
+          "text": "Super Heroic | It is always impossible to do for someone less than Super Heroic."
+        },
+        {
+          "locator": "table:5/row:16",
+          "text": "Miraculous | It is always impossible to do for someone less than a Mega-Being."
+        }
+      ],
+      "status": "historical_technical_source_not_admitted"
+    },
+    {
+      "source_path": "ARS 2/Abilities and Skill Difficulty.docx",
+      "source_sha256": "2cdfc0043d43a7b8ca4342f6ebceedc1887e056de95fa854c5afa931f3541d4a",
+      "records": [
+        {
+          "locator": "paragraph:0",
+          "text": "The different Scales available for game design."
+        },
+        {
+          "locator": "paragraph:2",
+          "text": "The ability scale is divided into categories ranging from none to mega-being with 5 categories for children, 5 categories for elderly/senior, 5 categories for average adults, 3 categories for exceptional adults in their prime, 5 categories for believable human heroes, 1 category for super heroic human ability, 1 category for mega-being. The scales are named using the number which signifies what is the height of human potential or unique prodigy."
+        },
+        {
+          "locator": "paragraph:6",
+          "text": "elite"
+        },
+        {
+          "locator": "paragraph:9",
+          "text": "These are the static benchmarks which must be met in order to succeed at a specific task difficulty. Needs Recalculating it is a mess."
+        },
+        {
+          "locator": "paragraph:12",
+          "text": "50-S has the most balanced range between difficulty it is perhaps the best choice for paper and pencil with a balance of simple die count for rolling and an ability range that allows for a lot of granularities between different characters."
+        },
+        {
+          "locator": "paragraph:22",
+          "text": "Die Rolls"
+        },
+        {
+          "locator": "table:0/row:0",
+          "text": "Human Ability and Skill Rank Scales | Human Ability and Skill Rank Scales | Human Ability and Skill Rank Scales | Human Ability and Skill Rank Scales | Human Ability and Skill Rank Scales | Human Ability and Skill Rank Scales | Human Ability and Skill Rank Scales"
+        },
+        {
+          "locator": "table:0/row:1",
+          "text": "Rank Scale | Rank Scale | Rank Scale | Rank Scale | Description | Description | Description"
+        },
+        {
+          "locator": "table:0/row:2",
+          "text": "10 | 20 | 30 | 50 | Ability | Skill | Group"
+        },
+        {
+          "locator": "table:0/row:3",
+          "text": "0 | 0 | 0 | 0 | None | No Training | No Faculty / Infants / Elderly"
+        },
+        {
+          "locator": "table:0/row:4",
+          "text": "1 | 1-2 | 1-3 | 1-5 | Extremely Poor | Minimal Training | Toddlers / Elderly"
+        },
+        {
+          "locator": "table:0/row:5",
+          "text": "2 | 3-4 | 4-6 | 6-10 | Very Poor | Basic Training | Toddlers / Young Children / Adult / Senior / Elderly"
+        },
+        {
+          "locator": "table:0/row:6",
+          "text": "3 | 5-6 | 7-9 | 11-15 | Poor | Training | Young Children / Young Teen / Adult / Senior"
+        },
+        {
+          "locator": "table:0/row:7",
+          "text": "4 | 7-8 | 10-12 | 16-20 | Below Average | Advanced Training | Adult / Teen / Senior"
+        },
+        {
+          "locator": "table:0/row:8",
+          "text": "5 | 9-10 | 13-15 | 21-25 | Average | Proficient | Adult"
+        },
+        {
+          "locator": "table:0/row:9",
+          "text": "6 | 11-12 | 16-18 | 26-30 | Above Average | Expert | Adult"
+        },
+        {
+          "locator": "table:0/row:10",
+          "text": "7 | 13-14 | 19-21 | 31-35 | Great | Senior Expert | Adult-Prime"
+        },
+        {
+          "locator": "table:0/row:11",
+          "text": "8 | 15-16 | 22-24 | 36-40 | Exceptional | Master | Adult-Prime"
+        },
+        {
+          "locator": "table:0/row:12",
+          "text": "9 | 17-18 | 25-27 | 41-45 | Elite | Senior Master | Adult-Prime"
+        },
+        {
+          "locator": "table:0/row:13",
+          "text": "10 | 19-20 | 28-30 | 46-50 | Unique Prodigy | Grand Master | Height of Human Potential / Unique Human Being"
+        },
+        {
+          "locator": "table:0/row:14",
+          "text": "11 | 21-22 | 31-33 | 51-55 | Minor Heroic | Minor Heroic Master | Any Believable Heroic Human"
+        },
+        {
+          "locator": "table:0/row:15",
+          "text": "12 | 23-24 | 34-36 | 56-60 | Lesser Heroic | Lesser Heroic Master | Any Believable Heroic Human"
+        },
+        {
+          "locator": "table:0/row:16",
+          "text": "13 | 25-26 | 37-39 | 61-65 | Heroic | Heroic Master | Any Believable Heroic Human"
+        },
+        {
+          "locator": "table:0/row:17",
+          "text": "14 | 27-28 | 40-42 | 66-70 | Major Heroic | Major Heroic Master | Any Believable Heroic Human"
+        },
+        {
+          "locator": "table:0/row:18",
+          "text": "15 | 29-30 | 43-45 | 71-75 | Greater Heroic | Greater Heroic Master | Any Believable Heroic Human"
+        },
+        {
+          "locator": "table:0/row:19",
+          "text": "16-30 | 31-60 | 46-90 | 76-150 | Super Heroic | Class S Master | Super Heroic Human / Unbelievable Human"
+        },
+        {
+          "locator": "table:0/row:20",
+          "text": "31+ | 61+ | 91+ | 151+ | Mega-Being | Class M Master | Any Being Beyond All Belief"
+        },
+        {
+          "locator": "table:1/row:0",
+          "text": "Human Ability and Skill Rank Scales | Human Ability and Skill Rank Scales | Human Ability and Skill Rank Scales"
+        },
+        {
+          "locator": "table:1/row:1",
+          "text": "Rank | Ability | Group"
+        },
+        {
+          "locator": "table:1/row:2",
+          "text": "0 | None | No Faculty / Infants / Elderly"
+        },
+        {
+          "locator": "table:1/row:3",
+          "text": "1 | Extremely Poor | Toddlers / Elderly"
+        },
+        {
+          "locator": "table:1/row:4",
+          "text": "2 | Very Poor | Toddlers / Young Children / Adult / Senior / Elderly"
+        },
+        {
+          "locator": "table:1/row:5",
+          "text": "3 | Poor | Young Children / Young Teen / Adult / Senior"
+        },
+        {
+          "locator": "table:1/row:6",
+          "text": "4 | Below Average | Adult / Teen / Senior"
+        },
+        {
+          "locator": "table:1/row:7",
+          "text": "5 | Average | Adult"
+        },
+        {
+          "locator": "table:1/row:8",
+          "text": "6 | Above Average | Adult"
+        },
+        {
+          "locator": "table:1/row:9",
+          "text": "7 | Great | Adult-Prime"
+        },
+        {
+          "locator": "table:1/row:10",
+          "text": "8 | Exceptional | Adult-Prime"
+        },
+        {
+          "locator": "table:1/row:11",
+          "text": "9 | Elite | Adult-Prime"
+        },
+        {
+          "locator": "table:1/row:12",
+          "text": "10 | Unique Prodigy | Height of Human Potential / Unique Human Being"
+        },
+        {
+          "locator": "table:1/row:13",
+          "text": "11 | Minor Heroic | Any Believable Heroic Human"
+        },
+        {
+          "locator": "table:1/row:14",
+          "text": "12 | Lesser Heroic | Any Believable Heroic Human"
+        },
+        {
+          "locator": "table:1/row:15",
+          "text": "13 | Heroic | Any Believable Heroic Human"
+        },
+        {
+          "locator": "table:1/row:16",
+          "text": "14 | Major Heroic | Any Believable Heroic Human"
+        },
+        {
+          "locator": "table:1/row:17",
+          "text": "15 | Greater Heroic | Any Believable Heroic Human"
+        },
+        {
+          "locator": "table:1/row:18",
+          "text": "16-30 | Super Heroic | Super Heroic Human / Unbelievable Human"
+        },
+        {
+          "locator": "table:1/row:19",
+          "text": "31+ | Mega-Being | Any Being Beyond All Belief"
+        },
+        {
+          "locator": "table:2/row:0",
+          "text": "Skill and Ability Static Difficulty Benchmark By Scale | Skill and Ability Static Difficulty Benchmark By Scale | Skill and Ability Static Difficulty Benchmark By Scale | Skill and Ability Static Difficulty Benchmark By Scale | Skill and Ability Static Difficulty Benchmark By Scale | Skill and Ability Static Difficulty Benchmark By Scale"
+        },
+        {
+          "locator": "table:2/row:1",
+          "text": " | Rank Scale | Rank Scale | Rank Scale | Rank Scale | Rank Scale"
+        },
+        {
+          "locator": "table:2/row:2",
+          "text": "Difficulty | 10 | 20 | 30-S | 30-C | 50"
+        },
+        {
+          "locator": "table:2/row:3",
+          "text": "Trivial | 4 | 4 | 4 | 5 | 10"
+        },
+        {
+          "locator": "table:2/row:4",
+          "text": "Extremely Easy | 6 | 6 | 6 | 10 | 15"
+        },
+        {
+          "locator": "table:2/row:5",
+          "text": "Very Easy | 8 | 8 | 8 | 15 | 20"
+        },
+        {
+          "locator": "table:2/row:6",
+          "text": "Easy | 10 | 10 | 12 | 20 | 25"
+        },
+        {
+          "locator": "table:2/row:7",
+          "text": "Easy Average | 14 | 15 | 16 | 25 | 30"
+        },
+        {
+          "locator": "table:2/row:8",
+          "text": "Average | 18 | 20 | 20 | 30 | 35"
+        },
+        {
+          "locator": "table:2/row:9",
+          "text": "Hard Average | 22 | 25 | 25 | 40 | 40"
+        },
+        {
+          "locator": "table:2/row:10",
+          "text": "Hard | 26 | 30 | 30 | 50 | 50"
+        },
+        {
+          "locator": "table:2/row:11",
+          "text": "Very Hard | 30 | 36 | 35 | 60 | 60"
+        },
+        {
+          "locator": "table:2/row:12",
+          "text": "Extremely Hard | 34 | 44 | 40 | 70 | 75"
+        },
+        {
+          "locator": "table:2/row:13",
+          "text": "Nearly Impossible | 38 | 54 | 50 | 80 | 90"
+        },
+        {
+          "locator": "table:2/row:14",
+          "text": "Impossible | 40 | 62 | 60 | 90 | 100"
+        },
+        {
+          "locator": "table:2/row:15",
+          "text": "Heroic | 41-80 | 63-180 | 61-180 | 91-270 | 101-300"
+        },
+        {
+          "locator": "table:2/row:16",
+          "text": "Miraculous | 81 | 181 | 181 | 271 | 301"
+        },
+        {
+          "locator": "table:3/row:0",
+          "text": "Simplified Difficulty Benchmark By Scale | Simplified Difficulty Benchmark By Scale | Simplified Difficulty Benchmark By Scale | Simplified Difficulty Benchmark By Scale | Simplified Difficulty Benchmark By Scale | Simplified Difficulty Benchmark By Scale"
+        },
+        {
+          "locator": "table:3/row:1",
+          "text": " | Rank Scale | Rank Scale | Rank Scale | Rank Scale | Rank Scale"
+        },
+        {
+          "locator": "table:3/row:2",
+          "text": "Difficulty | 10 | 20 | 30 S | 30 C | 50"
+        },
+        {
+          "locator": "table:3/row:3",
+          "text": "Trivial | 5 | 5 | 5 | 5 | 10"
+        },
+        {
+          "locator": "table:3/row:4",
+          "text": "Easy | 10 | 10 | 12 | 20 | 25"
+        },
+        {
+          "locator": "table:3/row:5",
+          "text": "Average | 20 | 20 | 20 | 30 | 35"
+        },
+        {
+          "locator": "table:3/row:6",
+          "text": "Hard | 25 | 30 | 30 | 50 | 50"
+        },
+        {
+          "locator": "table:3/row:7",
+          "text": "Extremely Hard | 35 | 44 | 40 | 70 | 75"
+        },
+        {
+          "locator": "table:3/row:8",
+          "text": "Nearly Impossible | 38 | 54 | 50 | 80 | 90"
+        },
+        {
+          "locator": "table:3/row:9",
+          "text": "Impossible | 40 | 62 | 60 | 90 | 100"
+        },
+        {
+          "locator": "table:3/row:10",
+          "text": "Heroic | 41-80 | 63-180 | 61-180 | 91-270 | 101-300"
+        },
+        {
+          "locator": "table:3/row:11",
+          "text": "Miraculous | 81 | 181 | 181 | 271 | 301"
+        },
+        {
+          "locator": "table:4/row:0",
+          "text": "Reading the Difficulty Scale | Reading the Difficulty Scale | Reading the Difficulty Scale"
+        },
+        {
+          "locator": "table:4/row:1",
+          "text": "Difficulty | Description | Description"
+        },
+        {
+          "locator": "table:4/row:2",
+          "text": "Trivial | Mundane | It is always possible for almost any person to do under normal circumstances."
+        },
+        {
+          "locator": "table:4/row:3",
+          "text": "Easy | Not Difficult at All | It is almost always possible for an average person with average ability and skill to do."
+        },
+        {
+          "locator": "table:4/row:4",
+          "text": "Very Easy | Not Difficult | It is extremely easy for an average person with average skill to do."
+        },
+        {
+          "locator": "table:4/row:5",
+          "text": "Easy Average | Not Very Difficult | It is easy for an average person with average skill to do."
+        },
+        {
+          "locator": "table:4/row:6",
+          "text": "Average | Kind of Difficult | It is possible for an average person with average skill to do on average."
+        },
+        {
+          "locator": "table:4/row:7",
+          "text": "Hard Average | Difficult | It is hard for an average person with average skill to do."
+        },
+        {
+          "locator": "table:4/row:8",
+          "text": "Hard | Kind of Very Difficult | It is nearly impossible for an average person with average skill to do."
+        },
+        {
+          "locator": "table:4/row:9",
+          "text": "Very Hard | Very Difficult | It is impossible for an average person with average skill to do."
+        },
+        {
+          "locator": "table:4/row:10",
+          "text": "Extremely Hard | Incredibly Difficult | It takes an unusually gifted and skilled individual to do."
+        },
+        {
+          "locator": "table:4/row:11",
+          "text": "Nearly Impossible | Unbelievably Difficult | It is nearly impossible for any human to do. Requires a lot of luck for the best human with the highest skill do."
+        },
+        {
+          "locator": "table:4/row:12",
+          "text": "Impossible | Impossibly Difficult | It is impossible for a normal human of any ability or skill to do. Requires the best of the best doing a perfect job."
+        },
+        {
+          "locator": "table:4/row:13",
+          "text": "Heroic | Hero Difficult | It takes a hero to do. Only human heroes of legend could do this."
+        },
+        {
+          "locator": "table:4/row:14",
+          "text": "Miraculous | Miracle Difficult | It takes a mega-being to perform miracles."
+        },
+        {
+          "locator": "table:5/row:0",
+          "text": "10 Scale Rank Die Roll | 10 Scale Rank Die Roll"
+        },
+        {
+          "locator": "table:5/row:1",
+          "text": "Rank | Die Roll"
+        },
+        {
+          "locator": "table:5/row:2",
+          "text": "1-15 | 2d10"
+        },
+        {
+          "locator": "table:5/row:3",
+          "text": "16-30 | 1d10 + 1d20 or 3d10"
+        },
+        {
+          "locator": "table:5/row:4",
+          "text": "31+ | 2d20 or 4d10"
+        },
+        {
+          "locator": "table:6/row:0",
+          "text": "30 and 50 Simplified Rank Die Roll | 30 and 50 Simplified Rank Die Roll"
+        },
+        {
+          "locator": "table:6/row:1",
+          "text": "Rank | Die Roll"
+        },
+        {
+          "locator": "table:6/row:2",
+          "text": "1-10 | 1d10"
+        },
+        {
+          "locator": "table:6/row:3",
+          "text": "11-20 | 2d10"
+        },
+        {
+          "locator": "table:6/row:4",
+          "text": "21-30 | 3d10"
+        },
+        {
+          "locator": "table:6/row:5",
+          "text": "31-40 | 4d10"
+        },
+        {
+          "locator": "table:6/row:6",
+          "text": "41-50 | 5d10"
+        },
+        {
+          "locator": "table:6/row:7",
+          "text": "51-60 | 6d10"
+        },
+        {
+          "locator": "table:6/row:8",
+          "text": "61-70 | 7d10"
+        },
+        {
+          "locator": "table:6/row:9",
+          "text": "71-75 | 8d10"
+        },
+        {
+          "locator": "table:7/row:0",
+          "text": "20 and 30 Complex Rank Die Roll | 20 and 30 Complex Rank Die Roll"
+        },
+        {
+          "locator": "table:7/row:1",
+          "text": "Rank | Die Roll"
+        },
+        {
+          "locator": "table:7/row:2",
+          "text": "1-3 | 2d4"
+        },
+        {
+          "locator": "table:7/row:3",
+          "text": "4-6 | 3d4"
+        },
+        {
+          "locator": "table:7/row:4",
+          "text": "7-9 | 3d6"
+        },
+        {
+          "locator": "table:7/row:5",
+          "text": "10-12 | 3d8"
+        },
+        {
+          "locator": "table:7/row:6",
+          "text": "13-15 | 3d10"
+        },
+        {
+          "locator": "table:7/row:7",
+          "text": "16-18 | 3d12"
+        },
+        {
+          "locator": "table:7/row:8",
+          "text": "19-21 | 3d10 + 1d12"
+        },
+        {
+          "locator": "table:7/row:9",
+          "text": "22-24 | 4d12"
+        },
+        {
+          "locator": "table:7/row:10",
+          "text": "25-27 | 3d10 + 2d12"
+        },
+        {
+          "locator": "table:7/row:11",
+          "text": "28-30 | 6d10"
+        },
+        {
+          "locator": "table:7/row:12",
+          "text": "31-35 | 4d20"
+        },
+        {
+          "locator": "table:7/row:13",
+          "text": "36-40 | 4d20 + 1d10"
+        },
+        {
+          "locator": "table:7/row:14",
+          "text": "41-45 | 5d20"
+        },
+        {
+          "locator": "table:7/row:15",
+          "text": "46-50 | 5d20 + 1d10"
+        },
+        {
+          "locator": "table:8/row:0",
+          "text": "Modified 20, 30-C, 50-C | Modified 20, 30-C, 50-C"
+        },
+        {
+          "locator": "table:8/row:1",
+          "text": "Rank | Die Roll"
+        },
+        {
+          "locator": "table:8/row:2",
+          "text": "1-5 | 1d4"
+        },
+        {
+          "locator": "table:8/row:3",
+          "text": "6-10 | 2d4"
+        },
+        {
+          "locator": "table:8/row:4",
+          "text": "11-15 | 3d4"
+        },
+        {
+          "locator": "table:8/row:5",
+          "text": "16-20 | 3d6"
+        },
+        {
+          "locator": "table:8/row:6",
+          "text": "21-25 | 3d8"
+        },
+        {
+          "locator": "table:8/row:7",
+          "text": "26-30 | 3d10"
+        },
+        {
+          "locator": "table:8/row:8",
+          "text": "31-35 | 3d12"
+        },
+        {
+          "locator": "table:8/row:9",
+          "text": "36-40 | 3d10 + 1d12"
+        },
+        {
+          "locator": "table:8/row:10",
+          "text": "41-45 | 4d12"
+        },
+        {
+          "locator": "table:8/row:11",
+          "text": "46-50 | 3d10 + 2d12"
+        },
+        {
+          "locator": "table:8/row:12",
+          "text": "51-55 | 6d10"
+        },
+        {
+          "locator": "table:8/row:13",
+          "text": "56-60 | 4d20"
+        },
+        {
+          "locator": "table:8/row:14",
+          "text": "61-65 | 4d20 + 1d10"
+        },
+        {
+          "locator": "table:8/row:15",
+          "text": "66-70 | 5d20"
+        },
+        {
+          "locator": "table:8/row:16",
+          "text": "71-75 | 5d20 + 1d10"
+        },
+        {
+          "locator": "table:9/row:0",
+          "text": "Advanced 30 Rank Scale | Advanced 30 Rank Scale"
+        },
+        {
+          "locator": "table:9/row:1",
+          "text": "Rank | Die Roll"
+        },
+        {
+          "locator": "table:9/row:2",
+          "text": "1 | 1d2"
+        },
+        {
+          "locator": "table:9/row:3",
+          "text": "2 | 1d4"
+        },
+        {
+          "locator": "table:9/row:4",
+          "text": "3 | 1d6"
+        },
+        {
+          "locator": "table:9/row:5",
+          "text": "4 | 2d4"
+        },
+        {
+          "locator": "table:9/row:6",
+          "text": "5 | 1d4 + 1d6"
+        },
+        {
+          "locator": "table:9/row:7",
+          "text": "6 | 3d4"
+        },
+        {
+          "locator": "table:9/row:8",
+          "text": "7 | 2d4 + 1d6"
+        },
+        {
+          "locator": "table:9/row:9",
+          "text": "8 | 1d4 + 2d6"
+        },
+        {
+          "locator": "table:9/row:10",
+          "text": "9 | 3d6"
+        },
+        {
+          "locator": "table:9/row:11",
+          "text": "10 | 2d6 + 1d8"
+        },
+        {
+          "locator": "table:9/row:12",
+          "text": "11 | 1d6 + 2d8"
+        },
+        {
+          "locator": "table:9/row:13",
+          "text": "12 | 3d8"
+        },
+        {
+          "locator": "table:9/row:14",
+          "text": "13 | 2d8 + 1d10"
+        },
+        {
+          "locator": "table:9/row:15",
+          "text": "14 | 1d8 + 2d10"
+        },
+        {
+          "locator": "table:9/row:16",
+          "text": "15 | 3d10"
+        },
+        {
+          "locator": "table:9/row:17",
+          "text": "16 | 2d10 + 1d12"
+        },
+        {
+          "locator": "table:9/row:18",
+          "text": "17 | 1d10 + 2d12"
+        },
+        {
+          "locator": "table:9/row:19",
+          "text": "18 | 3d12"
+        },
+        {
+          "locator": "table:9/row:20",
+          "text": "19 | 3d10 + 1d8"
+        },
+        {
+          "locator": "table:9/row:21",
+          "text": "20 | 4d10"
+        },
+        {
+          "locator": "table:9/row:22",
+          "text": "21 | 3d10 + 1d12"
+        },
+        {
+          "locator": "table:9/row:23",
+          "text": "22 | 2d10 + 2d12"
+        },
+        {
+          "locator": "table:9/row:24",
+          "text": "23 | 1d10 + 3d12"
+        },
+        {
+          "locator": "table:9/row:25",
+          "text": "24 | 4d12"
+        },
+        {
+          "locator": "table:9/row:26",
+          "text": "25 | 5d10"
+        },
+        {
+          "locator": "table:9/row:27",
+          "text": "26 | 4d10 + 1d12"
+        },
+        {
+          "locator": "table:9/row:28",
+          "text": "27 | 3d10 + 2d12"
+        },
+        {
+          "locator": "table:9/row:29",
+          "text": "28 | 2d10 + 3d12"
+        },
+        {
+          "locator": "table:9/row:30",
+          "text": "29 | 1d10 + 4d12"
+        },
+        {
+          "locator": "table:9/row:31",
+          "text": "30 | 6d10"
+        },
+        {
+          "locator": "table:9/row:32",
+          "text": "31 | 5d10 + 1d12"
+        },
+        {
+          "locator": "table:9/row:33",
+          "text": "32 | 4d10 + 2d12"
+        },
+        {
+          "locator": "table:9/row:34",
+          "text": "33 | 3d10 + 3d12"
+        },
+        {
+          "locator": "table:9/row:35",
+          "text": "34 | 2d10 + 4d12"
+        },
+        {
+          "locator": "table:9/row:36",
+          "text": "35 | 1d10 + 5d12"
+        },
+        {
+          "locator": "table:9/row:37",
+          "text": "36 | 6d12"
+        },
+        {
+          "locator": "table:9/row:38",
+          "text": "37 | 5d10 + 2d12"
+        },
+        {
+          "locator": "table:9/row:39",
+          "text": "38 | 4d10 + 3d12"
+        },
+        {
+          "locator": "table:9/row:40",
+          "text": "39 | 3d10 + 4d12"
+        },
+        {
+          "locator": "table:9/row:41",
+          "text": "40 | 2d10 + 5d12"
+        },
+        {
+          "locator": "table:9/row:42",
+          "text": "41 | 1d10 + 6d12"
+        },
+        {
+          "locator": "table:9/row:43",
+          "text": "42 | 7d12"
+        },
+        {
+          "locator": "table:9/row:44",
+          "text": "43 | 5d10 + 3d12"
+        },
+        {
+          "locator": "table:9/row:45",
+          "text": "44 | 4d10 + 4d12"
+        },
+        {
+          "locator": "table:9/row:46",
+          "text": "45 | 3d10 + 5d12"
+        },
+        {
+          "locator": "table:9/row:47",
+          "text": "46 | 2d10 + 6d12"
+        },
+        {
+          "locator": "table:9/row:48",
+          "text": "47 | 1d10 + 7d12"
+        },
+        {
+          "locator": "table:9/row:49",
+          "text": "48 | 8d12"
+        },
+        {
+          "locator": "table:9/row:50",
+          "text": "49 | 5d10 + 4d12"
+        },
+        {
+          "locator": "table:9/row:51",
+          "text": "50 | 4d10 + 5d12"
+        }
+      ],
+      "status": "historical_technical_source_not_admitted"
+    },
+    {
+      "source_path": "ARS 2/Authority.docx",
+      "source_sha256": "d9ba4a15ff93f2f455318a2ec083ead16353cef9f2dc86fd79f363a71d13fbca",
+      "records": [
+        {
+          "locator": "paragraph:0",
+          "text": "Authority is a measure of the control and influence someone has solely due to their position of power relative to the individual within a group. Authority is a measure of the rank or standing someone has within a given group relative to an individual. Individual tracks how much authority another has over that individual and how much authority that individual has over that person."
+        },
+        {
+          "locator": "paragraph:1",
+          "text": "Authority overrides both trust and disposition when their value is less than authority. Authority only nullifies negative disposition it does not raise it above neutral."
+        },
+        {
+          "locator": "paragraph:2",
+          "text": "Authority sees it greatest use in situations where there is a clear chain of command and people put aside their personal disposition and trust towards another and instead uses that person’s authority granted by their position. This allows for organizations to function even when they individuals within that organization do not like each other personally."
+        },
+        {
+          "locator": "paragraph:3",
+          "text": "There are different types of authority and different ranks of authority, as well an individual can have different amounts of authority in multiple groups."
+        },
+        {
+          "locator": "table:0/row:0",
+          "text": "Types of Authority | Types of Authority"
+        },
+        {
+          "locator": "table:0/row:1",
+          "text": "Type | Description"
+        },
+        {
+          "locator": "table:0/row:2",
+          "text": "Fear | People following orders or obeying because they are afraid."
+        },
+        {
+          "locator": "table:0/row:3",
+          "text": "Follower | People following orders or obeying because it is what they do."
+        },
+        {
+          "locator": "table:0/row:4",
+          "text": "Pay | People following orders or obeying because they are paid to do so."
+        },
+        {
+          "locator": "table:0/row:5",
+          "text": "Respect | People following orders or obeying out of deference or admiration."
+        },
+        {
+          "locator": "table:0/row:6",
+          "text": "Duty | People following orders or obeying for a higher purpose, social, religious, political, ideological, etc."
+        },
+        {
+          "locator": "table:0/row:7",
+          "text": "Devotion | People following orders or obeying out of love or reverence."
+        },
+        {
+          "locator": "table:1/row:0",
+          "text": "Relative Trust by Authority Rank | Relative Trust by Authority Rank | Relative Trust by Authority Rank"
+        },
+        {
+          "locator": "table:1/row:1",
+          "text": "Rank | Relative Trust | Authority within a chain of command/power structure/group"
+        },
+        {
+          "locator": "table:1/row:2",
+          "text": "Unauthoritative | Extremely Low | Actively works against group."
+        },
+        {
+          "locator": "table:1/row:3",
+          "text": "None | Very Low | Has no authority within group."
+        },
+        {
+          "locator": "table:1/row:4",
+          "text": "Inferior | Low | Lesser. Lowest ranking members of a group, laymen, common folk, children."
+        },
+        {
+          "locator": "table:1/row:5",
+          "text": "Equal | Neutral | Same or equal."
+        },
+        {
+          "locator": "table:1/row:6",
+          "text": "Superior | High | Bosses, Elders, older siblings, those with legal/political authority."
+        },
+        {
+          "locator": "table:1/row:7",
+          "text": "Authoritative | Very High | Highest ranks of a power structure. Police chiefs"
+        },
+        {
+          "locator": "table:1/row:8",
+          "text": "Absolute | Extremely High | Head of churches, monarchy, families, or any group."
+        }
+      ],
+      "status": "historical_technical_source_not_admitted"
+    }
+  ],
+  "selection_scope": "Named scale, rank and authority technical sources; complete archived workbook extraction including contextual sheets."
+}

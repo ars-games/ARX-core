@@ -1,0 +1,128 @@
+{
+  "release_metadata": {
+    "release_stage": "ALPHA",
+    "usage_permission": "PUBLIC_VIEWING_ONLY",
+    "rights_holder": "Michael Stuart (m.A.R.S.)",
+    "rights_status": "ALL_OTHER_RIGHTS_RESERVED",
+    "redistribution_permission": "NOT_GRANTED",
+    "publication_permission": "NOT_GRANTED",
+    "production_qualification": "NOT_ESTABLISHED",
+    "rights_notice": "LICENSE.md (package root)"
+  },
+  "source_document": "Scales_Simple_v1_3.docx",
+  "source_sha256": "27c4da5c2cabfda7bfae9a83a756414cd66fa10d28d312e3bc01ce2d79f9045b",
+  "document_version": "1.3.0",
+  "authority": "USER_INSTRUCTED_RESTRUCTURE",
+  "source_blocks": [
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": "Simple Scale"
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": "Compact anchor view of the user's scale system"
+    },
+    {
+      "block_type": "table",
+      "rows": [
+        [
+          "Version",
+          "1.3.0"
+        ],
+        [
+          "Date",
+          "2026-09-21"
+        ],
+        [
+          "Status",
+          "USER-INSTRUCTED RESTRUCTURE"
+        ],
+        [
+          "Provenance",
+          "USER_INSTRUCTED_SEPARATION_OVER_USERS_OWN_WORK__SIMPLE_COMPLEX_ABSOLUTE"
+        ],
+        [
+          "Source basis",
+          "Scales.docx + Scales Redux v1.2"
+        ]
+      ]
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": ""
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Heading 1",
+      "content": "Definition"
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": "Simple is the compact presentation layer. It keeps only anchor terms needed to communicate the broad state of an ability, skill, or difficulty. It is a derived reduction of the user's source scales, not a replacement for the Complex or Absolute forms."
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": "Simple intentionally omits most intermediate modifiers such as Very, Below/Above, Junior/Advanced/Senior, and recursive sub-grades."
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Heading 2",
+      "content": "Simple Ability Scale"
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": "No Function  →  Minimal  →  Poor  →  Average  →  Great  →  Exceptional  →  Unique  →  Heroic  →  Super Heroic  →  Mega"
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": "Anchor terms are drawn from the source ability ladders. Intermediate source terms remain available in Complex."
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Heading 2",
+      "content": "Simple Skill Scale"
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": "Knowledge of Skill  →  Trainee  →  Proficient  →  Expert  →  Master  →  Heroic  →  Super Heroic  →  Mega"
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": "This collapses the source's Junior/Advanced/Senior stage modifiers into their core stage nouns."
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Heading 2",
+      "content": "Simple Difficulty Scale"
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": "Trivial  →  Easy  →  Average  →  Hard  →  Extremely Hard  →  Impossible  →  Heroic  →  Super Heroic  →  Miraculous"
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": "This uses source-attested difficulty anchors and resembles the source's shortened/cheat difficulty presentations."
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Heading 1",
+      "content": "Simple Scale Rule"
+    },
+    {
+      "block_type": "paragraph",
+      "paragraph_style": "Normal",
+      "content": "Use Simple when the system needs quick reading, table presentation, UI display, or broad comparison. Do not infer hidden numeric equality between adjacent labels."
+    }
+  ]
+}

@@ -1,0 +1,3009 @@
+{
+  "sources": [
+    {
+      "path": "Cannon/Being Ability/being_ability_canon.json",
+      "sha256": "595576af0d336813fcd3a33900e4d5aa6a21fe03b633222e15676c27f8aacae8"
+    },
+    {
+      "path": "Cannon/Being Ability/promoted_ability_framework.json",
+      "sha256": "fa2ccc9b71fd9ec54eeed1a91cb277ebea7d04c664cdbb979646626f3b29df43"
+    },
+    {
+      "path": "Cannon/Player Character/player_character_model.json",
+      "sha256": "0be401983a5af04bad8cb463e229a559ad26283c65557d97aa2f34a9b13a5668"
+    },
+    {
+      "path": "Cannon/Mecha-A Game/mecha_a_game_canon.json",
+      "sha256": "a1470b3d5c6f592fc05924ccb605be4daeaa9c9c965cfd4e96679d9d80bfbde1"
+    },
+    {
+      "path": "Cannon/Player Character/FULL_CHARACTER_STRUCTURE_WITH_DISCREPANCIES.md",
+      "sha256": "4454e5ba8988f59420e2c7e0d6898f6ca8d7292c4c5e95376ca29e08cb429a55",
+      "role": "readable cross-reference and discrepancy register"
+    }
+  ],
+  "tree": {
+    "name": "ARS Player Character",
+    "children": [
+      {
+        "name": "Being",
+        "children": [
+          {
+            "name": "Race",
+            "children": [
+              {
+                "name": "Type",
+                "children": []
+              },
+              {
+                "name": "Idiotype",
+                "children": []
+              },
+              {
+                "name": "Variation",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Physical Bodily Details",
+            "children": [
+              {
+                "name": "Mass",
+                "children": [
+                  {
+                    "name": "Physique (State)",
+                    "children": [
+                      {
+                        "name": "Size",
+                        "children": [
+                          {
+                            "name": "Stature",
+                            "children": []
+                          },
+                          {
+                            "name": "Breadth",
+                            "children": []
+                          },
+                          {
+                            "name": "Depth",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Structure",
+                "children": [
+                  {
+                    "name": "Internal",
+                    "children": []
+                  },
+                  {
+                    "name": "External",
+                    "children": []
+                  },
+                  {
+                    "name": "Appendages",
+                    "children": [
+                      {
+                        "name": "Sensory",
+                        "children": []
+                      },
+                      {
+                        "name": "Critical",
+                        "children": []
+                      },
+                      {
+                        "name": "Trunks",
+                        "children": []
+                      },
+                      {
+                        "name": "Prehensile",
+                        "children": []
+                      },
+                      {
+                        "name": "Motor",
+                        "children": []
+                      },
+                      {
+                        "name": "Defensive",
+                        "children": []
+                      },
+                      {
+                        "name": "Offensive",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Systems for Operation",
+                    "children": [
+                      {
+                        "name": "Endo-Hormonal-Chemical",
+                        "children": []
+                      },
+                      {
+                        "name": "Cognition",
+                        "children": []
+                      },
+                      {
+                        "name": "Sensory",
+                        "children": []
+                      },
+                      {
+                        "name": "Respiratory",
+                        "children": []
+                      },
+                      {
+                        "name": "Circulatory",
+                        "children": []
+                      },
+                      {
+                        "name": "Pulmonary-Respiratory",
+                        "children": []
+                      },
+                      {
+                        "name": "Cardio-Vascular",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Life",
+            "children": [
+              {
+                "name": "Body",
+                "children": [
+                  {
+                    "name": "Strength",
+                    "children": [],
+                    "balance": "Power"
+                  },
+                  {
+                    "name": "Fitness",
+                    "children": [],
+                    "balance": "Depth"
+                  },
+                  {
+                    "name": "Agility / Dexterity",
+                    "children": [
+                      {
+                        "name": "Reflexes",
+                        "children": []
+                      },
+                      {
+                        "name": "Coordination",
+                        "children": [],
+                        "balance": "Versatility"
+                      },
+                      {
+                        "name": "Speed",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Perception",
+                    "children": [],
+                    "balance": "Sense"
+                  }
+                ]
+              },
+              {
+                "name": "Mind",
+                "children": [
+                  {
+                    "name": "Concentration",
+                    "children": [],
+                    "balance": "Power"
+                  },
+                  {
+                    "name": "Intelligence",
+                    "children": [
+                      {
+                        "name": "Reason",
+                        "children": [],
+                        "balance": "Versatility"
+                      },
+                      {
+                        "name": "Knowledge",
+                        "children": [],
+                        "definition": "A measure of Learning, Education, and Experience.",
+                        "status": "USER_DECLARED",
+                        "formula": null,
+                        "scale": null
+                      },
+                      {
+                        "name": "Memory",
+                        "children": [],
+                        "balance": "Depth"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Ingenuity",
+                    "children": [],
+                    "balance": null
+                  },
+                  {
+                    "name": "Awareness",
+                    "children": [],
+                    "balance": "Sense"
+                  }
+                ]
+              },
+              {
+                "name": "Heart",
+                "children": [
+                  {
+                    "name": "Faith",
+                    "children": [
+                      {
+                        "name": "Drive",
+                        "children": [],
+                        "balance": "Power"
+                      },
+                      {
+                        "name": "Discipline",
+                        "children": [],
+                        "balance": "Depth"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Personality",
+                    "children": [],
+                    "balance": "Versatility"
+                  },
+                  {
+                    "name": "Empathy",
+                    "children": [],
+                    "balance": "Sense"
+                  }
+                ]
+              },
+              {
+                "name": "Soul",
+                "children": [
+                  {
+                    "name": "Presence",
+                    "children": [],
+                    "balance": "Power"
+                  },
+                  {
+                    "name": "Essence",
+                    "children": [],
+                    "balance": "Depth"
+                  },
+                  {
+                    "name": "Luck",
+                    "children": [],
+                    "balance": "Versatility"
+                  },
+                  {
+                    "name": "Intuition",
+                    "children": [],
+                    "balance": "Sense"
+                  }
+                ]
+              },
+              {
+                "name": "Derived",
+                "children": [
+                  {
+                    "name": "Body",
+                    "children": [
+                      {
+                        "name": "Might",
+                        "children": []
+                      },
+                      {
+                        "name": "Mobility",
+                        "children": []
+                      },
+                      {
+                        "name": "Prowess",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Mind",
+                    "children": [
+                      {
+                        "name": "Intellect",
+                        "children": []
+                      },
+                      {
+                        "name": "Psyche",
+                        "children": []
+                      },
+                      {
+                        "name": "Creativity",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Heart",
+                    "children": [
+                      {
+                        "name": "Determination",
+                        "children": []
+                      },
+                      {
+                        "name": "Attention",
+                        "children": []
+                      },
+                      {
+                        "name": "Eloquence",
+                        "children": []
+                      },
+                      {
+                        "name": "Understanding",
+                        "children": []
+                      },
+                      {
+                        "name": "Will",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Soul",
+                    "children": [
+                      {
+                        "name": "Focus",
+                        "children": []
+                      },
+                      {
+                        "name": "Sixth Sense",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Open for Use",
+                "children": [
+                  {
+                    "name": "Body",
+                    "children": [
+                      {
+                        "name": "Senses",
+                        "children": []
+                      },
+                      {
+                        "name": "Move",
+                        "children": []
+                      },
+                      {
+                        "name": "Fortitude",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Heart",
+                    "children": [
+                      {
+                        "name": "Wisdom",
+                        "children": []
+                      },
+                      {
+                        "name": "Insight",
+                        "children": []
+                      },
+                      {
+                        "name": "Willpower",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Unclassified",
+                    "children": [
+                      {
+                        "name": "Attractiveness",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "definition": "The effect and impact of a person's physical being.",
+        "person_scope": "Any race or type, including robots; not restricted to humans."
+      },
+      {
+        "name": "Balance System",
+        "children": [
+          {
+            "name": "axes",
+            "children": [
+              {
+                "name": "Power",
+                "children": []
+              },
+              {
+                "name": "Depth",
+                "children": []
+              },
+              {
+                "name": "Versatility",
+                "children": []
+              },
+              {
+                "name": "Sense",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Body",
+            "children": [],
+            "Power": "Strength",
+            "Depth": "Fitness",
+            "Versatility": "Coordination",
+            "Sense": "Perception"
+          },
+          {
+            "name": "Mind",
+            "children": [],
+            "Power": "Concentration",
+            "Depth": "Memory",
+            "Versatility": "Reason",
+            "Sense": "Awareness"
+          },
+          {
+            "name": "Heart",
+            "children": [],
+            "Power": "Drive",
+            "Depth": "Discipline",
+            "Versatility": "Personality",
+            "Sense": "Empathy"
+          },
+          {
+            "name": "Soul",
+            "children": [],
+            "Power": "Presence",
+            "Depth": "Essence",
+            "Versatility": "Luck",
+            "Sense": "Intuition"
+          }
+        ]
+      },
+      {
+        "name": "Foundational Aspect and Base Attribute terminology",
+        "children": [
+          {
+            "name": "Foundational Aspect",
+            "children": [
+              {
+                "name": "Mind",
+                "children": []
+              },
+              {
+                "name": "Heart",
+                "children": []
+              },
+              {
+                "name": "Body",
+                "children": []
+              },
+              {
+                "name": "Soul",
+                "children": []
+              }
+            ],
+            "status": "USER_DECLARED",
+            "declared_on": "2026-09-25",
+            "completeness": "complete_as_declared",
+            "Life_classification_under_this_declaration": null
+          },
+          {
+            "name": "Base Attribute",
+            "children": [
+              {
+                "name": "Declared examples",
+                "children": [
+                  {
+                    "name": "Strength",
+                    "children": []
+                  },
+                  {
+                    "name": "Fitness",
+                    "children": []
+                  },
+                  {
+                    "name": "Dexterity",
+                    "children": []
+                  }
+                ]
+              }
+            ],
+            "status": "USER_DECLARED",
+            "declared_on": "2026-09-25",
+            "completeness": "open_ellipsis_not_fully_enumerated",
+            "relationship_to_combined_Agility_Dexterity": "UNRESOLVED",
+            "relationship_to_Mecha_A_Base_Attributes": "PRESERVED_SEPARATION"
+          }
+        ]
+      },
+      {
+        "name": "Combat",
+        "children": [
+          {
+            "name": "Accuracy",
+            "children": [
+              {
+                "name": "Tracking",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Posture",
+            "children": [
+              {
+                "name": "Momentum",
+                "children": [],
+                "classification": "Measure"
+              }
+            ]
+          }
+        ],
+        "status": "USER_DECLARED_ACTIVE",
+        "formula": null,
+        "scale": null,
+        "placement": "Combat",
+        "relationship_to_historical_Base_Accuracy_and_Base_Momentum": "UNRESOLVED_PRESERVED_SEPARATION",
+        "relationship_of_current_Posture_to_historical_footwork_stance_posture_layer": "UNRESOLVED_PRESERVED_SEPARATION",
+        "relationship_to_Magic_and_Psionics_accuracy_skills": "UNRESOLVED_PRESERVED_SEPARATION"
+      },
+      {
+        "name": "Active unplaced structures",
+        "children": [
+          {
+            "name": "Stamina",
+            "children": [
+              {
+                "name": "short term",
+                "children": []
+              },
+              {
+                "name": "medium term",
+                "children": []
+              },
+              {
+                "name": "long term",
+                "children": []
+              },
+              {
+                "name": "recovery",
+                "children": []
+              }
+            ],
+            "status": "USER_DECLARED_ACTIVE",
+            "formula": null,
+            "scale": null,
+            "placement": null,
+            "relationship_to_Mecha_A_Stamina_Points": "UNRESOLVED_PRESERVED_SEPARATION"
+          },
+          {
+            "name": "Reach",
+            "children": [
+              {
+                "name": "horizontally",
+                "children": []
+              },
+              {
+                "name": "laterally",
+                "children": []
+              },
+              {
+                "name": "vertically",
+                "children": []
+              }
+            ],
+            "status": "USER_DECLARED_ACTIVE",
+            "formula": null,
+            "scale": null,
+            "placement": null
+          },
+          {
+            "name": "Carrying Capacity",
+            "children": [
+              {
+                "name": "lift",
+                "children": []
+              },
+              {
+                "name": "push",
+                "children": []
+              },
+              {
+                "name": "carry",
+                "children": []
+              },
+              {
+                "name": "drag",
+                "children": []
+              },
+              {
+                "name": "encumberance",
+                "children": []
+              },
+              {
+                "name": "encumberance class",
+                "children": []
+              }
+            ],
+            "superseded_members": [
+              {
+                "value": "press",
+                "replaced_by": "push",
+                "status": "SUPERSEDED_USER_CORRECTION"
+              }
+            ],
+            "status": "USER_DECLARED_ACTIVE",
+            "formula": null,
+            "scale": null,
+            "placement": null,
+            "spelling_note": "encumberance is preserved exactly as user-declared",
+            "relationship_to_Equiptment_Encumberance_Capacity_TODO": "UNRESOLVED_PRESERVED_SEPARATION"
+          },
+          {
+            "name": "Magic",
+            "children": [
+              {
+                "name": "mana",
+                "children": []
+              },
+              {
+                "name": "catalysts",
+                "children": []
+              },
+              {
+                "name": "power",
+                "children": []
+              },
+              {
+                "name": "resistance",
+                "children": []
+              },
+              {
+                "name": "skills",
+                "children": [
+                  {
+                    "name": "accuracy",
+                    "children": []
+                  },
+                  {
+                    "name": "offence",
+                    "children": []
+                  },
+                  {
+                    "name": "defence",
+                    "children": []
+                  },
+                  {
+                    "name": "utility",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "quadrangle",
+                "children": [
+                  {
+                    "name": "power",
+                    "children": [
+                      {
+                        "name": "conversion",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "depth",
+                    "children": [
+                      {
+                        "name": "capacity",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "versitilty",
+                    "children": [
+                      {
+                        "name": "accuracy",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "sense",
+                    "children": [
+                      {
+                        "name": "spell focus",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "status": "USER_DECLARED_ACTIVE",
+            "formula": null,
+            "scale": null,
+            "placement": null,
+            "parallel_structure_with": "Psionics",
+            "relationship_to_historical_Mana_Points": "UNRESOLVED_PRESERVED_SEPARATION",
+            "relationship_to_historical_Spell_Accuracy_and_Base_Spell_Power": "UNRESOLVED_PRESERVED_SEPARATION",
+            "quadrangle_power_relationship_to_top_level_power": "UNRESOLVED_PRESERVED_SEPARATION",
+            "quadrangle_spelling_note": "versitilty is preserved exactly as user-declared"
+          },
+          {
+            "name": "Psionics",
+            "children": [
+              {
+                "name": "psi",
+                "children": []
+              },
+              {
+                "name": "power",
+                "children": []
+              },
+              {
+                "name": "resistance",
+                "children": []
+              },
+              {
+                "name": "skills",
+                "children": [
+                  {
+                    "name": "accuracy",
+                    "children": []
+                  },
+                  {
+                    "name": "offence",
+                    "children": []
+                  },
+                  {
+                    "name": "defence",
+                    "children": []
+                  },
+                  {
+                    "name": "utility",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "quadrangle",
+                "children": [
+                  {
+                    "name": "power",
+                    "children": [
+                      {
+                        "name": "conversion",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "depth",
+                    "children": [
+                      {
+                        "name": "capacity",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "versitilty",
+                    "children": [
+                      {
+                        "name": "accuracy",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "sense",
+                    "children": [
+                      {
+                        "name": "psi focus",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "status": "USER_DECLARED_ACTIVE",
+            "formula": null,
+            "scale": null,
+            "placement": null,
+            "parallel_structure_with": "Magic",
+            "relationship_to_historical_Psionic_Points": "UNRESOLVED_PRESERVED_SEPARATION",
+            "relationship_to_historical_Psionic_Accuracy_and_Base_Psionic_Power": "UNRESOLVED_PRESERVED_SEPARATION",
+            "quadrangle_power_relationship_to_top_level_power": "UNRESOLVED_PRESERVED_SEPARATION",
+            "quadrangle_spelling_note": "versitilty is preserved exactly as user-declared"
+          },
+          {
+            "name": "Healing",
+            "children": [
+              {
+                "name": "recovery rate",
+                "children": []
+              }
+            ],
+            "status": "USER_DECLARED_ACTIVE",
+            "formula": null,
+            "scale": null,
+            "placement": null
+          },
+          {
+            "name": "Actions and Activities",
+            "children": [
+              {
+                "name": "initiative",
+                "children": []
+              },
+              {
+                "name": "interrupt resistance",
+                "children": [
+                  {
+                    "name": "physical",
+                    "children": [
+                      {
+                        "name": "gross",
+                        "children": []
+                      },
+                      {
+                        "name": "fine",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "mental",
+                    "children": []
+                  },
+                  {
+                    "name": "spiritual",
+                    "children": []
+                  },
+                  {
+                    "name": "emotional",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "interrupt ability",
+                "children": [
+                  {
+                    "name": "physical",
+                    "children": [
+                      {
+                        "name": "gross",
+                        "children": []
+                      },
+                      {
+                        "name": "fine",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "mental",
+                    "children": []
+                  },
+                  {
+                    "name": "spiritual",
+                    "children": []
+                  },
+                  {
+                    "name": "emotional",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "concurent actions",
+                "children": []
+              },
+              {
+                "name": "actions",
+                "children": [
+                  {
+                    "name": "instant",
+                    "children": []
+                  },
+                  {
+                    "name": "fast",
+                    "children": []
+                  },
+                  {
+                    "name": "short",
+                    "children": []
+                  },
+                  {
+                    "name": "medium",
+                    "children": []
+                  },
+                  {
+                    "name": "long",
+                    "children": []
+                  },
+                  {
+                    "name": "planned/staged",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Attack requirements",
+                "children": [
+                  {
+                    "name": "Required fields",
+                    "children": [
+                      {
+                        "name": "interrupt scale",
+                        "children": []
+                      }
+                    ]
+                  }
+                ],
+                "scope": "every attack",
+                "status": "USER_DECLARED_ACTIVE",
+                "formula": null,
+                "scale_members": null,
+                "relationship_to_historical_Base_Interrupt_Avoidance": "UNRESOLVED_PRESERVED_SEPARATION"
+              }
+            ],
+            "deprecated_lexical_forms": [
+              {
+                "value": "interupt",
+                "replaced_by": "interrupt resistance",
+                "status": "SUPERSEDED_USER_CORRECTION"
+              },
+              {
+                "value": "planned/stage",
+                "replaced_by": "planned/staged",
+                "status": "SUPERSEDED_USER_CORRECTION"
+              },
+              {
+                "value": "interrupt resitance",
+                "replaced_by": "interrupt resistance",
+                "status": "SUPERSEDED_BY_PRIOR_USER_CORRECTION"
+              }
+            ],
+            "status": "USER_DECLARED_ACTIVE",
+            "formula": null,
+            "scale": null,
+            "placement": null,
+            "spelling_note": "concurent actions and planned/staged are preserved exactly as user-declared; interupt is retained only as a superseded form",
+            "relationship_to_existing_Initiative": "UNRESOLVED_PRESERVED_SEPARATION"
+          }
+        ]
+      },
+      {
+        "name": "Other player-character fields",
+        "children": [
+          {
+            "name": "Combat Hardeness",
+            "children": [],
+            "definition": "How hardboiled you are in combat."
+          },
+          {
+            "name": "Languages",
+            "children": [],
+            "definition": null
+          },
+          {
+            "name": "Name",
+            "children": []
+          },
+          {
+            "name": "Legendary Feat Points",
+            "children": []
+          },
+          {
+            "name": "Traits",
+            "children": []
+          },
+          {
+            "name": "Mutations",
+            "children": []
+          },
+          {
+            "name": "Skills",
+            "children": []
+          },
+          {
+            "name": "Equipment",
+            "children": []
+          },
+          {
+            "name": "Armor",
+            "children": []
+          },
+          {
+            "name": "Weapons",
+            "children": []
+          },
+          {
+            "name": "Techniques",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Character TODO subjects",
+        "children": [
+          {
+            "name": "Education",
+            "children": []
+          },
+          {
+            "name": "Health",
+            "children": []
+          },
+          {
+            "name": "Mental Health",
+            "children": []
+          },
+          {
+            "name": "Combat Hardeness",
+            "children": []
+          },
+          {
+            "name": "Sanity",
+            "children": []
+          },
+          {
+            "name": "Stress",
+            "children": []
+          },
+          {
+            "name": "Equiptment Encumberance Capacity",
+            "children": []
+          },
+          {
+            "name": "Equipment Bulk",
+            "children": []
+          },
+          {
+            "name": "Weight",
+            "children": []
+          },
+          {
+            "name": "Physical llness",
+            "children": []
+          },
+          {
+            "name": "Permanent Injuries",
+            "children": []
+          },
+          {
+            "name": "Mental Illness",
+            "children": []
+          },
+          {
+            "name": "Mental Trauma",
+            "children": []
+          },
+          {
+            "name": "Lift Weight",
+            "children": []
+          },
+          {
+            "name": "Carry Weight",
+            "children": []
+          },
+          {
+            "name": "Languages",
+            "children": []
+          }
+        ],
+        "status": "TODO"
+      },
+      {
+        "name": "Value-record pattern",
+        "children": [
+          {
+            "name": "fields",
+            "children": [
+              {
+                "name": "Base",
+                "children": []
+              },
+              {
+                "name": "Modifiers",
+                "children": []
+              },
+              {
+                "name": "Working Total",
+                "children": []
+              },
+              {
+                "name": "Measure",
+                "children": []
+              },
+              {
+                "name": "Status",
+                "children": []
+              },
+              {
+                "name": "Meta",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Superseded fields",
+            "children": [
+              {
+                "name": "1",
+                "children": [],
+                "value": "etc.",
+                "replaced_by": "Meta",
+                "status": "SUPERSEDED_USER_CORRECTION"
+              }
+            ]
+          }
+        ],
+        "status": "USER_DECLARED_ACTIVE",
+        "applicability": "almost all values, attributes, skills, and similar elements; exceptions are not yet specified",
+        "meta_semantics": null,
+        "field_semantics": null,
+        "calculation_rule": null,
+        "relationship_to_historical_sheet_input_pattern": "UNRESOLVED_PRESERVED_SEPARATION",
+        "boundary": "This is a broad default pattern, not a universal requirement. Meta replaces the earlier etc. extension point, but Meta's meaning and structure are not supplied. No exceptions, field semantics, allowed statuses, measures, formulas, or equivalence between Meta and artifact metadata are inferred."
+      },
+      {
+        "name": "Size calculation dependencies",
+        "children": [
+          {
+            "name": "Size",
+            "children": [
+              {
+                "name": "Important when calculating",
+                "children": [
+                  {
+                    "name": "Might",
+                    "children": []
+                  },
+                  {
+                    "name": "Mobility",
+                    "children": []
+                  },
+                  {
+                    "name": "Stride",
+                    "children": []
+                  },
+                  {
+                    "name": "Reach",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Classification notes",
+                "children": [],
+                "Might": "Current Derived Body ability.",
+                "Mobility": "Current Derived Body ability.",
+                "Stride": "Classification not yet defined.",
+                "Reach": "Active structure: horizontally, laterally, vertically. Classification, formula, weighting, and direction remain undefined."
+              }
+            ],
+            "status": "USER_DECLARED",
+            "declared_on": "2026-09-25",
+            "formula": null,
+            "weighting": null,
+            "direction": null
+          }
+        ]
+      },
+      {
+        "name": "Folding and composition",
+        "children": [],
+        "source_statement": "Folding supports compatibility between games with different detail levels.",
+        "composition_statement": "Composition supports operation across levels of detail.",
+        "formula_status": "deferred and not a current implementation blocker; historical workbook implementations remain cataloged separately"
+      },
+      {
+        "name": "Ruleset detail ladder",
+        "children": [
+          {
+            "name": "simulation",
+            "children": [
+              {
+                "name": "body",
+                "children": [
+                  {
+                    "name": "Strength",
+                    "children": []
+                  },
+                  {
+                    "name": "Fitness",
+                    "children": []
+                  },
+                  {
+                    "name": "Perception",
+                    "children": []
+                  },
+                  {
+                    "name": "Coordination",
+                    "children": []
+                  },
+                  {
+                    "name": "Reflexes",
+                    "children": []
+                  },
+                  {
+                    "name": "Speed",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "mind",
+                "children": [
+                  {
+                    "name": "Reason",
+                    "children": []
+                  },
+                  {
+                    "name": "Concentration",
+                    "children": []
+                  },
+                  {
+                    "name": "Ingenuity",
+                    "children": []
+                  },
+                  {
+                    "name": "Awareness",
+                    "children": []
+                  },
+                  {
+                    "name": "Learning",
+                    "children": []
+                  },
+                  {
+                    "name": "Memory",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "heart",
+                "children": [
+                  {
+                    "name": "Personality",
+                    "children": []
+                  },
+                  {
+                    "name": "Drive",
+                    "children": []
+                  },
+                  {
+                    "name": "Discipline",
+                    "children": []
+                  },
+                  {
+                    "name": "Empathy",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "soul",
+                "children": [
+                  {
+                    "name": "Luck",
+                    "children": []
+                  },
+                  {
+                    "name": "Essence",
+                    "children": []
+                  },
+                  {
+                    "name": "Presence",
+                    "children": []
+                  },
+                  {
+                    "name": "Intuition",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Advanced balanced",
+            "children": [
+              {
+                "name": "body",
+                "children": [
+                  {
+                    "name": "Strength",
+                    "children": []
+                  },
+                  {
+                    "name": "Fitness",
+                    "children": []
+                  },
+                  {
+                    "name": "Perception",
+                    "children": []
+                  },
+                  {
+                    "name": "Coordination",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "mind",
+                "children": [
+                  {
+                    "name": "Reason",
+                    "children": []
+                  },
+                  {
+                    "name": "Concentration",
+                    "children": []
+                  },
+                  {
+                    "name": "Ingenuity",
+                    "children": []
+                  },
+                  {
+                    "name": "Awareness",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "heart",
+                "children": [
+                  {
+                    "name": "Personality",
+                    "children": []
+                  },
+                  {
+                    "name": "Drive",
+                    "children": []
+                  },
+                  {
+                    "name": "Discipline",
+                    "children": []
+                  },
+                  {
+                    "name": "Empathy",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "soul",
+                "children": [
+                  {
+                    "name": "Luck",
+                    "children": []
+                  },
+                  {
+                    "name": "Essence",
+                    "children": []
+                  },
+                  {
+                    "name": "Presence",
+                    "children": []
+                  },
+                  {
+                    "name": "Intuition",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "advanced",
+            "children": [
+              {
+                "name": "body",
+                "children": [
+                  {
+                    "name": "Strength",
+                    "children": []
+                  },
+                  {
+                    "name": "Fitness",
+                    "children": []
+                  },
+                  {
+                    "name": "Perception",
+                    "children": []
+                  },
+                  {
+                    "name": "Coordination",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "mind",
+                "children": [
+                  {
+                    "name": "Reason",
+                    "children": []
+                  },
+                  {
+                    "name": "Concentration",
+                    "children": []
+                  },
+                  {
+                    "name": "Ingenuity",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "heart",
+                "children": [
+                  {
+                    "name": "Personality",
+                    "children": []
+                  },
+                  {
+                    "name": "Drive",
+                    "children": []
+                  },
+                  {
+                    "name": "Empathy",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "soul",
+                "children": [
+                  {
+                    "name": "Luck",
+                    "children": []
+                  },
+                  {
+                    "name": "Presence",
+                    "children": []
+                  },
+                  {
+                    "name": "Intuition",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "elementary",
+            "children": [
+              {
+                "name": "body",
+                "children": [
+                  {
+                    "name": "Strength",
+                    "children": []
+                  },
+                  {
+                    "name": "Fitness",
+                    "children": []
+                  },
+                  {
+                    "name": "Perception",
+                    "children": []
+                  },
+                  {
+                    "name": "Coordination",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "mind",
+                "children": [
+                  {
+                    "name": "Reason",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "heart",
+                "children": [
+                  {
+                    "name": "Personality",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "soul",
+                "children": [
+                  {
+                    "name": "Luck",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "basic",
+            "children": [
+              {
+                "name": "Aspects only",
+                "children": [
+                  {
+                    "name": "Life",
+                    "children": []
+                  },
+                  {
+                    "name": "Body",
+                    "children": []
+                  },
+                  {
+                    "name": "Mind",
+                    "children": []
+                  },
+                  {
+                    "name": "Heart",
+                    "children": []
+                  },
+                  {
+                    "name": "Soul",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "fundamental",
+            "children": [
+              {
+                "name": "Aspects only",
+                "children": [
+                  {
+                    "name": "Life",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Promoted ability configurations",
+        "children": [
+          {
+            "name": "Expanded ability source",
+            "children": [
+              {
+                "name": "Body",
+                "children": [
+                  {
+                    "name": "Strength",
+                    "children": [
+                      {
+                        "name": "Lift",
+                        "children": []
+                      },
+                      {
+                        "name": "Carry",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Fitness",
+                    "children": []
+                  },
+                  {
+                    "name": "Agility",
+                    "children": [
+                      {
+                        "name": "Coordination",
+                        "children": []
+                      },
+                      {
+                        "name": "Reflex",
+                        "children": []
+                      },
+                      {
+                        "name": "Speed",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Perception",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Mind",
+                "children": [
+                  {
+                    "name": "Concentration",
+                    "children": []
+                  },
+                  {
+                    "name": "Intelligence",
+                    "children": [
+                      {
+                        "name": "Reason",
+                        "children": []
+                      },
+                      {
+                        "name": "Ingenuity",
+                        "children": []
+                      },
+                      {
+                        "name": "Knowledge",
+                        "children": []
+                      },
+                      {
+                        "name": "Memory",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Awareness",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Heart",
+                "children": [
+                  {
+                    "name": "Drive",
+                    "children": []
+                  },
+                  {
+                    "name": "Discipline",
+                    "children": []
+                  },
+                  {
+                    "name": "Insight",
+                    "children": []
+                  },
+                  {
+                    "name": "Personality",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Soul",
+                "children": [
+                  {
+                    "name": "Presence",
+                    "children": []
+                  },
+                  {
+                    "name": "Essence",
+                    "children": []
+                  },
+                  {
+                    "name": "Luck",
+                    "children": []
+                  },
+                  {
+                    "name": "Intuition",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Secondary",
+                "children": [
+                  {
+                    "name": "Might",
+                    "children": []
+                  },
+                  {
+                    "name": "Mobility",
+                    "children": []
+                  },
+                  {
+                    "name": "Prowess",
+                    "children": []
+                  },
+                  {
+                    "name": "Attention",
+                    "children": []
+                  },
+                  {
+                    "name": "Psyche",
+                    "children": []
+                  },
+                  {
+                    "name": "Intellect",
+                    "children": []
+                  },
+                  {
+                    "name": "Eloquence",
+                    "children": []
+                  },
+                  {
+                    "name": "Determination",
+                    "children": []
+                  },
+                  {
+                    "name": "Understanding",
+                    "children": []
+                  },
+                  {
+                    "name": "Focus",
+                    "children": []
+                  },
+                  {
+                    "name": "Sixth Sense",
+                    "children": []
+                  },
+                  {
+                    "name": "Will",
+                    "children": []
+                  },
+                  {
+                    "name": "Wisdom",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Added",
+                "children": [
+                  {
+                    "name": "Faith",
+                    "children": []
+                  },
+                  {
+                    "name": "Attractiveness",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "12 stat character",
+            "children": [
+              {
+                "name": "Body",
+                "children": [
+                  {
+                    "name": "Strength",
+                    "children": []
+                  },
+                  {
+                    "name": "Fitness",
+                    "children": []
+                  },
+                  {
+                    "name": "Agility",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Mind",
+                "children": [
+                  {
+                    "name": "Concentration",
+                    "children": []
+                  },
+                  {
+                    "name": "Intelligence",
+                    "children": []
+                  },
+                  {
+                    "name": "Awareness",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Heart",
+                "children": [
+                  {
+                    "name": "Discipline",
+                    "children": []
+                  },
+                  {
+                    "name": "Personality",
+                    "children": []
+                  },
+                  {
+                    "name": "Empathy",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Soul",
+                "children": [
+                  {
+                    "name": "Essence",
+                    "children": []
+                  },
+                  {
+                    "name": "Luck",
+                    "children": []
+                  },
+                  {
+                    "name": "Intuition",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Secondary",
+                "children": [
+                  {
+                    "name": "Body",
+                    "children": [
+                      {
+                        "name": "Might",
+                        "children": []
+                      },
+                      {
+                        "name": "Mobility",
+                        "children": []
+                      },
+                      {
+                        "name": "Prowess",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Mind",
+                    "children": [
+                      {
+                        "name": "Psyche",
+                        "children": []
+                      },
+                      {
+                        "name": "Intellect",
+                        "children": []
+                      },
+                      {
+                        "name": "Attention",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Heart",
+                    "children": [
+                      {
+                        "name": "Will",
+                        "children": []
+                      },
+                      {
+                        "name": "Insight",
+                        "children": []
+                      },
+                      {
+                        "name": "Eloquence",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Soul",
+                    "children": [
+                      {
+                        "name": "Focus",
+                        "children": []
+                      },
+                      {
+                        "name": "Wisdom",
+                        "children": []
+                      },
+                      {
+                        "name": "Sixth Sense",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Full fledged combat rpg",
+            "children": [
+              {
+                "name": "Foundational Aspects",
+                "children": [
+                  {
+                    "name": "Body",
+                    "children": []
+                  },
+                  {
+                    "name": "Heart",
+                    "children": []
+                  },
+                  {
+                    "name": "Mind",
+                    "children": []
+                  },
+                  {
+                    "name": "Soul",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Abilities",
+                "children": [
+                  {
+                    "name": "Might",
+                    "children": []
+                  },
+                  {
+                    "name": "Prowess",
+                    "children": []
+                  },
+                  {
+                    "name": "Mobility",
+                    "children": []
+                  },
+                  {
+                    "name": "Attention",
+                    "children": []
+                  },
+                  {
+                    "name": "Psyche",
+                    "children": []
+                  },
+                  {
+                    "name": "Will",
+                    "children": []
+                  },
+                  {
+                    "name": "Luck",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "16 ability",
+            "children": [
+              {
+                "name": "Body",
+                "children": [
+                  {
+                    "name": "Strength",
+                    "children": []
+                  },
+                  {
+                    "name": "Fitness",
+                    "children": []
+                  },
+                  {
+                    "name": "Agility",
+                    "children": []
+                  },
+                  {
+                    "name": "Perception",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Mind",
+                "children": [
+                  {
+                    "name": "Reason",
+                    "children": []
+                  },
+                  {
+                    "name": "Creativity",
+                    "children": []
+                  },
+                  {
+                    "name": "Concentration",
+                    "children": []
+                  },
+                  {
+                    "name": "Awareness",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Heart",
+                "children": [
+                  {
+                    "name": "Discipline",
+                    "children": []
+                  },
+                  {
+                    "name": "Drive",
+                    "children": []
+                  },
+                  {
+                    "name": "Personality",
+                    "children": []
+                  },
+                  {
+                    "name": "Empathy",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Soul",
+                "children": [
+                  {
+                    "name": "Focus",
+                    "children": []
+                  },
+                  {
+                    "name": "Essence",
+                    "children": []
+                  },
+                  {
+                    "name": "Luck",
+                    "children": []
+                  },
+                  {
+                    "name": "Intuition",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Secondary",
+                "children": [
+                  {
+                    "name": "Body",
+                    "children": [
+                      {
+                        "name": "Might",
+                        "children": []
+                      },
+                      {
+                        "name": "Prowess",
+                        "children": []
+                      },
+                      {
+                        "name": "Mobility",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Mind",
+                    "children": [
+                      {
+                        "name": "Attention",
+                        "children": []
+                      },
+                      {
+                        "name": "Intellect",
+                        "children": []
+                      },
+                      {
+                        "name": "Psyche",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Heart",
+                    "children": [
+                      {
+                        "name": "Eloquence",
+                        "children": []
+                      },
+                      {
+                        "name": "Will",
+                        "children": []
+                      },
+                      {
+                        "name": "Insight",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Soul",
+                    "children": [
+                      {
+                        "name": "Presence",
+                        "children": []
+                      },
+                      {
+                        "name": "Wisdom",
+                        "children": []
+                      },
+                      {
+                        "name": "Sixth Sense",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "8 ability",
+            "children": [
+              {
+                "name": "Foundational Aspects",
+                "children": [
+                  {
+                    "name": "Body",
+                    "children": []
+                  },
+                  {
+                    "name": "Heart",
+                    "children": []
+                  },
+                  {
+                    "name": "Mind",
+                    "children": []
+                  },
+                  {
+                    "name": "Soul",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Abilities",
+                "children": [
+                  {
+                    "name": "Might",
+                    "children": []
+                  },
+                  {
+                    "name": "Prowess",
+                    "children": []
+                  },
+                  {
+                    "name": "Intellect",
+                    "children": []
+                  },
+                  {
+                    "name": "Attention",
+                    "children": []
+                  },
+                  {
+                    "name": "Eloquence",
+                    "children": []
+                  },
+                  {
+                    "name": "Will",
+                    "children": []
+                  },
+                  {
+                    "name": "Wisdom",
+                    "children": []
+                  },
+                  {
+                    "name": "Sixth Sense",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "6 ability",
+            "children": [
+              {
+                "name": "Foundational Aspects",
+                "children": [
+                  {
+                    "name": "Body",
+                    "children": []
+                  },
+                  {
+                    "name": "Heart",
+                    "children": []
+                  },
+                  {
+                    "name": "Mind",
+                    "children": []
+                  },
+                  {
+                    "name": "Soul",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Abilities",
+                "children": [
+                  {
+                    "name": "Might",
+                    "children": []
+                  },
+                  {
+                    "name": "Prowess",
+                    "children": []
+                  },
+                  {
+                    "name": "Intellect",
+                    "children": []
+                  },
+                  {
+                    "name": "Attention",
+                    "children": []
+                  },
+                  {
+                    "name": "Will",
+                    "children": []
+                  },
+                  {
+                    "name": "Sixth Sense",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "4 ability",
+            "children": [
+              {
+                "name": "Foundational Aspects",
+                "children": [
+                  {
+                    "name": "Body",
+                    "children": []
+                  },
+                  {
+                    "name": "Mind",
+                    "children": []
+                  },
+                  {
+                    "name": "Heart",
+                    "children": []
+                  },
+                  {
+                    "name": "Soul",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Ability Sets",
+                "children": [
+                  {
+                    "name": "1",
+                    "children": [
+                      {
+                        "name": "Prowess",
+                        "children": []
+                      },
+                      {
+                        "name": "Intellect",
+                        "children": []
+                      },
+                      {
+                        "name": "Will",
+                        "children": []
+                      },
+                      {
+                        "name": "Sixth Sense",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "2",
+                    "children": [
+                      {
+                        "name": "Prowess",
+                        "children": []
+                      },
+                      {
+                        "name": "Insight",
+                        "children": []
+                      },
+                      {
+                        "name": "Eloquence",
+                        "children": []
+                      },
+                      {
+                        "name": "Focus",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "3",
+                    "children": [
+                      {
+                        "name": "Might",
+                        "children": []
+                      },
+                      {
+                        "name": "Intellect",
+                        "children": []
+                      },
+                      {
+                        "name": "Will",
+                        "children": []
+                      },
+                      {
+                        "name": "Luck",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "4",
+                    "children": [
+                      {
+                        "name": "Prowess",
+                        "children": []
+                      },
+                      {
+                        "name": "Intellect",
+                        "children": []
+                      },
+                      {
+                        "name": "Eloquence",
+                        "children": []
+                      },
+                      {
+                        "name": "Wisdom",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Advancement",
+        "children": [
+          {
+            "name": "Development points per adventure",
+            "children": [],
+            "value": "3 to 5"
+          },
+          {
+            "name": "Cost example",
+            "children": [],
+            "value": "3 points: choose 1 new profession, 2 new talents, or 3 new interests"
+          },
+          {
+            "name": "Development times",
+            "children": [],
+            "profession": "6 months",
+            "hobby": "12 months",
+            "interest": "18 months"
+          },
+          {
+            "name": "Timing note",
+            "children": [],
+            "value": "Traits apply immediately except mutations; mutations, skills, and abilities take time to develop."
+          },
+          {
+            "name": "status",
+            "children": [],
+            "value": "AUTHORITATIVE_ACTIVE"
+          }
+        ]
+      },
+      {
+        "name": "Mecha-A Game",
+        "children": [
+          {
+            "name": "Human component",
+            "children": [
+              {
+                "name": "Category terminology",
+                "children": [
+                  {
+                    "name": "Candidate terms",
+                    "children": [
+                      {
+                        "name": "Personnel",
+                        "children": []
+                      },
+                      {
+                        "name": "Crew",
+                        "children": []
+                      },
+                      {
+                        "name": "Operator",
+                        "children": []
+                      },
+                      {
+                        "name": "Operators",
+                        "children": []
+                      }
+                    ]
+                  }
+                ],
+                "canonical_label": null,
+                "status": "UNRESOLVED",
+                "equivalence_assumed": false
+              },
+              {
+                "name": "roles",
+                "children": [
+                  {
+                    "name": "Officer",
+                    "children": []
+                  },
+                  {
+                    "name": "Specialist",
+                    "children": []
+                  },
+                  {
+                    "name": "Pilot",
+                    "children": []
+                  },
+                  {
+                    "name": "Mechanic",
+                    "children": []
+                  },
+                  {
+                    "name": "Operator",
+                    "children": []
+                  },
+                  {
+                    "name": "Infantry",
+                    "children": []
+                  }
+                ],
+                "status": "USER_DECLARED_MERGED_MECHA_A_ROLE_SET",
+                "display_order_semantics": "NONE_DECLARED",
+                "source_lists": [
+                  [
+                    "Officer",
+                    "Specialist",
+                    "Operator",
+                    "Infantry"
+                  ],
+                  [
+                    "Pilot",
+                    "Mechanic",
+                    "Operator",
+                    "Infantry"
+                  ]
+                ],
+                "scope": "MECHA_A_GAME"
+              },
+              {
+                "name": "Base attribute scales",
+                "children": [
+                  {
+                    "name": "Physique",
+                    "children": [],
+                    "ars_aspect": "Body"
+                  },
+                  {
+                    "name": "Psyche",
+                    "children": [],
+                    "ars_aspect": "Mind"
+                  },
+                  {
+                    "name": "Drive",
+                    "children": [],
+                    "ars_aspect": "Heart"
+                  },
+                  {
+                    "name": "Spirit",
+                    "children": [],
+                    "ars_aspect": "Soul"
+                  }
+                ]
+              },
+              {
+                "name": "integrity",
+                "children": [
+                  {
+                    "name": "levels",
+                    "children": [
+                      {
+                        "name": "Light",
+                        "children": []
+                      },
+                      {
+                        "name": "Heavy",
+                        "children": []
+                      },
+                      {
+                        "name": "Critical",
+                        "children": []
+                      },
+                      {
+                        "name": "Mortal",
+                        "children": []
+                      }
+                    ]
+                  }
+                ],
+                "system": "Wounds",
+                "capacities": null,
+                "transition_rules": null
+              },
+              {
+                "name": "advanced",
+                "children": [
+                  {
+                    "name": "Applied attributes",
+                    "children": [
+                      {
+                        "name": "Might",
+                        "children": []
+                      },
+                      {
+                        "name": "Mobility",
+                        "children": []
+                      },
+                      {
+                        "name": "Attention",
+                        "children": []
+                      },
+                      {
+                        "name": "Vigor",
+                        "children": []
+                      },
+                      {
+                        "name": "Ingenuity",
+                        "children": []
+                      },
+                      {
+                        "name": "Will",
+                        "children": []
+                      },
+                      {
+                        "name": "Focus",
+                        "children": []
+                      },
+                      {
+                        "name": "Luck",
+                        "children": []
+                      }
+                    ]
+                  }
+                ],
+                "resource": "Stamina Points",
+                "resource_formula": null,
+                "relationship_to_general_stamina": "UNRESOLVED_PRESERVED_SEPARATION"
+              }
+            ]
+          },
+          {
+            "name": "Optional or paired Mecha component",
+            "children": [
+              {
+                "name": "mark",
+                "children": [],
+                "ars_aspect": "Life",
+                "mechanics": null
+              },
+              {
+                "name": "Size measures",
+                "children": [
+                  {
+                    "name": "Chassis Size",
+                    "children": [],
+                    "placement": "Individual Mecha > Chassis (Body) > Size",
+                    "meaning": "Size of the underlying chassis"
+                  },
+                  {
+                    "name": "Fully Equipped Size",
+                    "children": [],
+                    "placement": "Mecha roster or entity record > Size",
+                    "source_placement": "UNIT > MECHS > Size",
+                    "meaning": "Size after equipment is included"
+                  }
+                ],
+                "status": "USER_DECLARED_BOTH_ACTIVE_DISTINCT",
+                "relationship": "COEXIST_DISTINCT_MEASURES",
+                "shared_scale_status": "UNRESOLVED",
+                "calculation_status": "UNRESOLVED",
+                "equipment_effect_status": "UNRESOLVED"
+              },
+              {
+                "name": "Target sizes",
+                "children": [
+                  {
+                    "name": "Tiny",
+                    "children": [
+                      {
+                        "name": "small",
+                        "children": []
+                      },
+                      {
+                        "name": "medium",
+                        "children": []
+                      },
+                      {
+                        "name": "large",
+                        "children": []
+                      }
+                    ],
+                    "definition": "human sized"
+                  },
+                  {
+                    "name": "Small",
+                    "children": [
+                      {
+                        "name": "small",
+                        "children": []
+                      },
+                      {
+                        "name": "medium",
+                        "children": []
+                      },
+                      {
+                        "name": "large",
+                        "children": []
+                      }
+                    ],
+                    "definition": null
+                  },
+                  {
+                    "name": "Medium",
+                    "children": [
+                      {
+                        "name": "small",
+                        "children": []
+                      },
+                      {
+                        "name": "medium",
+                        "children": []
+                      },
+                      {
+                        "name": "large",
+                        "children": []
+                      }
+                    ],
+                    "definition": null
+                  },
+                  {
+                    "name": "Large",
+                    "children": [
+                      {
+                        "name": "small",
+                        "children": []
+                      },
+                      {
+                        "name": "medium",
+                        "children": []
+                      },
+                      {
+                        "name": "large",
+                        "children": []
+                      }
+                    ],
+                    "definition": null
+                  }
+                ],
+                "status": "USER_DECLARED_ACTIVE",
+                "major_size_count": 4,
+                "subdivision_count_per_major_size": 3,
+                "physical_dimensions": null,
+                "applies_to_size_measure": "UNRESOLVED",
+                "relationship_to_supporting_eleven_step_size_labels": "CURRENT_TARGET_RANGE_WITH_UNRESOLVED_CROSSWALK"
+              },
+              {
+                "name": "Base attribute scales",
+                "children": [
+                  {
+                    "name": "Engine",
+                    "children": [
+                      {
+                        "name": "fields",
+                        "children": [
+                          {
+                            "name": "Engine Type",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ],
+                    "ars_aspect": "Heart"
+                  },
+                  {
+                    "name": "CPU",
+                    "children": [
+                      {
+                        "name": "fields",
+                        "children": [
+                          {
+                            "name": "System Type",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ],
+                    "ars_aspect": "Mind"
+                  },
+                  {
+                    "name": "Chassis",
+                    "children": [
+                      {
+                        "name": "fields",
+                        "children": [
+                          {
+                            "name": "Type",
+                            "children": []
+                          },
+                          {
+                            "name": "Size",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ],
+                    "ars_aspect": "Body"
+                  },
+                  {
+                    "name": "Autonomy",
+                    "children": [
+                      {
+                        "name": "fields",
+                        "children": [
+                          {
+                            "name": "OS",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ],
+                    "ars_aspect": "Soul"
+                  }
+                ]
+              },
+              {
+                "name": "integrity",
+                "children": [],
+                "display_name": "Integrity / Hit Points",
+                "semantic_equivalence": "Mecha Hit Points are Chassis Integrity",
+                "tree_position": "sibling of Base Attributes and Advanced, not nested under Chassis",
+                "derivation": null
+              },
+              {
+                "name": "advanced",
+                "children": [
+                  {
+                    "name": "Applied attributes",
+                    "children": [
+                      {
+                        "name": "Power",
+                        "children": []
+                      },
+                      {
+                        "name": "Mobility",
+                        "children": []
+                      },
+                      {
+                        "name": "Calculation Speed",
+                        "children": []
+                      },
+                      {
+                        "name": "Machine Intelligence",
+                        "children": []
+                      }
+                    ]
+                  }
+                ],
+                "formulas": null
+              }
+            ]
+          },
+          {
+            "name": "Mecha-A Simple",
+            "children": [
+              {
+                "name": "Abilities — Scale 5",
+                "children": [
+                  {
+                    "name": "Negligible",
+                    "children": []
+                  },
+                  {
+                    "name": "Terrible",
+                    "children": []
+                  },
+                  {
+                    "name": "Average",
+                    "children": []
+                  },
+                  {
+                    "name": "Great",
+                    "children": []
+                  },
+                  {
+                    "name": "Amazing",
+                    "children": []
+                  }
+                ],
+                "declared_scale": 5,
+                "superseded_members": [
+                  {
+                    "value": "Awful",
+                    "replaced_by": "Negligible",
+                    "status": "SUPERSEDED_USER_CORRECTION"
+                  }
+                ]
+              },
+              {
+                "name": "Unskilled",
+                "children": [],
+                "value": -5,
+                "candidate_index": 0,
+                "index_status": "TENTATIVE_USER_INTERPRETATION",
+                "modifier_status": "NOT_A_MODIFIER"
+              },
+              {
+                "name": "Skills — Scale 7",
+                "children": [
+                  {
+                    "name": "Apprentice",
+                    "children": [],
+                    "index": 1
+                  },
+                  {
+                    "name": "Trained",
+                    "children": [],
+                    "index": 2
+                  },
+                  {
+                    "name": "Junior",
+                    "children": [],
+                    "index": 3
+                  },
+                  {
+                    "name": "Veteran",
+                    "children": [],
+                    "index": 4
+                  },
+                  {
+                    "name": "Senior",
+                    "children": [],
+                    "index": 5
+                  },
+                  {
+                    "name": "Master",
+                    "children": [],
+                    "index": 6
+                  },
+                  {
+                    "name": "Grand-Master",
+                    "children": [],
+                    "index": 7
+                  }
+                ],
+                "declared_scale": 7,
+                "indexing": "CANDIDATE_ONE_INDEXED_SCALE_WITH_UNSKILLED_AT_ZERO"
+              }
+            ],
+            "status": "USER_DECLARED_ACTIVE",
+            "formula": null,
+            "crosswalk": null
+          },
+          {
+            "name": "Shared ARS interfaces",
+            "children": [
+              {
+                "name": "combat",
+                "children": [
+                  {
+                    "name": "Accuracy",
+                    "children": [
+                      {
+                        "name": "Tracking",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Posture",
+                    "children": [
+                      {
+                        "name": "Momentum",
+                        "children": [],
+                        "classification": "Measure"
+                      }
+                    ]
+                  }
+                ],
+                "canonical_reference": "../Player Character/player_character_model.json#user_defined_fields.Combat"
+              }
+            ],
+            "boundary": "These are shared ARS player-character structures referenced by Mecha-A Game; they are not owned by the [redacted] example."
+          },
+          {
+            "name": "Unresolved Mecha-A design decisions",
+            "children": [
+              {
+                "name": "all derived formulas",
+                "children": []
+              },
+              {
+                "name": "operator-to-Mecha relationship mechanics",
+                "children": []
+              },
+              {
+                "name": "canonical category term for Personnel, Crew, Operator, or Operators",
+                "children": []
+              },
+              {
+                "name": "human wound capacities",
+                "children": []
+              },
+              {
+                "name": "Mecha Integrity derivation",
+                "children": []
+              },
+              {
+                "name": "physical boundaries and dimensions of Mecha-A target Mecha size and subdivision labels",
+                "children": []
+              },
+              {
+                "name": "whether the target size scale applies to Chassis Size, Fully Equipped Size, or both",
+                "children": []
+              },
+              {
+                "name": "Positioning effects",
+                "children": []
+              },
+              {
+                "name": "skill and trait applicability",
+                "children": []
+              }
+            ]
+          }
+        ],
+        "status": "AUTHORITATIVE_ACTIVE",
+        "canon_id": "ARS-MECHA-A-GAME-001",
+        "operator_mecha_relationship": "UNRESOLVED"
+      }
+    ],
+    "status": "AUTHORITATIVE_ACTIVE"
+  }
+}
