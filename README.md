@@ -1,3 +1,5 @@
+# Four-Axis Character Structure and Role-Playing Scale Design Reference
+
 # ARX Core
 
 **Alpha · Design reference · Markdown and JSON**  
